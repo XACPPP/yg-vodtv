@@ -1058,6 +1058,7 @@ fgtgj	饭馆通古今
 fgtgjdej	饭馆通古今第二季
 fgtgjwkcyzf	饭馆通古今我靠穿越致富
 fgtgjxklzfl	饭馆通古今，小可怜赚翻了
+fgtgjywypmchlqr	饭馆通古今:一碗油泼面吃嗨老秦人
 fgtgjywypmchlqradj	饭馆通古今:一碗油泼面吃嗨老秦人AI短剧
 fgwdp	凡骨：问道篇
 fgws	法国万岁
@@ -4286,11 +4287,13 @@ fyjqjwrbrzfm	富养假千金我认别人做父母
 fyjx	凤吟九霄
 fyjx	法医缉凶
 fyjyzwjxtwzgckfb	浮云嫁衣之无间戏台我在诡城开副本
+fyjz	凤吟九州
 fyjz	风云九州
 fyjz	风云九州2
 fyjz	风云九州3
 fyjz	风云九重
 fyjz	风月君子
+fyjzdej	凤吟九州第二季
 fykffzymzz	伏妖开封府之御猫展昭
 fykywshs	枫叶可与我闪红时
 fyl	浮瑶令
@@ -4560,6 +4563,7 @@ fzdfcjq	封总的复仇娇妻
 fzdgs	房子的故事
 fzdgy	风之刀国语
 fzdhy	风中的火焰
+fzdj	反诈对决
 fzdksl	反正都快死了
 fzdlr	50分钟的恋人
 fzdmg	风中的玫瑰

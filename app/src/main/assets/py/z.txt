@@ -3676,7 +3676,7 @@ zjjztcxsm	咱家剑宗团宠小师妹
 zjjztcxsmdej	咱家剑宗团宠小师妹第二季
 zjjztcxsmdsj	咱家剑宗团宠小师妹第三季
 zjjztcxsmdsj	咱家剑宗团宠小师妹第四季
-zjjztcxsmdwj	咱家剑宗团宠小师妹第五季
+zjjztcxsmdwjgzj	咱家剑宗团宠小师妹第五季
 zjjztcxsmdwjgzj	咱家剑宗团宠小师妹第五季(更至118集)
 zjjztcxsmdyj	咱家剑宗团宠小师妹第一季
 zjjzxl	在寂静中醒来
@@ -7741,6 +7741,7 @@ zswdxy	这是我的西游2
 zswdxzbqysbk	重生，我带学渣班全员上本科
 zswdzzfjzf	重生76我带宗族发家致富
 zswf	终身为父
+zswfhtdxjfadj	战神王妃和她的小娇夫AI短剧
 zswfkljlyy	重生1985，我复刻了金缕玉衣
 zswfs	6种死亡方式
 zswfscsc	重生王妃生存手册
@@ -7983,6 +7984,7 @@ zsywzagdah	致所有我曾爱过的男孩3
 zsywzagdahdyjs	致所有我曾爱过的男孩[电影解说]
 zsyx	诈死游戏
 zsyxl	重生颜心录
+zsyxpy	只是异性朋友
 zsyxsd	重生野性时代
 zsyxwcqfgd	重生游戏我成全服公敌
 zsyygl	自杀羽衣甘蓝
@@ -9418,6 +9420,7 @@ zyjdfjyb	在拥挤的房间拥抱
 zyjdmjt	杖与剑的魔剑谭
 zyjdmjtdej	杖与剑的魔剑谭 第二季
 zyjdrzxpgs	状元及第日真相曝光时
+zyjdsj	周游记 第四季
 zyjdsj	周游记第三季
 zyjdyj	最游记第一季
 zyjdyjs	捉妖记[电影解说]

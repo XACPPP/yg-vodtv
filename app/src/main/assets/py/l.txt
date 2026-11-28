@@ -279,6 +279,7 @@ lb	龙榜
 lbalp	来吧！哪里怕
 lbay	龙霸南洋
 lbbc	龙斌报仇
+lbbcgwcltmm	老板变成狗,我成了他妈妈
 lbbclndjhshl	老板别吹了,你的假货说话了
 lbbcw	狼爸别吃我
 lbbddz	冷冰冰的帝尊
@@ -3755,6 +3756,7 @@ lndtz	灵能的挑战
 lndyjs	灵虐[电影解说]
 lne	拉尼尔
 lnedndbqt	罗纳尔迪尼奥：独步球坛
+lnfxadj	落难缚心AI短剧
 lnfxxdbtzgc	岭南赋：携仙邸伴太子归朝
 lnfxzwynzf	六年风雪，只为与你重逢
 lngl	列宁格勒

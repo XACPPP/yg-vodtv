@@ -5446,6 +5446,7 @@ jsbz	金属霸主
 jsbzyljxjshygbsl	季少别嘴硬了，姜小姐三婚要赶不上了
 jsc	寄生虫
 jsc	惊上春
+jsc	锦书迟
 jsc	镜·双城
 jsc	静水城
 jscajsca	绝色宠爱  绝世宠爱
@@ -9119,4 +9120,5 @@ jzzylxksgjdej	假装在月亮心口撒个娇第二季
 jzzylxksgjdlj	假装在月亮心口撒个娇第六季
 jzzylxksgjdsj	假装在月亮心口撒个娇第三季
 jzzylxksgjdsj	假装在月亮心口撒个娇第四季
+jzzynls	惊枝之一诺两世
 jzzyyssh	机智住院医生生活

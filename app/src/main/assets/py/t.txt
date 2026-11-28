@@ -400,6 +400,7 @@ tcgsl	她从高山来
 tcgsldyjs	唐朝诡事录[电影解说]
 tcgslzca	唐朝诡事录之长安
 tcgslzxx	唐朝诡事录之西行
+tcgsmwdsmqsdy	团宠狗师妹,我的师门全是大妖!
 tcgsmwdsmqsdy	团宠狗师妹我的师门全是大妖
 tcgsmwdsmqsdydsj	团宠狗师妹，我的师门全是大妖第三季
 tcgsmwdsmqsdyxjdej	团宠狗师妹，我的师门全是大妖小九第二季
@@ -2455,6 +2456,7 @@ tjsl	特警神龙
 tjslablmddycdw	天降神力奶宝冷面爹地养成帝王
 tjslc	天机试炼场
 tjsmlg	天降神秘老公
+tjsmw	天降三萌娃
 tjsmzjjfb	特警使命之狙击风暴
 tjsmzqcwj	特警使命之全城危机
 tjsnfsj	替嫁庶女翻身记
@@ -4807,6 +4809,7 @@ ttdyydyjs	天堂电影院[电影解说]
 ttdyygldej	驼驼的乙游攻略第二季
 ttdyysdtbp	天堂岛疑云：2024圣诞特别篇
 ttdyysdtbp	天堂岛疑云：2025圣诞特别篇
+ttdyysdtbp	天堂岛疑云：2026圣诞特别篇
 ttdyysdtj	天堂岛疑云：圣诞特辑2022
 ttdz	天庭帝尊
 ttdzf	天堂的祝福
@@ -4816,6 +4819,7 @@ ttdzwdsj	天堂岛之外 第四季
 ttdzwdsj	天堂岛之外第三季
 ttdzwdyj	天堂岛之外第一季
 ttdzwdyjs	天堂的张望[电影解说]
+ttdzwsdtbj	天堂岛之外2026圣诞特别集
 ttdzx	天体的秩序
 ttem	秃头恶魔
 ttfck	甜甜风刺客
@@ -4931,6 +4935,7 @@ ttmzt	田田忙种田
 ttmztdej	田田忙种田第二季
 ttmztdsj	田田忙种田第三季
 ttn	天堂鸟
+ttnd	逃逃年代
 ttndbsjd	太太，你的包是假的
 ttndhnpnxcnz	听太奶的话，女配逆袭成女主
 ttnehjl	饕餮女儿回家啦
@@ -5616,6 +5621,7 @@ txst	逃学神探
 txst	铁血殊途
 txstdyjs	逃学神探[电影解说]
 txsx	啼笑书香
+txsxhtmqwdj	推行双休后他们求我登基
 txszzwzly	探险手札之未知领域
 txtm	天下太忙
 txtp	天下太平

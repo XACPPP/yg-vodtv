@@ -1046,6 +1046,7 @@ qfps	恰逢裴时
 qfq	情非情
 qfqc	弃妃倾城
 qfqfhwzsjqr	前夫求复合,我转身嫁前任
+qfqgnhq	前夫,请过奈何桥
 qfqkblzfrsft	前夫请靠边，厉总夫人飒翻天
 qfqlbwysgfr	前夫请留步，我已是顾夫人
 qfqqslhxy	前夫,请签收离婚协议
@@ -2018,6 +2019,7 @@ ql	擒狼
 ql	清恋
 ql	清落
 ql	潜流
+ql	犬来
 ql	茜拉
 ql	青恋2017
 qlalsmlmf	七濑爱丽丝-魅力魔法
@@ -3709,6 +3711,7 @@ qscq	棋山传奇
 qscrzmwwc	禽兽超人之迷雾围城
 qscs	拳神传说
 qscs	枪神传说
+qscswrlzsljqtwcq	前世惨死无人怜,重生厉家全听我差遣!2
 qscswrlzsljqtwcq	前世惨死无人怜，重生厉家全听我差遣
 qscswrlzsljqtwcqab	前世惨死无人怜,重生厉家全听我差遣AI版
 qscswrlzsljqtwcqdej	前世惨死无人怜，重生厉家全听我差遣第二季
@@ -3849,6 +3852,7 @@ qsjk	骑士杰克
 qsjkzsmlxf	情深尽空，终是陌路相逢
 qsjl	祈神结侣
 qsjlb	枪声俱乐部
+qsjldejgzj	祈神结侣第二季(更至13集)
 qsjlgyl	倾世锦鳞谷雨来
 qsjlh	求生极乐号
 qsjqcrrhddjskx	弃少崛起：从人人喊打到绝世狂枭
@@ -5191,6 +5195,7 @@ qyswxbnsz	乔医生，我想帮你收租
 qysx	全员死刑
 qyt	妻约999天
 qytcwswyznw	全员团宠，我是唯一真女王
+qytcxxll	青云团宠:息息来啦
 qytdyl	轻拥他的月亮
 qytjjwmy	全员天骄，就我摸鱼
 qytjjwmydej	全员天骄，就我摸鱼第二季
@@ -5536,6 +5541,7 @@ qznnyy	缺宅男女粤语
 qznsxg	去追那束星光
 qznxclwfdsjdl	弃子逆袭，从烂瓦房到商界大佬
 qzpfszhwhhl	妻子频繁升职后我后悔了
+qzpndyj	全宗叛逆第一季
 qzqfzdldzmddz	全宗起飞之大佬到宗门当弟子
 qzqj	七战七捷
 qzqlnzc	穷追清冷女总裁

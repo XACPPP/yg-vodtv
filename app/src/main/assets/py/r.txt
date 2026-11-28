@@ -1325,6 +1325,7 @@ rsmxtgy	人生马戏团国语
 rsmxtyy	人生马戏团粤语
 rsmydxd	人生没有单行道
 rsmyyl	人生没有原谅
+rsn	认识你
 rsndyls	人生难得遇良师
 rsnhszhtqwbs	惹上南荒少主后他求我别死
 rsnj	人生闹剧
