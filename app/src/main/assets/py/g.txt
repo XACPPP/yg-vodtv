@@ -264,6 +264,7 @@ gcghyly	甘城光辉游乐园
 gcghylyjdrxxjc	甘城光辉游乐园：激动人心小剧场
 gcgjc	鬼才：郭嘉传
 gcgjxywb	功成国舅，逍遥无边
+gcgjxywbzgjytzlth	功成国舅,逍遥无边之国舅爷他中了探花
 gcgwtmdfp	顾长歌：我！天命大反派
 gch	古城会
 gchcl	歌从何处来
@@ -1805,6 +1806,7 @@ gldyjs	鬼铃[电影解说]
 gldzylzydxg	高冷道尊养了只妖帝修勾
 gleh	哥俩儿好
 glez	鬼灵恶战
+glfhl	古乐风华录
 glfkszc	阁楼房客是总裁
 glfqc	归来凤栖处
 glfyj	格列佛游记

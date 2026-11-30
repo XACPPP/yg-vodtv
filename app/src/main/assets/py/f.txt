@@ -286,6 +286,7 @@ fchl	翡翠狐狸
 fchldyjs	坟场回路[电影解说]
 fchq	非常婚庆
 fchrdhm	非常火热的后妈
+fchsy	飞常好声音
 fchwxkqcrj	翻车后，我笑看全村入局
 fchy	粉彩回忆
 fchzjtx	废柴皇子惊天下
@@ -3388,6 +3389,7 @@ fshwqlqrdlbdej	分手后，我娶了前任的老板第二季
 fshwshmynss	分手后，我闪婚美艳女上司
 fshwxsbgl	分手后，我携三宝归来
 fshwyjgtdjzds	分手后我要嫁给他的竞争对手
+fshwylgqyny	分手后我养了个契约男友
 fshwylwxmhxt	分手后，我有了无限盲盒系统
 fshwynjxjwdl	分手后，我与女剑仙结为道侣
 fshwzgxsxjsy	分手后我在顾先生心间撒野
@@ -4279,6 +4281,7 @@ fyjh	风云际会
 fyjh	飞鹰计划
 fyjhdyjs	飞鹰计划[电影解说]
 fyjj	飞越绝境
+fyjlddll	福运降临,兜兜来喽
 fyjlljdwnacy	福运降临，陆家对我溺爱成瘾
 fyjlxwf	福运锦鲤小王妃
 fyjmlregdwzzc	福运加冕，狼人哥哥对我追着宠
@@ -4299,6 +4302,7 @@ fykywshs	枫叶可与我闪红时
 fyl	浮瑶令
 fyl	粉月亮
 fyl	风云令
+fyl	风月令
 fyl	风野郎
 fylc	风雨里程
 fylhs	风雨龙虎山

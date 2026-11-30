@@ -1643,6 +1643,7 @@ qjflsta	荃加福禄寿探案
 qjfpbqhwyjzzyw	全家反派白切黑，唯有郡主真阎王
 qjfpbqhwyjzzywdej	全家反派白切黑，唯有郡主真阎王第二季
 qjfpdwxjqjbtcl	全家反派读我心,假千金被团宠啦!
+qjfplytsdnxyml	全家反派领养她!沙雕逆袭赢麻了
 qjfqhwl	千金肥妻撼武林
 qjfs	全境封锁
 qjfsgy	全境封锁（国语）
@@ -2298,6 +2299,7 @@ qlthlwggghwhysmhp	七零逃荒路：五个哥哥护我还有什么好怕
 qltjbqjtc	七零替嫁，被全家团宠
 qltjjjgwhhlqj	七零替姐嫁教官，我霍霍了全家
 qltjjzhgsbwcg	七零替姐嫁指挥，搞事不忘吃瓜
+qltjsfddlrq	麒麟胎记:首富爹地来认亲
 qltlxw	全力脱力新闻
 qltxwyddsc	权路天下$我要当董事长
 qltzdej	全力兔子第二季
@@ -3126,6 +3128,7 @@ qqbnllhntdwcgnasm	前妻别闹了：离婚你提的，我炒股你闹什么
 qqbp	前妻别跑
 qqbp	前妻别跑2
 qqbpwdmbty	前妻别跑，我的猫不同意
+qqbszpntwcql	前妻被杀猪盘那天,我拆迁了
 qqbwz	亲情保卫战
 qqbymrrdwty	全球变异,毛茸茸带我躺赢
 qqbywdsslgjsbed	全球变异:我的丧尸老公竟是耙耳朵
@@ -3693,6 +3696,7 @@ qsbtgjszw	青丝被剃，改嫁摄政王
 qsbwda	去死吧，我的爱
 qsbwy	情深不晚遇
 qsbxz	其实不想走
+qsby	情深不樾
 qsbydssst	青山病院的杀手师徒
 qsbyjhyla	情事：不要结婚要恋爱
 qsbzc	情深不知处
@@ -4506,6 +4510,7 @@ qwzbkp	弃我者不可攀
 qwzbtzdbsfr	全网直播他真的不是凡人
 qwzbwjtcqsb	全网直播吾家天才七岁半
 qwzbxyzpglwdsf	全网直播，小姨子曝光了我的身份
+qwzbzdsmdy	全网直播:主打什么都有
 qwzdy	青蛙总动员
 qwzfzsl	拳王之父子双龙
 qwzl	晴晚之林

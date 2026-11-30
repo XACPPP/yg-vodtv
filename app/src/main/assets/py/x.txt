@@ -1999,6 +1999,7 @@ xgcl	星光灿烂
 xgcm	心蛊仇眠
 xgcs	香港厨神
 xgcssmbjqctxjhh	销冠穿书三卖暴君,却成他心尖皇后
+xgcx	星光彻晓
 xgd	西瓜队
 xgdej	新贵第二季
 xgdgd	小鬼大哥大
@@ -2300,6 +2301,7 @@ xgzhjlxfjqypf	小公主回家，冷血傅家全员破防
 xgzl	雪谷之狼
 xgzlgjl	星光照亮归家路
 xgzm	绣骨铮鸣
+xgzn	夏归知年
 xgznc	小鬼真难缠
 xgzpzmnf	小姑子,铺子没你份
 xgzrgs	香港自然故事
@@ -3714,6 +3716,7 @@ xldhtp	秀兰的馄饨铺
 xldj	秀兰当家
 xldjb	修罗短剧版
 xldjs	心灵的救赎
+xldjz	秀兰的抉择
 xldlj	侠岚第六季
 xldmxdyjs	心灵的冒险[电影解说]
 xldnksl	夏丽蒂，内裤湿了
@@ -5900,6 +5903,7 @@ xshy	雪色红颜
 xshysm	小时候有神明
 xshywgmntjl	下山后意外跟美女同居了
 xshyyd	学生会也有洞！
+xshyyjxd	限时婚约,永久心动
 xshyz	醒时婚约至
 xshyzdxkbgshj	新生欢迎周：大学恐怖故事合集
 xshzdyjs	血色蝗灾[电影解说]
@@ -7476,6 +7480,7 @@ xxjhl	湘西惊魂录
 xxjjs	小小狙击手
 xxjm	吸血姐妹
 xxjm	小小姐们
+xxjmjdlpdbajpl	修仙界满级大佬,排队帮俺捡破烂
 xxjmx	吸血姬美夕
 xxjqbhr	玄学娇妻不好惹
 xxjqcdgzdjhdl	枭雄崛起，从打工仔到江湖大佬
@@ -7619,6 +7624,7 @@ xxqdyj	消消气第一季
 xxqdyjs	小小乔[电影解说]
 xxqdyzd	小小琴帝一指弹
 xxqg	血腥乞丐
+xxqj	新禧千局
 xxqjbkr	下乡千金不可辱
 xxqjjdtzqjs	玄学千金驾到谭总请接收
 xxqjjtyzxdl	玄学千金今天也在线打脸
@@ -9064,6 +9070,7 @@ xzgg	心之高歌
 xzgktms	小镇怪客托马斯
 xzgktmsdyjs	小镇怪客托马斯[电影解说]
 xzgl	性在够辣
+xzgllzzqsy	携崽归来,陆总追妻上瘾
 xzglrzhbgzdsl	携崽归来:入职后被顾总盯上了
 xzgls	寻找格蕾丝
 xzglwkszqydzml	修真归来，纨绔世子强亿点怎么了
@@ -9206,6 +9213,7 @@ xzmcwcztdyjs	戏子们：传闻操纵团[电影解说]
 xzmd	寻则觅得
 xzmddyjs	寻则觅得[电影解说]
 xzmfs	小镇魔发师
+xzmfsdej	小镇魔发师 第二季
 xzmg	寻找魔鬼
 xzmhd	寻找梦幻岛
 xzmhl	血战迷魂岭

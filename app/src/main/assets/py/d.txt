@@ -753,6 +753,7 @@ dczjy	多彩庄家院
 dczjydej	多彩庄家院 第二季
 dczmjstyescjzs	钉刺者们：警视厅诱饵搜查检证室
 dczqdzh	当餐桌倾倒之后
+dczqr	底层掌权人
 dczshzqjssshbj	多次重生后真千金誓死守护病娇
 dczyy	地产仔粤语
 dd	丹东
@@ -1671,6 +1672,7 @@ dgldxndyjs	德古拉的新娘[电影解说]
 dgldyjs	德古拉2000[电影解说]
 dgldyl	带轱辘的摇篮
 dglhm	戴高乐号谜案
+dglnqwcm	东宫落难栖我柴门
 dglqzy	独孤里桥之役
 dglsbqxl	道格拉斯被取消了
 dglsdej	达格利什第二季
@@ -1853,9 +1855,11 @@ dhdtblstyqwdej	大婚当天伴郎说他要娶我第二季
 dhdtbqq	订婚当天被抢亲
 dhdtfhqjlnz	订婚当天富豪千金来虐渣
 dhdthwlmlsqc	订婚当天环卫老妈泪洒全场
+dhdtllgqgd	大婚当天,来了个乞丐爹
 dhdtlzrzyqc	订婚当天，老丈人镇压全场
 dhdtwqlqlqczfm	大婚当天，我抢了清冷权臣做驸马
 dhdtwshhy	大婚当天，我撕毁婚约
+dhdtwsszfddj	大婚当天我撕碎丈夫的赌局
 dhdtwwezqxhy	订婚当天，我为儿子取消婚约
 dhdwdyjs	大号的我[电影解说]
 dhdydydnxzl	大汉第一倒爷的逆袭之路
@@ -3474,6 +3478,7 @@ dmbjzshdtmdej	盗墓笔记之沙海 动态漫第二季
 dmbjzshdtmdyj	盗墓笔记之沙海 动态漫第一季
 dmbjzshdyj	盗墓笔记之沙海第一季
 dmbjzydtg	盗墓笔记之云顶天宫
+dmblglmxs	对门搬来个冷面先生
 dmbry	当妈不容易
 dmc	夺命城
 dmcc	大漠赤城
@@ -4408,6 +4413,7 @@ dqmjdsyzm	当青梅决定疏远竹马
 dqmm	单亲妈妈
 dqmmdkslm	单亲妈妈的苦涩浪漫
 dqmmdxfmm	单亲妈妈的幸福密码
+dqmmdzajzcqpa	单亲妈妈带崽,傲娇总裁求偏爱
 dqmmjhm	单亲妈妈进豪门
 dqmmzfj	单亲妈妈致富经
 dqmxt	氮气马戏团
@@ -4891,6 +4897,7 @@ dsfy	大圣伏妖
 dsfywktsfswy	赌石风云：我靠透视覆手为玉
 dsfyyy	电视风云粤语
 dsg	袋鼠谷
+dsgaldyj	大宋诡案录第一季
 dsgc	大宋宫词
 dsgdk	第十个弹孔
 dsgf	丹山归凤
@@ -6800,6 +6807,7 @@ dycqs	第一次牵手
 dycqsqdjycldgs	电影传奇神奇的家：寅次郎的故事
 dycqszbzy	灯影藏情，沈总别嘴硬
 dycr	电影超人
+dycsr	对影成三人
 dycsswhhzdxaahy	大渝筹算师:我和皇子定下AA婚约
 dycwmla	弹一场完美恋爱
 dycwzdcwzmxtt	电影虫王战队超王者：冒险天堂
@@ -7497,6 +7505,7 @@ dyzldsj	电影之旅第三季
 dyzldwj	地狱之轮第五季
 dyzldyj	地狱之轮第一季
 dyzldyj	电影之旅第一季
+dyzlftnx	帝渊之路:废体逆袭
 dyzlndyjs	德意志零年[电影解说]
 dyzlysb	地狱之旅(原声版)
 dyzm	地狱折磨

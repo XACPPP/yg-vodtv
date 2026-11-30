@@ -1441,6 +1441,7 @@ aqdd	爱情大道
 aqdd	爱情对赌
 aqddj	爱情的代驾
 aqddjtwb	爱情的代价台湾版
+aqddyj	爱情岛第一季
 aqdjc	爱情度假村
 aqdjg	爱情的结果
 aqdjt	爱情的尽头
@@ -2475,6 +2476,7 @@ ayxsdjs	爱意消散倒计时
 ayxswzbht	爱已消逝我再不回头
 ayxszrh	爱意消失在人海
 ayxszyy	爱意消散在雨夜
+ayxw	爱意消亡
 ayxwdlc	爱与希望的旅程
 ayxwmds	爱与性，我们的30岁
 ayxwwetmekdcq	爱与希望：瓦尔特·梅尔卡多传奇
