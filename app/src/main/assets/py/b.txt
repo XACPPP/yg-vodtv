@@ -5288,6 +5288,7 @@ bt	爆头
 bt	白塔
 bt	碧瞳
 bt	补天
+bta	补天
 btajd	拜托安静点！
 btaq	不谈爱情
 btbfsn	白头不负少年
@@ -6043,6 +6044,7 @@ bxjj	冰雪狙击2
 bxjj	悲喜交加
 bxjjdyjs	悲喜交加[电影解说]
 bxjkxdej	波西·杰克逊 第二季
+bxjkxdsj	波西·杰克逊第三季
 bxjkxdyj	波西·杰克逊第一季
 bxjkxyalpyzs	波西·杰克逊与奥林匹亚众神
 bxjkxymszh	波西·杰克逊与魔兽之海

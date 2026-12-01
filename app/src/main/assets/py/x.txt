@@ -716,6 +716,7 @@ xcfsccjysddl	乡村封神：从赤脚医生到大佬
 xcfxdzcwdqcgdn	新春返乡当族长，我带全村过大年
 xcfy	小城风云
 xcfz	新车5分钟
+xcfzs	先出发再说
 xcghgsty	星辰光辉更胜太阳
 xcglm	寻出个黎明
 xcgsd	小城故事多
@@ -1810,6 +1811,7 @@ xfryy	小妇人粤语
 xfrzxpjz	嘘！夫人只想破镜重
 xfs	戏法师
 xfsb	雪峰神爸
+xfsdzdsnywczzl	幸福圣诞在迪士尼：愿望成真之旅
 xfse	幸福山歌
 xfsg	幸福时光
 xfsgdyjs	幸福时光[电影解说]
@@ -4529,6 +4531,7 @@ xmyj	蓄谋越界
 xmyjda	蓄谋已久的爱
 xmyjdaq	蓄谋已久的爱情
 xmyjdsh	蓄谋已久的闪婚
+xmyjdxd	蓄谋已久的心动
 xmyjlztmlah	蓄谋已久历总他明撩暗哄
 xmyjpydlgfla	蓄谋已久：配音顶流公费恋爱
 xmyjr	熊猫一家人
@@ -7289,6 +7292,7 @@ xxgdj	新小鬼当家
 xxgdyj	吸血鬼的印记
 xxgdyjs	羞羞鬼[电影解说]
 xxgemc	吸血鬼3恶魔城
+xxgg	湘西鬼棺
 xxggscsx	乡下公公是长生仙
 xxghfh	小戏骨：黄飞鸿
 xxghydej	吸血鬼后裔第二季
@@ -7765,6 +7769,7 @@ xxws	小心为上
 xxws	湘西往事
 xxww	兄兄我我
 xxwwkx	修仙，我为狂婿
+xxwwsys	相信我，我是医生
 xxwwyy	兄兄我我粤语
 xxwy	夏星望野
 xxwyfdzl	小心！我要放大招了

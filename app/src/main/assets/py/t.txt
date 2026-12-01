@@ -3028,6 +3028,7 @@ tlnr	踏浪女人
 tlnsss	逃离女生宿舍
 tlp	塔罗牌
 tlpdzz	塔罗牌的诅咒
+tlpj	铁律破茧
 tlpycmgm	特朗普：一场美国梦
 tlqm	屠龙擒魔
 tlqmpzm	甜了青梅配竹马
@@ -4521,6 +4522,7 @@ tswh	替身网红
 tswne	她是我女儿
 tswnkcdp	透视：我能看穿底牌
 tswq	铁手无情
+tsws	她似巫山
 tswshclfpbygdej	听说我死后成了反派白月光第二季
 tswshclfpbygdsj	听说我死后成了反派白月光第四季
 tswshclfpbygdyj	听说我死后成了反派白月光第一季
@@ -4595,6 +4597,7 @@ tsyd	天生一对2008
 tsyd	天生一对2018
 tsyd	天生一对2022
 tsyd	天生一对2026
+tsydah	偷十亿的男孩？
 tsydhdx	天生一对坏东西
 tsydtyb	天生一对2018泰语版
 tsyf	天生有福

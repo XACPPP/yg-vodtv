@@ -753,6 +753,7 @@ yclsnkselnssdwl	英超联赛:纽卡斯尔联VS阿斯顿维拉20261018
 yclsnkselnssdwl	英超联赛：纽卡斯尔联VS阿斯顿维拉20260125
 yclsnkselnssn	英超联赛 纽卡斯尔联VS阿森纳 20241102
 yclsnkselnssn	英超联赛 纽卡斯尔联VS阿森纳 20250928
+yclsnkselnssn	英超联赛:纽卡斯尔联VS阿森纳20261122
 yclssdlnsfd	英超联赛 桑德兰VS埃弗顿 20251104
 yclssdlnssdwl	英超联赛 桑德兰VS阿斯顿维拉 20250921
 yclssdlnssn	英超联赛 桑德兰VS阿森纳 20251109
@@ -4903,6 +4904,7 @@ ymth	一梦贪欢
 ymthzxf	玉面桃花总相逢
 ymtq	与魔同契
 ymtsldtlqt	阎魔堂沙罗的推理奇谈
+ymtwy	以明天为眼
 ymtxbsqwc	与美同行，白手起莞城
 ymw	妖马伍
 ymwcdlc	榆木妄充栋梁材
@@ -6151,6 +6153,7 @@ ysdxl	爷孙大学路
 ysdxmhzhy	遗失的小美好之谎言
 ysdxmhzyh	遗失的小美好之永恒
 ysdxt	遗失的心跳
+ysdxzsh	雅姝的小镇生活
 ysdxzzzzbf	夜少的小祖宗专治不服
 ysdy	云上的云
 ysdy	远山淡影
@@ -8116,6 +8119,7 @@ yxsh	浴血山河
 yxsh	英雄神话
 yxsj	一线生机
 yxsj	一线生机 2006
+yxsj	夜行司机
 yxsj	衣线生机
 yxsjd	游戏时间到
 yxsjdyjs	一线声机[电影解说]

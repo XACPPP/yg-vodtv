@@ -1266,6 +1266,7 @@ klcmx	可怜慈母心
 klcr	考拉超人
 klcs	快乐串烧
 klcs	狂龙出山
+klcswzcldpcwxx	狂龙出山,我在城里打拼成为枭雄
 klct	困龙冲天
 klcy	狂龙出渊
 klcyhdyjs	狂龙逞英豪[电影解说]

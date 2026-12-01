@@ -1150,6 +1150,7 @@ sdqxy	圣诞骑行夜
 sdqy	十大奇冤
 sdqy	圣诞前缘
 sdqyjly	圣诞奇遇结良缘
+sdqyzz	圣诞前夜之战
 sdr	三代人
 sdr	守岛人
 sdr	赊刀人
@@ -3280,6 +3281,7 @@ shwj	深海危机
 shwj	生化危机
 shwj	生化危机2002
 shwj	生化危机2022
+shwj	生化危机9420
 shwjbfy	生化危机：爆发夜
 shwjcf	生化危机5：惩罚
 shwjcfdyjs	生化危机5：惩罚[电影解说]
@@ -4550,6 +4552,7 @@ skcy	时空穿越
 skcyz	时空穿越者
 skcyzdyjs	时空穿越者[电影解说]
 skd	宋快递
+skd	时空渡
 skdalr	失控的AI恋人
 skdbls	失控的布朗森
 skdblsdyjs	失控的布朗森[电影解说]
@@ -9671,6 +9674,7 @@ snkyjszgsdwglsradwsy	2023斯诺克英锦赛资格赛 大卫·格雷斯6-5瑞安�
 snkyjszgsdwglsygefgld	斯诺克英锦赛资格赛 大卫·格雷斯1-6伊戈尔·费格雷多 20251123
 snkyjszgsdwjebtzllkle	2023斯诺克英锦赛资格赛 大卫·吉尔伯特6-1朱利安·勒克莱尔 20231121
 snkyjszgsdwllxeaslw	2023斯诺克英锦赛资格赛 大卫·利利6-3肖恩·奥沙利文 20231120
+snkyjszgsdylxycnsdhqs	斯诺克英锦赛资格赛第一轮:许医尘VS爱德华·琼斯
 snkyjszgsfjjway	斯诺克英锦赛资格赛 傅家俊6-2吴安仪 20251122
 snkyjszgsfzymdged	2023斯诺克英锦赛资格赛 范争一6-3马丁·古尔德 20231120
 snkyjszgsglmdtaltsls	2023斯诺克英锦赛资格赛 格雷姆·多特3-6艾利奥特·斯莱瑟 20231121
@@ -13781,6 +13785,7 @@ sxdzh	声陷地中海
 sxdzjsmxxjbwqt	首席弟子竟是魔修，仙君逼我娶他
 sxel	释雪二蓝
 sxew	随性而为
+sxex	嗜血恶熊
 sxf	三相逢
 sxf	十小福
 sxf	失心疯
