@@ -265,6 +265,7 @@ gcghylyjdrxxjc	甘城光辉游乐园：激动人心小剧场
 gcgjc	鬼才：郭嘉传
 gcgjxywb	功成国舅，逍遥无边
 gcgjxywbzgjytzlth	功成国舅,逍遥无边之国舅爷他中了探花
+gcgjyxythldyj	功成国舅爷,逍遥探花郎第一季
 gcgwtmdfp	顾长歌：我！天命大反派
 gch	古城会
 gchcl	歌从何处来
@@ -292,7 +293,6 @@ gclapygh	隔窗恋爱：飘洋过海
 gclazcxw	隔窗恋爱：咫尺相望
 gclh	干柴烈火
 gclhdyjs	干柴烈火[电影解说]
-gclhxctzdat	宫城理惠-想吃桃子的那天
 gcllq	国产凌凌漆
 gcllqdyjs	国产凌凌漆[电影解说]
 gclsbtlj	鬼才律师不太冷静
@@ -307,7 +307,6 @@ gcps	甘草披萨
 gcpsdyjs	甘草披萨[电影解说]
 gcqlb	馆长·请亮宝
 gcqx	高潮前夕2
-gcqxqzsy	谷村千雪-侵占圣域
 gcr	搞错人
 gcrdyjs	搞错人[电影解说]
 gcrysb	搞错人（原声版）
@@ -664,7 +663,6 @@ gdyx	工地英雄
 gdyx	高调游戏
 gdyxdyjs	孤胆义侠[电影解说]
 gdyy	疙瘩爷爷
-gdyyyykedhl	宫岛芽衣-芽衣4：可能的婚礼
 gdz	孤独者
 gdzcdej	古代战场第二季
 gdzdyjs	高地战[电影解说]
@@ -1753,6 +1751,7 @@ glbzsx	归来不知盛夏
 glc	关连长
 glcdxhthhl	攻略错对象后他黑化了
 glcdxhzxl	攻略错对象后真香了
+glcmxszhdx	怪力财迷,先算账后动心
 glcnzhxlcl	攻略错男主后修罗场了
 glcwhwclldsx	攻略错误后我成了陆地神仙
 glcwhwclldsxadj	攻略错误后我成了陆地神仙Ai短剧
@@ -1865,8 +1864,6 @@ gljwq	归来既王权
 gljx	高龄巨星
 gljz	格林家族
 glkqqeeswn	归来：亏欠妻儿二十五年
-gllaxnts	高濑莉奈-戏弄天使
-gllazydsp	高濑莉娜-追忆的碎片
 gllc	公路列车
 gllcdyjs	公路列车[电影解说]
 glldh	阁楼里的花1987
@@ -1997,6 +1994,7 @@ gltxytctx	高良同学与天城同学
 gltycxxdsj	怪老头与曹小仙第三季
 gltyz	古立特宇宙
 glw	鼓楼外
+glwdnss	攻略我的女上司
 glwdsswny	攻略我的丧尸王男友
 glwdxxgqw	攻略我的吸血鬼亲王
 glwf	果林晚风
@@ -2034,6 +2032,7 @@ glxhxsjralwdyj	高冷校花心声居然暗恋我第一季
 glxqksysfxl	怪力贤妻开山引水富乡邻
 glxsdalxscbzladj	高冷学神的暗恋心声藏不住了Ai短剧
 glxshjy	归来心似寒江月
+glyctbdj	高冷院长他不对劲
 glycx	故里有春信
 glyhzdys	鬼龙院花子的一生
 glyhzdysdyjs	鬼龙院花子的一生[电影解说]
@@ -2103,7 +2102,6 @@ gm	哥们
 gm	怪猫
 gm	故梦
 gm	柜魔
-gm	瑰秘
 gm	闺蜜
 gm	闺蜜2
 gm	革命
@@ -2121,6 +2119,7 @@ gmar	闺蜜爱人
 gmasrmx	闺蜜爱上人面熊
 gmayswlg	闺蜜男友是我老公
 gmbbzmr	鬼马保镖贼美人
+gmbcxzwkztnxbf	闺蜜变成小猪,我靠种田逆袭暴富
 gmbklsndbned	闺蜜别哭了是你掉包女儿的
 gmc	孤马传
 gmc	鬼迷藏
@@ -2264,8 +2263,6 @@ gmqcszntwg	闺蜜齐穿书之你逃我跟
 gmqctxqlbhl	闺蜜齐穿同心齐力把婚离
 gmqdssl	闺蜜情断似水流
 gmqh	古庙倩魂
-gmqmcxmg	高木晴美-纯系迷宫
-gmqmlazdsg	高木晴美-恋爱中的傻瓜
 gmqt	鬼门奇谈
 gmqtcyswh	古墓奇谭2穿越死亡海
 gmqx	革命前夕
@@ -2575,6 +2572,7 @@ gq	怪亲
 gq	鬼拳2
 gq	鬼拳3
 gq	鬼泣
+gq	鬼裙
 gqaq	过期爱情
 gqbdhldej	高墙边的混乱第二季
 gqbdhldsj	高墙边的混乱第三季
@@ -3307,6 +3305,7 @@ gt	怪谈
 gt	怪谈1964
 gt	怪谈2009
 gt	怪谈2022
+gt	故土2026
 gt	歌厅
 gt	诡探
 gt	诡探​
@@ -3422,7 +3421,6 @@ gtqhzwdylp	GATE奇幻自卫队炎龙篇
 gtqs	哥谭骑士
 gtqs	归途情圣
 gtqs	钢铁骑士
-gtqxlazdzfhy	宫田千寻-恋爱中的制服好友
 gtqygy	干探群英国语
 gtqyyy	干探群英粤语
 gtr	钢铁人
@@ -3471,7 +3469,6 @@ gtwcdyjs	怪谈晚餐[电影解说]
 gtwmh	怪谈五命河
 gtwwhwclqjtc	沟通万物后我成了全家团宠
 gtwx	归途望乡
-gtwxgzd	高田望-性感炸弹
 gtx	钢铁侠
 gtx	钢铁侠2
 gtx	钢铁侠2008
@@ -3526,8 +3523,6 @@ gtywlsr	归途已无来时人
 gtywq	归途已无期
 gtyxg	孤途遇星光
 gtyy	诡探粤语
-gtyyqcbns	宫田芽依-清纯编年史
-gtyytsa	宫田芽依-透视爱
 gtyz	钢铁意志
 gtzc	钢铁之城
 gtzdhfsp	绀田照的合法食谱
@@ -3824,7 +3819,6 @@ gwzb	跟我走吧
 gwzb	跟我走吧2024
 gwzb	鬼屋直播
 gwzdttdyjs	割腕者的天堂[电影解说]
-gwzlkrwnl	根尾朱里-Akari2 五年来
 gwzs	怪物转生
 gwzsdyjs	怪物之书[电影解说]
 gwzx	高位之下
@@ -3892,7 +3886,6 @@ gxgbdlhss	盖西：隔壁的连环杀手
 gxgl	关西攻略
 gxgl	关西攻略2
 gxglxnfwp	关西攻略の新年番外篇
-gxgsyqjqj	宫西光-闪耀前进！前进！！
 gxgxfdc	恭喜恭喜发大财
 gxh	诡小孩
 gxhdyjs	鬼讯号[电影解说]
@@ -3923,8 +3916,6 @@ gxl	孤星泪
 gxlb	共享老爸
 gxlgxdgz	恭喜老公喜得贵子
 gxlms	高校罗曼史
-gxlnlts	宫下玲奈-裸天使
-gxlnynxydsjx	宫下玲奈-与你相遇的世界线
 gxlw	港夏烈吻
 gxlzgsmds	古希腊掌管什么的神
 gxm	诡心墨
@@ -4195,7 +4186,6 @@ gyldgs	光阴里的故事
 gyldmm	公园路的猫们
 gyldnh	公园里的女孩
 gyldpcw	诡异老大偏宠我
-gylds	港羽琉-诞生
 gyle	光影恋歌
 gyljdtsdrbzbjbwgclfr	关于邻家的天使大人不知不觉把我惯成了废人
 gyljdtsdrbzbjbwgclfrzdzsdej	关于邻家的天使大人不知不觉把我惯成了废人这档子事 第二季
@@ -4565,6 +4555,7 @@ gzgwnsx	敢ZUO敢为女声秀
 gzgx	公子贵姓
 gzgxwrmnzhwd	规则改写_万人迷女主换我当
 gzgydz	公主挂已到账
+gzgydzdej	公主挂已到账第二季
 gzgzdn	嘎喳嘎喳的鸟
 gzgzwmzjdhgdej	贵族高中：我们之间的鸿沟第二季
 gzgzwmzjdhgdyj	贵族高中：我们之间的鸿沟第一季

@@ -82,8 +82,6 @@ abweddmm	奥伯瓦尔德的秘密
 abwz	爱本无罪
 abwz	爱本无罪2005
 abxycn	爱不需要承诺
-abyjfddla	阿部有纪-放荡的恋爱
-abyjladcn	阿部有纪-恋爱的处女
 abyjr	阿坝一家人
 abyyq	安伴砚与清
 abyzz	爱，不由自主
@@ -393,7 +391,6 @@ adxjsshlg	AI对象竟是闪婚老公
 adxjysb	爱的陷阱(原声版)
 adxl	爱的献礼
 adxlcmzl	艾德·希兰：成名之路
-adxlzjll	安达夕莉-最佳裸露
 adxmf	爱的小麻烦
 adxsj	爱的新世界
 adxsjdyjs	爱的新世界[电影解说]
@@ -850,7 +847,6 @@ akgpaldhl	爱哭鬼皮埃罗的婚礼
 akgsxj	爱哭鬼上学记
 akgxcdjhys	爱哭鬼小丑的结婚仪式
 akkysh	爱可跨越山海
-aklmtt	AIKA-辣妹天堂！！
 akmfsn	艾可魔法少女
 akpgdej	阿卡普高第二季
 akpgdsj	阿卡普高第三季
@@ -1443,6 +1439,7 @@ aqdd	爱情对赌
 aqddej	爱情岛第二季
 aqddj	爱情的代驾
 aqddjtwb	爱情的代价台湾版
+aqddqj	爱情岛第七季
 aqddsj	爱情岛第三季
 aqddsj	爱情岛第四季
 aqddyj	爱情岛第一季
@@ -1454,6 +1451,8 @@ aqdlj	爱情的理解
 aqdlyzdkfs	爱情的另一种打开方式
 aqdmgbdej	爱情岛(美国版) 第二季
 aqdmgbdsj	爱情岛(美国版) 第三季
+aqdmgbdsj	爱情岛(美国版) 第四季
+aqdmgbdwj	爱情岛(美国版) 第五季
 aqdmgbdyj	爱情岛(美国版) 第一季
 aqdmz	爱情的名字
 aqdp	爱情短片
@@ -2051,7 +2050,6 @@ atmcq	奥特曼传奇
 atmdyjs	阿童木[电影解说]
 atmkb	爱填满空白
 atmkbdej	爱填满空白第二季
-atmllazdsg	安田美铃-恋爱中的傻瓜
 atmndqzrc	凹凸魔女的亲子日常
 atmns	奥特曼USA
 atmsdqhlx	阿特米斯的奇幻历险
@@ -2262,7 +2260,6 @@ aychtjbht	爱意成灰，她绝不回头
 aycj	暗影出击
 aycj	爱已成烬
 aycjs	爱意成烬时
-ayck	爱已成空
 ayck	爱意成空
 aycm	爱意沉眠
 aycm	爱意沉默
@@ -2338,6 +2335,7 @@ ayjr	爱意尽燃
 ayjrezdej	爱意戛然而止第二季
 ayjs	暗影救赎
 ayjt	暗夜警探
+ayjx	暗夜惊心
 ayjys	爱予靳余生
 ayk	AYAKA
 aykldqt	AYAKA‐绫岛奇谭‐
@@ -2367,7 +2365,6 @@ aymctp	爱意，脉冲同频
 aymfs	暗夜魔法使
 aymm	哎呀妈妈
 aymqdr	哎哟母亲大人
-aymsqswqan	爱樱美沙-情色温泉I
 aymt	爱有明天
 aymtyy	爱有明天粤语
 aymwqdnl	阿依莫我娶定你了
