@@ -430,7 +430,6 @@ adzjy	AI电子基因
 adzl	爱的着陆
 adzm	爱的证明
 adzqf	爱的诈欺犯
-adzs	爱的钟声
 adzsx	爱的斩杀线
 adztj	爱的暂停键
 adztjdyjs	爱的暂停键[电影解说]
@@ -1207,6 +1206,7 @@ amymt	爱没有明天
 amypj	傲慢与偏见
 amypj	傲慢与偏见1995
 amypj	傲慢与偏见2014
+amypj	傲慢与偏见2026
 amypjdyjs	傲慢与偏见[电影解说]
 amypjgy	傲慢与偏见1995国语
 amypjyjs	傲慢与偏见与僵尸
@@ -1439,9 +1439,12 @@ aqdd	爱情对赌
 aqddej	爱情岛第二季
 aqddj	爱情的代驾
 aqddjtwb	爱情的代价台湾版
+aqddlj	爱情岛第六季
 aqddqj	爱情岛第七季
 aqddsj	爱情岛第三季
 aqddsj	爱情岛第四季
+aqddwj	爱情岛第五季
+aqddwje	爱情岛第五季
 aqddyj	爱情岛第一季
 aqdjc	爱情度假村
 aqdjg	爱情的结果
@@ -2052,6 +2055,7 @@ atmkb	爱填满空白
 atmkbdej	爱填满空白第二季
 atmndqzrc	凹凸魔女的亲子日常
 atmns	奥特曼USA
+atmqy	奥特曼起源
 atmsdqhlx	阿特米斯的奇幻历险
 atmwydyjs	奥特曼物语[电影解说]
 atmxsdzx	奥特曼 新世代之星
@@ -2633,6 +2637,7 @@ azgdyys	爱在港岛夜雨时
 azgh	艾滋过后
 azgz	爱在高中
 azh	爱·之痕
+azh	爱之火
 azhbezgcjm	癌症后，被儿子赶出家门
 azhf	爱在何方
 azhfgy	爱在哈佛国语

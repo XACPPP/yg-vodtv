@@ -2555,7 +2555,6 @@ tjxfxlqx	天降小福星来牵线
 tjxfxsfqjcst	天降小福星帅府全家宠上天
 tjxhnwlzncxl	天降小红娘，我来助您成仙啦
 tjxhny	天降校花女友
-tjxhylgjsxzbt	替嫁新婚夜，老公竟是西装暴徒
 tjxjhxzndjxl	替嫁献祭后，血族女帝觉醒了
 tjxjl	天降小锦鲤
 tjxjszcjndwdx	替嫁戏精：傻总裁竟能读我的心
@@ -2576,7 +2575,6 @@ tjxnslz	替嫁新娘是老祖
 tjxnssdzxjsfl	替嫁新娘商少的掌心娇飒翻了
 tjxnydt	替嫁新娘有点甜
 tjxnywlgcst	替嫁新娘亿万老公宠上天
-tjxrjxjzdxs	天降祥瑞，觉醒郡主读心术
 tjxrl	特警新人类
 tjxrldyjs	特警新人类[电影解说]
 tjxrljdrw	特警新人类2：机动任务
@@ -4358,6 +4356,7 @@ tslqm	天使来敲门
 tslwdyxkmmrzyby	太爽了我的银行卡每秒入账一百亿
 tslxfjz	天煞：老乡反击战
 tslxz	特斯拉小子
+tslymww	她生来野蛮无畏
 tslyy	她生来耀眼
 tslyy	她生来耀眼2
 tslz	天生丽质

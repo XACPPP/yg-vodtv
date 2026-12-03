@@ -1256,7 +1256,6 @@ ydsx	医道生香
 ydsxcjs	云端神仙出镜时
 ydsxlby	一代神相赖布衣
 ydsyj	亚当斯一家
-ydsyj	亚当斯一家2
 ydsyjdjzg	亚当斯一家的价值观
 ydsyjdjzgdyjs	亚当斯一家的价值观[电影解说]
 ydsyjdyjs	亚当斯一家[电影解说]
@@ -1312,6 +1311,7 @@ ydxr	印第安夏日
 ydxs	尹弟下山
 ydxs	异度现实
 ydxtwnkjjbct	医道系统:我能看见疾病词条
+ydxw	欲动小屋
 ydxwwclnhqxc	一道檄文,我成了女皇裙下臣
 ydxx	一代枭雄
 ydxx	义胆雄心
@@ -1733,7 +1733,6 @@ ygafkbgsdyjs	8：一个南非恐怖故事[电影解说]
 ygamz	与鬼暧昧中
 ygaqdh	游过爱情的海
 ygar	月光爱人
-ygar	阳光爱人
 ygarhygnr	一个男人和一个女人
 ygarhygnrdyjs	一个男人和一个女人[电影解说]
 ygbb	摇滚芭比
@@ -4061,7 +4060,6 @@ ylkjz	2020音乐空间站
 ylkskls	亚历克斯·克洛斯
 ylksklsdej	亚历克斯·克罗斯 第二季
 ylksklsdyj	亚历克斯·克罗斯第一季
-ylksyam	亚历克斯与艾玛
 ylksykddej	亚莉克莎与凯蒂第二季
 ylksykddsj	亚莉克莎与凯蒂第三季
 ylksykddsj	亚莉克莎与凯蒂第四季
@@ -7830,7 +7828,6 @@ yxendyjs	英雄儿女[电影解说]
 yxeswdjpys	月薪二十万的金牌月嫂
 yxez	浴血而战
 yxfb	银线风暴
-yxfb	银行匪帮
 yxfbdyjs	银行匪帮[电影解说]
 yxfc	云霄飞车
 yxfh	异形复活
@@ -7845,7 +7842,6 @@ yxgfc	夜袭寡妇村
 yxgfz	银行攻防战
 yxghcpcdyw	渔乡赶海：从破船到渔王
 yxgjgy	隐形怪杰国语
-yxgjyy	隐形怪杰粤语
 yxgl	延禧攻略
 yxgl	月下孤狼
 yxgldyj	异形：隔离第一季

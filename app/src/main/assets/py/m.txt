@@ -4548,7 +4548,6 @@ mryj	美人依旧
 mryjbegcdwldc	明日有解？比尔·盖茨的未来对策
 mrylxsj	美人与流血事件
 mrymr	美人与美人
-mrymrj	末日一亩人间
 mryqt	明日有晴天
 mrysahdwllbs	美人鱼上岸后对我恋恋不舍
 mryszsd	美人鱼是真实的
@@ -6700,6 +6699,7 @@ mzadjl	某种爱的纪录
 mzahq	梦之安魂曲
 mzahqdyjs	梦之安魂曲[电影解说]
 mzamzzmzdrlan	魔尊啊魔尊之魔尊大人恋爱脑
+mzamzzmzdrlandej	魔尊啊魔尊之魔尊大人恋爱脑第二季
 mzas	蜜之哀伤
 mzaywhfgbzt	明争暗诱：未婚夫管不住她
 mzbdwkz	慕总，别对我克制

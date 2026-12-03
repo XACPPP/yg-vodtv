@@ -4417,7 +4417,6 @@ brjqjtgscjmk	别惹假千金，她哥是超级妹控
 brjxtdrzdl	别惹吉星，她打人专打脸
 brjym	不如见一面
 brjz	别惹郡主
-brkftsmzxjc	别惹狂妃她是魔尊心尖宠
 brkftsmzxjclssn	别惹狂妃她是魔尊心尖宠2:龙侍圣女
 brkftsmzxjcyq	别惹狂妃她是魔尊心尖宠：缘起
 brkgwztszwljsn	别人考官我种田，少走弯路几十年
@@ -5301,6 +5300,7 @@ btddqy	被偷盗的情欲
 btdmy	不同的命运
 btdsf	不痛的死法
 btdw	摆摊大王
+btdwdej	摆摊大王第二季
 btdwsjsgsdej	摆摊的我是绝世高手第二季
 btdwsjsgsdlj	摆摊的我是绝世高手第六季
 btdwsjsgsdsj	摆摊的我是绝世高手第三季
@@ -5875,7 +5875,6 @@ bxgtdyjs	变形怪体[电影解说]
 bxgtdyjs	笔仙怪谈[电影解说]
 bxgtkwzszhzj	被嫌管太宽,我转身找回自己
 bxgw	八仙归位
-bxgw	北行国王
 bxgy	笔仙诡影
 bxgz	白雪公主
 bxgz	白雪公主2019

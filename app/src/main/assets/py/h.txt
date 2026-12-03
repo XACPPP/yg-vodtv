@@ -1425,7 +1425,6 @@ hfdyj	黄蜂第一季
 hfdyj	黑帆第一季
 hfdyjs	红帆[电影解说]
 hfdyjs	胡佛[电影解说]
-hfdykjsxsdzm	侯府第一课：教书先生当主母
 hfeyccd	侯府二爷超宠的
 hff	1122好夫妇
 hffb	合法副本
@@ -1434,6 +1433,7 @@ hffr	侯府夫人
 hffrbhd	侯府夫人不好当
 hffxh	海风拂心湖
 hffy	画舫风云
+hfgnscscdyj	侯府贵女生存手册第一季
 hfh	火凤凰1981
 hfh	花非花
 hfh	黄飞鸿
@@ -4028,6 +4028,8 @@ hmmwwbbghnch	豪门魔丸,我比比格还能闯祸
 hmmx	豪门暮晓
 hmmy	狐墓迷影
 hmmyqtla	和妈妈一起谈恋爱
+hmmz	寒门明珠
+hmmzdj	寒门明珠第二季
 hmn	胡媚娘
 hmnczgbyzdwc	荒漠农场之戈壁有座动物城
 hmnd	后母难当
@@ -5425,6 +5427,7 @@ hsr	话事人
 hsr	黑伞人
 hsrbzy	活死人变装夜
 hsrdcbdyjs	活死人的城堡[电影解说]
+hsrg	寒笙入骨
 hsrgl	活死人归来
 hsrgl	活死人归来2
 hsrgl	活死人归来3
@@ -6042,6 +6045,7 @@ hwdyjs	海雾[电影解说]
 hwfrmjcbzl	号外，夫人马甲藏不住啦
 hwfy	火舞风云
 hwg	红尾鸽
+hwgcsdyj	洪武苟长生第一季
 hwgcsdyjxje	洪武苟长生第一季续集二
 hwgjdyszzqfs	毫无顾忌地与嫂子纵情发射
 hwgl	虎王归来

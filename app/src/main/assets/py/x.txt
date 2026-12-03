@@ -1819,6 +1819,7 @@ xfsjyzy	相逢时节月正圆
 xfsjzy	新封神姜子牙
 xfskx	幸福三颗星
 xfslsxxd	夏风捎来双向心动
+xfslsxxdzbyytlcla	夏风捎来双向心动:再笨也要谈两次恋爱
 xfsm	修复生命
 xfsml	相逢是陌路
 xfsndyj	旋风少女第一季
@@ -1920,6 +1921,7 @@ xfzddsj	幸福之地 第三季
 xfzdgsdyj	小饭桌的故事第一季
 xfzdrs	小饭桌大人生
 xfzdy	相逢在大院
+xfzdydej	相逢在大院第贰季
 xfzdz	幸福终点站
 xfzdzdyjs	幸福终点站[电影解说]
 xfzg	序风逐光
@@ -2089,6 +2091,7 @@ xgjsbcllbn	休个假，顺便成了老板娘
 xgjxlqq	侠骨剑心林青青
 xgkp	小哥快跑
 xgkt	仙古狂涛
+xgkwzclhl	仙工开物之赤鲤化龙
 xglc	雪国列车
 xglcdyjs	雪国列车 설국열차[电影解说]
 xglcdyjs	雪国列车[电影解说]
@@ -4976,6 +4979,8 @@ xqddj	星球大对决
 xqdgs	象棋的故事
 xqdj	小茜当家
 xqdlyszwysqx	绣球定良缘，摄政王一世倾心
+xqds	小泉都市
+xqdsdej	小泉都市第二季
 xqdtcbgtc	1983：相亲当天承包罐头厂
 xqdtjatzymblan	相亲当天,桀骜太子爷秒变恋爱脑
 xqdtjlprwfssw	相亲当天，假老婆让我付三十万
@@ -6486,6 +6491,7 @@ xtbwglwqassldt	系统逼我攻略，我却爱上善良的她
 xtbwgzhmjx	系统逼我拐走寒门剑仙
 xtbwjwllg	系统逼我救未来老公
 xtbwnfpwgttlla	系统逼我虐反派,我跟他谈了恋爱
+xtbwnnzyswhtdbfz	系统逼我虐男主,于是我和他对半分赃
 xtbwnnzyswhtdbfz	系统逼我虐男主，于是我和他对半分赃
 xtbwqdmxcczsrsdf	系统逼我娶大明星，从此走上人生巅峰
 xtbwsan	系统逼我说爱你

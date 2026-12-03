@@ -223,6 +223,7 @@ kbnpjxh	哭包女配觉醒后
 kbntk	卡波涅痛哭
 kbnw	恐怖女王
 kbpdst	恐怖派对沙滩
+kbqbaxtqljnzr	看不起保安,小铁拳来教你做人
 kbqjxj	开播！情景喜剧
 kbqjxjdej	开播！情景喜剧第二季
 kbqm	酷爸俏妈
@@ -2552,6 +2553,7 @@ kzrdyjs	开战日[电影解说]
 kzrs	卡住人生
 kzs	8颗钻石
 kzs	控制室2025
+kzsdxq	筷子上的星球
 kzsjez	空中世界二战
 kzsjldfq	困在时间里的父亲
 kzsjldfqdyjs	困在时间里的父亲[电影解说]

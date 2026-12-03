@@ -733,7 +733,6 @@ ccphhbsfpmzmybbdsj	穿成炮灰后：不是反派吗？怎么要抱抱第四季
 ccphhbsfpmzmybbdwj	穿成炮灰后：不是反派吗？怎么要抱抱第五季
 ccphhfpfwbk	穿成炮灰后反派非我不可
 ccphhfpttzzwqbb	穿成炮灰后，反派天天追着我求抱抱
-ccphhfqjkzy	穿成炮灰，侯府千金考状元
 ccphhkxjsw	穿成炮灰后，靠心机上位
 ccphhqjjxldej	穿成炮灰后,全家觉醒了第二季
 ccphhsjfjdzr	穿成炮灰化身家风教导主任
@@ -2590,6 +2589,7 @@ ckdlmsdyjs	残酷的浪漫史[电影解说]
 ckdm	残酷的梦
 ckdnh	超可动女孩1/6
 ckdnh	超可动女孩16
+ckdsh	此刻的生活
 ckdsxs	残酷的实习生
 ckdxr	残酷的夏日
 ckdxsbfrj	曹锟的行善暴富日记
@@ -4582,6 +4582,7 @@ cshy	沉睡花园
 cshyjtklgdbz	穿书后一脚踢开老公当霸总
 cshzgdfpbzzc	穿书后助攻大反派被追着宠
 cshzjphyjr	穿书后拯救炮灰一家人
+cshzlanbrzdq	穿书还做恋爱脑,不如赚大钱
 cshztsjcjzxjc	穿书还债，替身竟成金主心尖宠
 csj	春申君
 csj	超神姬3
@@ -6579,6 +6580,7 @@ cyhcwnddxjcc	穿越后成为女帝的心尖宠臣
 cyhcyjbydfkdg	穿越后，从一介布衣到富可敌国
 cyhdej	潮与虎第二季
 cyhdgn	从丫鬟到贵女
+cyhdgndej	从丫鬟到贵女第二季
 cyhdlmmsbqq	出狱后大佬妈咪飒爆全球
 cyhdxjtsft	出院后大小姐她飒翻天
 cyhdybn	穿越寒冬拥抱你

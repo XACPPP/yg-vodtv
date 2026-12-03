@@ -3944,7 +3944,6 @@ jmdjhrs	80姐妹的交换人生
 jmdjj	寂寞的季节
 jmdjz	救母的抉择
 jmdl	绝命代理
-jmdmg	缄默的迷宫
 jmdmmtj	姐妹的秘密同居
 jmdmy	姐妹的梦魇
 jmdmzxj	绝密的密子小姐
@@ -4271,6 +4270,7 @@ jmsfhwclszwzzj	假冒身份后，我成了摄政王掌中娇
 jmsgnzjqjwtsjlhm	姐们谁管你真假千金,我天生锦鲤好命
 jmsgnzjqjwtsjlhmdej	姐们谁管你真假千金,我天生锦鲤好命第二季
 jmsgnzjqjwtsjlhmdsj	姐们谁管你真假千金,我天生锦鲤好命第三季
+jmsgnzjqjwtsjlhmdsj	姐们谁管你真假千金,我天生锦鲤好命第四季
 jmshlgjswjs	救命闪婚老公竟是我教授
 jmshmwcsgjjtc	继母是豪门：我成四个姐姐团宠
 jmshtl	旧梦随海棠落
@@ -4832,7 +4832,6 @@ jqds	街区斗士
 jqdsy	激情的岁月
 jqdtcml	接亲当天成陌路
 jqdwlhswtqsksw	京圈等我离婚上位，他却失控索吻
-jqdx	坚强的心
 jqdxh	坚强的小孩
 jqdy	金钱第一
 jqdyjs	缉枪[电影解说]
@@ -6529,7 +6528,6 @@ jtgxzms	家庭关系证明书
 jtgy	金童（国语）
 jthbh	警探红白黑
 jthblts	今天航班零投诉
-jthj	街头悍将
 jthl	家庭护理
 jthlsmthdxqqbb	惊！逃荒路上每天和殿下亲亲抱抱
 jthw	惊天核网
@@ -7271,7 +7269,6 @@ jxjd	巨星嫁到
 jxjddyjs	吉祥酒店[电影解说]
 jxjddyjs	巨星嫁到[电影解说]
 jxjdfj	姜小姐的反击
-jxjdlbydnd	姜小姐的老板有点难带
 jxjdmqfqzz	江小姐独美前夫请自重
 jxjdphwzbmcxbb	觉醒拒当炮灰，我做保姆成香饽饽
 jxjdyjs	绞刑架[电影解说]
@@ -8299,6 +8296,7 @@ jyygcl	今夜，阳光灿烂
 jyyh	今夜宜婚
 jyyh	惊夜有囍
 jyyh	金言玉谎
+jyyhyhgx	靳爷隐婚,诱哄官宣
 jyyjy	京夜有佳音
 jyyl	家有一老
 jyyldjb	家有一老 短剧版

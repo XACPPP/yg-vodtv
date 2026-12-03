@@ -944,7 +944,6 @@ sdgy	商道国语
 sdgydxsh	师大公园地下社会
 sdh	三朵花
 sdha	撒旦：黑暗
-sdhbzlqjdbwzfldej	沈大花不装了，全家都被我整服了第二季
 sdhbzlqjdbwzfldsj	沈大花不装了，全家都被我整服了第三季
 sdhbzlqjdbwzfldsj	沈大花不装了，全家都被我整服了第四季
 sdhbzlqjdbwzfldwj	沈大花不装了,全家都被我整服了第五季
@@ -2449,6 +2448,7 @@ sgzggsj	三国志：关公(上集)
 sgzh	时光正好
 sgzhdjb	时光正好（短剧版）
 sgzhl	深宫重华录
+sgzhldj	深宫重华录第二季
 sgzhq	神鼓镇魂曲
 sgzhyjn	时光正好遇见你
 sgzhyjndej	时光正好遇见你第二季
@@ -3266,7 +3266,6 @@ shw	上海王2008
 shw	死后文
 shwc	水浒外传（1985）
 shwc	生化危城
-shwclmjco	死后我成了冥界CEO
 shwdjd	适合我的酒店
 shwdjddyjs	适合我的酒店[电影解说]
 shwdsltfw	死后我端上了铁饭碗
@@ -4797,7 +4796,6 @@ sldaddtm	善良的阿呆 动态漫
 sldazfz	神骡大闹脂粉阵
 sldbm	善良的表妹
 sldbt	失恋大不同
-sldbyghll	死了的白月光回来了
 sldbz	失落的部族
 sldc	杀戮赌场
 sldcb	衰落的城堡
@@ -5807,6 +5805,7 @@ smqf	双面弃妃
 smqh	水木清华
 smqhwjeqdfj	庶妹抢婚，我捡个乞当夫君
 smqj	双面棋局
+smqjjqzz	双面千金,京阙折枝
 smqjlww	双面千金洛莞莞
 smqm	尸魔敲门
 smqq	双面亲情
@@ -10332,6 +10331,7 @@ snzt	少年侦探
 snztdyjs	少年侦探[电影解说]
 snzts	少女侦探社
 snzxfcnqytbb	神女只想复仇，你却要她抱抱
+snzxqygb	圣女枕星青云诡簿
 snzy	十年知意
 snzy	少年，注意
 snzylmdej	少年正义联盟第二季
@@ -12078,6 +12078,7 @@ ssqnxzpdej	死神千年血战篇第二季
 ssqnxzphjt	死神 千年血战篇 -祸进谭
 ssqnxzphjt	死神 千年血战篇 -祸进谭-
 ssqnxzpxkt	死神千年血战篇-相克谭-
+ssqq	酸涩芊芊
 ssqr	杀手情人
 ssqr	殊死七日
 ssqrm	缩水情人梦
@@ -13063,6 +13064,7 @@ stwnsjxa	神探吴南2：世纪悬案
 stws	深潭往事
 stwsd	神探伍士德
 stwsj	史塔维斯基
+stwx	盛唐无邪
 stwyjztzdpyswg	双筒望远镜之兔子的朋友是乌龟
 stwzbzj	神瞳：我自辩忠奸
 stx	史塔西

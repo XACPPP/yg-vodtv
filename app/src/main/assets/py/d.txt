@@ -1331,6 +1331,7 @@ dfdj	巅峰对决
 dfdlcczqjtjsd	地府大佬穿成真千金，她巨沙雕
 dfdlcczqjtjsddej	地府大佬穿成真千金，她巨沙雕第二季
 dfdlcczqjtjsddlj	地府大佬穿成真千金,她巨沙雕第六季
+dfdlcczqjtjsddqj	地府大佬穿成真千金,她巨沙雕第七季
 dfdlcczqjtjsddsj	地府大佬穿成真千金,她巨沙雕第四季
 dfdlcczqjtjsddsj	地府大佬穿成真千金，她巨沙雕第三季
 dfdlcczqjtjsddwj	地府大佬穿成真千金,她巨沙雕第五季
@@ -3064,7 +3065,6 @@ dldlwcsjcsdtmh	斗罗大陆外传神界传说 动态漫画
 dldlwctmyxc	斗罗大陆外传唐门英雄传
 dldlzjdldtmh	斗罗大陆4终极斗罗 动态漫画
 dldlzrhz	斗罗大陆之燃魂战
-dldqc	达拉的青春
 dldqz	堕落的妻子
 dlds	德鲁大叔
 dldsgyb	德鲁大叔 国语版
@@ -4549,7 +4549,6 @@ drdfjd	大人的防具店
 drdfjddej	大人的防具店第二季
 drdfjdlm	大人的防具店（里面）
 drdqdjd	堕入地球的间谍
-drdqslsgdfc	锻刃定情深：乱世共渡风尘
 drdsg	栋仁的时光
 drdsggy	栋仁的时光国语
 drdsgyy	栋仁的时光粤语
@@ -5734,6 +5733,7 @@ dtszlqmdsj	大唐兕子来敲门第四季
 dtszxcx	大唐兕子寻厨仙
 dtszz	地铁四重奏
 dtszzdyjs	地铁四重奏[电影解说]
+dttdsgt	大逃脱：都市怪谈
 dttdsj	大逃脱第四季
 dttdwj	大逃脱第五季
 dtw	大突围

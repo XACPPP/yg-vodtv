@@ -245,6 +245,7 @@ elcmdyjs	恶灵春梦[电影解说]
 elcy	二两炊银
 eld	恶灵岛
 eldby	恶邻的报应
+eldxyl	恶龙的小月亮
 eldyjs	恶灵[电影解说]
 elg	饿狼谷
 elghyl	二郎,该喝药了
