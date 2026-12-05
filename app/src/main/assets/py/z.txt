@@ -1257,6 +1257,7 @@ zdxczdsj	指定幸存者第三季
 zdxczdyj	指定幸存者第一季
 zdxd	斩毒行动
 zdxdydb	这对兄弟有点彪
+zdxehnpzsbrl	嘴毒心更狠,女配重生不忍了
 zdxfbdszl	在大雪封闭的山庄里
 zdxfbdszldyjs	在大雪封闭的山庄里[电影解说]
 zdxjzxjsch	真大小姐只想净身出户
@@ -5148,6 +5149,7 @@ zmt	在迷途
 zmt	致命12天
 zmtccd	竹马他超宠的
 zmtckkdsxdej	宗门团宠:慷慨大师兄第二季
+zmtcldnxs	竹马他藏了多年心事
 zmtcxsy	主母她茶香四溢
 zmtes	致命托儿所
 zmtf	真命天妃
@@ -5875,6 +5877,7 @@ zqjtyxnx	真千金她野性难驯
 zqjtyxsy	真千金她一心事业
 zqjtyzyq	真千金她又争又抢
 zqjtzdcc	真千金她自带磁场
+zqjtzdgtadj	真千金她自带瓜田AI短剧
 zqjtzlyzq	真千金她自立又自强
 zqjtzmqbma	真千金她只谋权，不谋爱
 zqjtzqfcl	真千金她装穷翻车了
@@ -6876,6 +6879,7 @@ zshbzajjcst	重生后被渣男舅舅宠上天
 zshbzaqdksl	重生后被渣男情敌看上了
 zshbzasdtqysw	重生后被渣男死对头掐腰索吻
 zshcbhnjq	重生后宠爆虎女娇妻
+zshccphhwnnqlgs	枝上蘅_穿成炮灰后我拿捏清冷国师
 zshchqt	重生回车祸前18天
 zshclbzbyg	重生后成了霸总白月光
 zshclqcdxjc	重生后成了权臣的心尖宠
@@ -6909,6 +6913,7 @@ zshglxhjrcka	重生后，高冷校花竟如此可爱
 zshgmdjhxtsll	重生后，闺蜜的交换系统失灵了
 zshgmhtezhbdc	重生后，闺蜜和她儿子悔不当初
 zshgmtwjgza	重生后闺蜜替我嫁给渣男
+zshh	诸神黄昏
 zshhbhr	重生皇后不好惹
 zshhbhrzgl	重生皇后不好惹之归来
 zshhdbldfw	重生后回到八零当富翁
@@ -6928,6 +6933,7 @@ zshjhytcmbsl	重生换嫁：侯爷他长命百岁了
 zshjjcdttnffp	重生回见家长当天，她逆风翻盘
 zshjjgnybl	重生后将军贵女也摆烂
 zshjlggdqr	重生后，假老公跪地求饶
+zshjlqdldzxjadj	重生换嫁,冷情大佬的掌心娇AI短剧
 zshjmlt	追杀华金穆列塔
 zshjpqqwbyl	重生后极品前妻我不要了
 zshjqjdzsf	重生后假千金的100种死法
@@ -8318,6 +8324,7 @@ ztpd	侦探拍档
 ztpd	总统拍档
 ztpdyjs	止痛骗[电影解说]
 ztpmxwhwqxwy	诸天拍卖行,我好物倾销万域
+ztpmxwhwqxwydej	诸天拍卖行,我好物倾销万域第二季
 ztpxjtzjhzqrs	挣脱偏心家庭，中奖后重启人生
 ztqfwyzt	佐藤妻夫物语 佐藤
 ztqjoyj	总统千金欧游记
@@ -9218,6 +9225,8 @@ zycehnj	正月初二回娘家
 zycf	执意臣服
 zycfjxs	昨夜长风今消散
 zycfsjc	终有春风识劲草
+zycgzfqycdej	昭阳长公主:凤起雍朝第二季
+zycgzfqycdyj	昭阳长公主:凤起雍朝第一季
 zychhyjl	这一次,禾禾有家了
 zychj	再一次回家
 zychwwnzl	这一次皇位我拿走了
@@ -9958,6 +9967,7 @@ zzcc	蜘蛛巢城
 zzcczzccdyjs	蜘蛛巢城 蜘蛛巣城[电影解说]
 zzcdd	最终存档点
 zzcdwm	致最初的我们
+zzcfc	祖祖闯凡尘!
 zzch	抓住彩虹
 zzchdar	抓住彩虹的男人2015
 zzchdar	抓着彩虹的男人
@@ -10208,6 +10218,7 @@ zzlqnbyzaw	再重来，请你不要再爱我
 zzlr	转正恋人
 zzls	最终联赛
 zzlwj	栀栀落晚津
+zzlwjwjcldtgs	咒子来我家，我竟成了大唐国师
 zzlwwfsdmkdzdpmbm	涨租六万？我反手对面开店，赚得盆满钵满！
 zzly	壮志凌云
 zzly	壮志凌云1999
@@ -10464,6 +10475,7 @@ zzxzfwzjdlxwy	最终休止符～无止境的螺旋物语～
 zzxzhyz	蜘蛛侠：纵横宇宙
 zzxzhyzdyjs	蜘蛛侠：纵横宇宙[电影解说]
 zzxzjjwj	猪猪侠之囧囧危机
+zzxzjsxyxdsyj	猪猪侠之竞速小英雄 第十一季
 zzxzklrjdyj	猪猪侠之恐龙日记第一季
 zzxzskjy	猪猪侠之失控纪元
 zzxzxzr	蜘蛛侠：崭新之日

@@ -545,6 +545,7 @@ cchmemwfssxsz	穿成侯门恶母我反手扇醒世子
 cchmppdjwhdj	穿成会冒泡泡的九尾狐帝姬
 cchmqmwhhhhhh	穿成豪门亲妈我哈哈哈哈哈哈
 cchmwnztxzzbgl	穿成后妈文女主,她掀桌子不干了
+cchmzmnffpyml	穿成侯门主母,逆风翻盘赢麻了
 cchmzmwcljqbyg	穿成侯门主母，我成了京圈白月光
 cchnjyfghzfwyc	穿成悍女嫁渔夫,赶海致富旺渔村
 cchnjyfghzfwycdej	穿成悍女嫁渔夫,赶海致富旺渔村第二季
@@ -733,6 +734,7 @@ ccphhbsfpmzmybbdsj	穿成炮灰后：不是反派吗？怎么要抱抱第四季
 ccphhbsfpmzmybbdwj	穿成炮灰后：不是反派吗？怎么要抱抱第五季
 ccphhfpfwbk	穿成炮灰后反派非我不可
 ccphhfpttzzwqbb	穿成炮灰后，反派天天追着我求抱抱
+ccphhfqjkzy	穿成炮灰，侯府千金考状元
 ccphhkxjsw	穿成炮灰后，靠心机上位
 ccphhqjjxldej	穿成炮灰后,全家觉醒了第二季
 ccphhsjfjdzr	穿成炮灰化身家风教导主任
@@ -6157,6 +6159,7 @@ cxrmybh	沉香如梦夜不寒
 cxrs	持械入宋
 cxrsdej	持械入宋第二季
 cxrsdejadj	持械入宋:第二季AI短剧
+cxrsdlj	持械入宋：第六季
 cxrsdsj	持械入宋:第三季
 cxrsdsj	持械入宋:第四季
 cxrsdyjadj	持械入宋第一季AI短剧
@@ -6548,6 +6551,7 @@ cygdwkcscs	穿越古代，我靠抄诗成圣
 cygdwkmsdfqj	穿越古代,我靠美食带飞全家
 cygdwkycfzrnx	穿越古代，我靠一车肥猪肉逆袭
 cygdwkysrtzzwgl	穿越古代,我靠医术让太子自我攻略
+cygdwkzzcyfjjc	穿越古代,我靠妆造产业富甲京城
 cygdwxgymt	穿越古代，无限供应馒头
 cygdwxzhbz	穿越古代，无限召唤白粥
 cygdwysjcjxt	穿越古代，我有神级抽奖系统
@@ -7082,6 +7086,7 @@ cyysjhhxhqlj	穿越异世界，黑化校花请冷静
 cyyssjwjxjhxt	穿越妖兽世界，我觉醒进化系统
 cyyssjxtmysy	穿越异世:神级系统买一送一
 cyyssmsjwjbrrbbadj	穿越异兽圣母世界 我绝不任人摆布AI短剧
+cyyswclwrm	穿越异世,我成了万人迷
 cyyswjcwbdj	穿越御兽,我家宠物不对劲!
 cyyszmalzzdlfx	穿越御兽宗门,高冷尊主动了凡心
 cyyszxrzsdwjbbscsl	穿越御兽宗:心如止水的我竟被百兽缠上了
@@ -7151,6 +7156,7 @@ cyzxskbwx	超宇宙刑事卡邦 无限
 cyzxskbwxtykqzr	超宇宙刑事卡邦 无限：太阳哭泣之日
 cyzxskbwxwc	超宇宙刑事卡邦 无限 外传
 cyzxylr	炊烟之下遇良人
+cyzxyqsdrcdyj	穿越之咸鱼妾室的日常第一季
 cyzxzwqs	赤焰之心，灼我情深
 cyzy	出云之月
 cyzy	尘缘斩妖

@@ -430,6 +430,7 @@ adzjy	AI电子基因
 adzl	爱的着陆
 adzm	爱的证明
 adzqf	爱的诈欺犯
+adzs	爱的钟声
 adzsx	爱的斩杀线
 adztj	爱的暂停键
 adztjdyjs	爱的暂停键[电影解说]
@@ -525,6 +526,7 @@ aftmdyjs	安非他命[电影解说]
 aftxczbthdg	阿凡提新传之不听话的狗
 aftzqylx	阿凡提之奇缘历险
 afxbj	阿福寻宝记
+afxc	案发现场
 afxc	案发现场2
 afyblxjsj	案发11月：巴黎袭击事件
 afzc	阿飞正传
@@ -1436,13 +1438,17 @@ aqdcwzdyjs	爱情，到此为止[电影解说]
 aqdcwzygp	爱情，到此为止[预告片]
 aqdd	爱情大道
 aqdd	爱情对赌
+aqddbj	爱情岛第八季
 aqddej	爱情岛第二季
 aqddj	爱情的代驾
+aqddjj	爱情岛第九季
 aqddjtwb	爱情的代价台湾版
 aqddlj	爱情岛第六季
 aqddqj	爱情岛第七季
 aqddsj	爱情岛第三季
+aqddsj	爱情岛第十季
 aqddsj	爱情岛第四季
+aqddsyj	爱情岛 第十一季
 aqddwj	爱情岛第五季
 aqddwje	爱情岛第五季
 aqddyj	爱情岛第一季

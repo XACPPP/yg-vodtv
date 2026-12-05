@@ -1198,6 +1198,7 @@ ghcz	孤寒财主
 ghd	割喉岛
 ghd	鬼魂岛
 ghdbdsy	跟红顶白大三元
+ghdbzttwxs	狗皇帝别再偷听我心声！
 ghddyjs	割喉岛[电影解说]
 ghdej	光环第二季
 ghdhd	鬼吼断魂刀
@@ -2497,6 +2498,7 @@ gnsydyjs	孤女生涯[电影解说]
 gnsywzshhhwn	顾念：三爷我重生后还会吻你
 gntfn	闺女特烦恼
 gntgldyjs	鬼纳特归来[电影解说]
+gntmtdzssdls	宫女她每天都在社死的路上
 gntqxqnywwcsf	过年提取相亲女愿望，我成首富
 gntyy	怪你太耀眼
 gnwddjca	给你我的独家宠爱
@@ -4696,6 +4698,7 @@ gzq	公主裙
 gzqbcqtx	棺中起步：财倾天下
 gzqbzybfy	古镇奇兵之玉璧风云
 gzqc	公子倾城
+gzqdfndywykl	公主轻点罚，你的影卫要哭了
 gzqhj	公主请回家
 gzqjlggwkqmf	工资全交，老公给我开亲密付
 gzqlx	跟住去旅行

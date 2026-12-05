@@ -1425,6 +1425,7 @@ hfdyj	黄蜂第一季
 hfdyj	黑帆第一季
 hfdyjs	红帆[电影解说]
 hfdyjs	胡佛[电影解说]
+hfdykjsxsdzm	侯府第一课：教书先生当主母
 hfeyccd	侯府二爷超宠的
 hff	1122好夫妇
 hffb	合法副本
@@ -3153,6 +3154,7 @@ hl	黑料
 hlatwjhlkj	和离那天，我激活了空间
 hlatwjhlkjdwqf	和离那天,我激活了空间!带娃起飞2
 hlatwjhlkjdwqf	和离那天,我激活了空间!带娃起飞3
+hlatwjhlkjdwqf	和离那天,我激活了空间!带娃起飞4
 hlatwjhlkjdwqf	和离那天，我激活了空间！带娃起飞
 hlazm	花路阿朱妈
 hlb	好老板
@@ -3720,6 +3722,7 @@ hlywdyjs	狐狸与我[电影解说]
 hlyx	欢乐英雄
 hlyxrm	哈利与雪人马
 hlyyljr	欢乐野营两家人
+hlz	画廊主
 hlz	荷兰镇
 hlzc	幻乐之城
 hlzc	黄龙之村
@@ -6029,6 +6032,7 @@ hwbsgy	还我本色国语
 hwbygnylylpx	号外：白月光哪有联姻老婆香
 hwccjh	户外成长计划
 hwcdzsmdej	洪武朝的子孙们第二季
+hwcf	换位臣服
 hwcs	狐王传说
 hwcz	海外赤子
 hwda	洪武大案

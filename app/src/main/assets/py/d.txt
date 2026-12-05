@@ -1900,6 +1900,7 @@ dhhldgs	大坏狐狸的故事
 dhhldgsdyjs	大坏狐狸的故事[电影解说]
 dhhml	代号花木兰
 dhhn	大话红娘
+dhhsjwshhwdyj	大航海世界:我是航海王!第一季
 dhhwjwcsycldej	对话寒武纪:我成三叶虫了第二季
 dhhxhh	大荷花小荷花
 dhj	断魂剑
@@ -3065,6 +3066,7 @@ dldlwcsjcsdtmh	斗罗大陆外传神界传说 动态漫画
 dldlwctmyxc	斗罗大陆外传唐门英雄传
 dldlzjdldtmh	斗罗大陆4终极斗罗 动态漫画
 dldlzrhz	斗罗大陆之燃魂战
+dldqc	达拉的青春
 dldqz	堕落的妻子
 dlds	德鲁大叔
 dldsgyb	德鲁大叔 国语版
@@ -4549,6 +4551,7 @@ drdfjd	大人的防具店
 drdfjddej	大人的防具店第二季
 drdfjdlm	大人的防具店（里面）
 drdqdjd	堕入地球的间谍
+drdqslsgdfc	锻刃定情深：乱世共渡风尘
 drdsg	栋仁的时光
 drdsggy	栋仁的时光国语
 drdsgyy	栋仁的时光粤语
@@ -5718,6 +5721,7 @@ dtssj	第27天生死劫
 dtssjswdgqqf	顶头上司竟是我的过期前夫
 dtssjswdshlg	顶头上司竟是我的闪婚老公
 dtssjswhm	顶头上司竟是我后妈
+dtssjswjmadj	顶头上司竟是我家猫AI短剧
 dtssjswlp	顶头上司竟是我老婆
 dtssnn	等她岁岁年年
 dtssygwhjgn	顶头上司要跟我回家过年
@@ -7728,6 +7732,7 @@ dzmj	岛中迷局
 dzmjtw	戴着面具跳舞
 dzmshdar	带着魔术盒的男人
 dzmsjhm	带着萌孙嫁豪门
+dzmwdztmjxmjcsjtc	道祖萌娃带着秃毛鸡寻母,竟成三界团宠
 dzn	大宅男
 dzn	等着你
 dzndyjs	等着你[电影解说]

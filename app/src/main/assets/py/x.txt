@@ -893,6 +893,7 @@ xctgd	小丑特工队2
 xcth	西城童话
 xctj	喜从天降
 xcttwxs	校草偷听我心事
+xctyjtmtfyybfl	小船通异界,她卖汤粉一夜暴富了
 xctz	新常态阵
 xctz	现场铁证
 xctzdg	心藏甜，自带光
@@ -975,6 +976,7 @@ xczszcrtd	乡村重生之出人头地
 xczwwzxkfd	校草追我，我只想开分店
 xczxgdyjs	乡村照相馆[电影解说]
 xczy	小丑之夜
+xczywtz	幸存者与我同在
 xczyx	幸存者游戏
 xczz	星厨之战
 xczztxd	先扯证,再谈心动
@@ -2920,6 +2922,7 @@ xjbbsdqywtdyjs	星际宝贝2：史迪奇有问题[电影解说]
 xjbbzjrw	星际宝贝：终极任务
 xjbcs	小姐不藏私
 xjbcw	星际飚车王
+xjbczsshq	雪嫁边尘之岁岁和亲
 xjbh	行迹变幻
 xjblwy	仙君别来无恙
 xjbq	湘江北去
@@ -4615,6 +4618,7 @@ xncdyjs	信浓川[电影解说]
 xncfb	效年出发吧
 xncfcrl	许你春风藏热恋
 xncfym	许你春风野马
+xnchar	许你此后安然
 xncq	侠女传奇
 xncqgy	侠女传奇国语
 xncsl	寻女朝圣路
@@ -4876,6 +4880,7 @@ xphrj	小屁孩日记3
 xphrjdyjs	小屁孩日记2[电影解说]
 xphrjdyjs	小屁孩日记[电影解说]
 xphrjldlkgz	小屁孩日记：罗德里克规则
+xphrjsdjdbz	小屁孩日记：圣诞节大暴走
 xpja	新攀旧爱
 xpjbzy	新：破镜不重圆
 xpjdj	小皮匠登基
@@ -6032,6 +6037,7 @@ xsmbsdyj	新神秘博士第一季
 xsmddlzj	新说牡丹灯笼2：再见
 xsmg	血色玫瑰
 xsmgznzbdd	血色玫瑰2之女子别动队
+xsmjdprttskadj	小师妹驾到,旁人统统闪开!AI短剧
 xsmjdttsk	小师妹驾到通通闪开
 xsmjh	小生梦惊魂
 xsmjhdyjs	小生梦惊魂[电影解说]
@@ -7595,6 +7601,7 @@ xxnjyyygrzb	像犀牛角一样一个人走吧
 xxnlls	谢谢您，林老师
 xxnnzsl	嬛嬛，娘娘重生了
 xxnp	夏夏女配
+xxnpbddjs	修仙女配不当垫脚石
 xxnpdmhsh	修仙女配的没好生活
 xxnwf	吸血女王蜂
 xxnwnw	谢谢你温暖我
@@ -7743,6 +7750,7 @@ xxwcbyglngfp	昔安行:我才不要攻略那个反派!
 xxwcdej	心许晚辞第二季
 xxwdctnkg	修仙:我的词条能开挂
 xxwdctnkgdej	修仙:我的词条能开挂第二季
+xxwdctnkgdlj	修仙:我的词条能开挂第六季
 xxwdctnkgdsj	修仙:我的词条能开挂第三季
 xxwdctnkgdsj	修仙:我的词条能开挂第四季
 xxwdctnkgdwj	修仙:我的词条能开挂第五季
@@ -9146,6 +9154,7 @@ xzjs	限制级100岁
 xzjsdejshcxwykt	瞎子剑圣第二季，山海藏墟，无眼窥天
 xzjsdsjshcxwykt	瞎子剑圣第三季，山海藏墟，无眼窥天
 xzjsdsjshcxwykt	瞎子剑圣第四季，山海藏墟，无眼窥天
+xzjsdwjshcxwykt	瞎子剑圣第五季,山海藏墟,无眼窥天
 xzjsdyjshcxwykt	瞎子剑圣第一季，山海藏墟，无眼窥天
 xzjslwsml	仙尊降世沦为上门郎
 xzjss	限制级杀手

@@ -844,6 +844,7 @@ sdcy	神的测验3
 sdcy	神的测验4
 sdcy	神的测验5
 sdcyjqdyjs	速度超越激情[电影解说]
+sdcyrb	神的测验 日版
 sdczfwzzjtbh	四大才子番外之真假唐伯虎
 sdcztjptlny	上帝存在，她叫佩特鲁尼娅
 sdd	三大队
@@ -944,6 +945,7 @@ sdgy	商道国语
 sdgydxsh	师大公园地下社会
 sdh	三朵花
 sdha	撒旦：黑暗
+sdhbzlqjdbwzfldej	沈大花不装了，全家都被我整服了第二季
 sdhbzlqjdbwzfldsj	沈大花不装了，全家都被我整服了第三季
 sdhbzlqjdbwzfldsj	沈大花不装了，全家都被我整服了第四季
 sdhbzlqjdbwzfldwj	沈大花不装了,全家都被我整服了第五季
@@ -1678,6 +1680,7 @@ seybzhcghzw	善恶有报，重回89成赶海之王
 seydyjs	三个月[电影解说]
 seydyjs	十二夜[电影解说]
 seyejwgt	生恩养恩，皆为归途
+seyfqs	十二月风起时
 seyhddlt	十二夜2：回到第零天
 seyhffsj	十二元盒饭翻身记
 seyhybyfrbndjml	三个月婚约,薄爷夫人把你当姐妹了
@@ -1708,6 +1711,7 @@ sf	首付2012
 sf	首富
 sfadyjs	十分爱[电影解说]
 sfbbqye	首富爸爸穷养儿
+sfbdnpmfqj	0岁福宝叼奶瓶萌翻全家
 sfbj	尚方宝剑
 sfbjwdss	师父布局，我定生死
 sfbqsdgr	兽夫不？全是打工人！
@@ -2304,6 +2308,7 @@ sgsbjx	上古神兵：觉醒
 sgsdyjs	食鬼师[电影解说]
 sgsh	三国杀·幻
 sgsh	霜骨生花
+sgshbxndhesy	深宫锁狐:陛下您的皇儿是妖
 sgshswkdh	是股神还是网咖大亨
 sgsl	时光沙漏
 sgsn	手工少女！
@@ -3266,6 +3271,7 @@ shw	上海王2008
 shw	死后文
 shwc	水浒外传（1985）
 shwc	生化危城
+shwclmjco	死后我成了冥界CEO
 shwdjd	适合我的酒店
 shwdjddyjs	适合我的酒店[电影解说]
 shwdsltfw	死后我端上了铁饭碗
@@ -4112,6 +4118,7 @@ sjrywkzscdd	师姐如云：我靠作死成大帝
 sjs	十九岁
 sjs	十加十
 sjs	杀即生
+sjs	设计师
 sjsblwy	沈教授别来无恙
 sjsc	三进山城
 sjsc	三进山城2012
@@ -4796,6 +4803,7 @@ sldaddtm	善良的阿呆 动态漫
 sldazfz	神骡大闹脂粉阵
 sldbm	善良的表妹
 sldbt	失恋大不同
+sldbyghll	死了的白月光回来了
 sldbz	失落的部族
 sldc	杀戮赌场
 sldcb	衰落的城堡
@@ -9589,6 +9597,7 @@ snkyjszgsbwlsdratms	2023斯诺克英锦赛资格赛 本·沃拉斯顿6-1瑞安·
 snkyjszgsbwlsdretmslz	2023斯诺克英锦赛资格赛 本·沃拉斯顿6-1瑞恩·托马森 20231120（李照）
 snkyjszgsbylmstfdhm	斯诺克英锦赛资格赛 白雨露6-1穆斯塔法·多汉姆 20251122
 snkyjszgscypbwlsd	2023斯诺克英锦赛资格赛 曹宇鹏4-6本·沃拉斯顿 20231121
+snkyjszgsdeldwlllzt	斯诺克英锦赛资格赛第二轮:大卫·利利5-6罗泽涛
 snkyjszgsdeljadnkwesjsmklj	斯诺克英锦赛资格赛第二轮112进80 安东尼·科瓦尔斯基1-6山姆·克雷吉 20251124
 snkyjszgsdeljaetmqjzjw	斯诺克英锦赛资格赛第二轮112进80 阿尔特米·齐津6-3张家玮 20251124
 snkyjszgsdeljaknsswdfhews	斯诺克英锦赛资格赛第二轮112进80 阿卡尼·宋沙瓦3-6蒂芬·霍尔沃斯 20251124
@@ -9622,6 +9631,9 @@ snkyjszgsdeljwycfjj	斯诺克英锦赛资格赛第二轮112进80 王雨晨3-6傅
 snkyjszgsdeljyspltxecdklstd	斯诺克英锦赛资格赛第二轮112进80 伊什普利特·辛格·查达6-4克里斯·托顿 20251123
 snkyjszgsdeljzksedknb	斯诺克英锦赛资格赛第二轮112进80 扎克·舒尔第6-0康纳·本 20251124
 snkyjszgsdeljzllklhlstxe	斯诺克英锦赛资格赛第二轮112进80 朱利安·勒克莱6-5哈里斯·塔希尔 20251124
+snkyjszgsdellhtansslkd	斯诺克英锦赛资格赛第二轮:吕昊天VS阿什利·卡蒂
+snkyjszgsdelskttnsnsdkzkf	斯诺克英锦赛资格赛第二轮:斯科特·唐纳森VS安东·卡扎科夫
+snkyjszgsdelyabesxyc	斯诺克英锦赛资格赛第二轮:伊安·伯恩斯6-1许医尘
 snkyjszgsdjhdnewes	2023斯诺克英锦赛资格赛 丁俊晖6-4丹尼尔·威尔斯 20231120
 snkyjszgsdjhdneweslz	2023斯诺克英锦赛资格赛 丁俊晖6-4丹尼尔·威尔斯 20231120（李照）
 snkyjszgsdlamlblexn	斯诺克英锦赛资格赛 迪伦·埃默里6-1布莱恩·西尼 20251122
@@ -11883,6 +11895,7 @@ sslydyjs	丧尸乐园[电影解说]
 sslyl	谁杀了雅拉
 sslysl	水上乐园杀戮
 sslysldyjs	水上乐园杀戮[电影解说]
+sslyxjdys	谁杀了银行家的遗孀？
 sslznpfp	兽世恋综女配翻盘
 sslzxfzzjzry	十岁老祖下凡,重整家族荣耀
 sslzzmmtx	神算老祖宗名满天下
@@ -12250,6 +12263,7 @@ sstc	岁岁甜橙
 sstcdyjs	丧尸屠城[电影解说]
 sstchzzxgf	兽世团宠:狐崽崽想干饭
 sstcjbhzmcwrg	撕碎团宠剧本后，竹马宠我入骨
+sstcyzdjjdhrcdyj	兽世团宠幼崽的基建囤货日常第一季
 sstcz	神兽踏仇宗
 sstddsjwg	素手提灯渡世间万鬼
 sstdej	噬神塔第二季
@@ -13424,6 +13438,7 @@ swnhztsdyjs	死亡男孩侦探社[电影解说]
 swnjscs	十万年剑神出山
 swnx	神王逆袭
 swnxl	十五年心链
+swnxyycfsadj	十万年咸鱼,一朝封神AI短剧
 swnyy	食为奴粤语
 swnzj	身为女主角！
 swpd	死亡派对
@@ -15530,6 +15545,7 @@ szny	水中女妖
 sznydjsqbfhl	沈总你养的金丝雀变凤凰了
 sznzqjmfqywrgt	杀猪娘子娶进门,扶起一屋软骨头
 szpa	宋之偏爱
+szpadej	宋之偏爱第二季
 szpajzb	宋之偏爱(80集正版)
 szpc	双重赔偿
 szpcdyjs	双重赔偿[电影解说]
