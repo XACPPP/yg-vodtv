@@ -2573,7 +2573,6 @@ xhktx	新虎口脱险
 xhkxdyj	嘻哈狂喜第一季
 xhl	小混乱
 xhl	小狐狸
-xhl	熊嗨了
 xhlaz	循环恋爱中
 xhldcl	雪花莲的初恋
 xhldsh	西葫芦的生活
@@ -8157,7 +8156,6 @@ xygdzrb	学园孤岛 真人版
 xygdzrbdyjs	学园孤岛 真人版[电影解说]
 xygfcghg	咸鱼贵妃宠冠后宫
 xygfzsdlxjn	西域蛊妃重生打脸心机女
-xyghz	夕阳古惑仔
 xygjdlsqy	瞎眼国舅的露水情缘
 xygjfdyjs	校园鬼降疯[电影解说]
 xygjsn	下一个就是你
@@ -8188,6 +8186,7 @@ xygy	心冤国语
 xygygp	幸运阁[预告片]
 xygys	新愚公移山
 xygz	校园规则
+xygzddbnwqbl	咸鱼公主夺嫡,别闹我起不来
 xygzdyjs	校园规则[电影解说]
 xyh	向阳·花
 xyh	血与汗

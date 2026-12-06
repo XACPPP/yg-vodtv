@@ -2264,6 +2264,7 @@ mjmxdgy	庙街妈兄弟国语
 mjmxdyy	庙街妈兄弟粤语
 mjmxmgdxwbfb	买进名校：美国大学舞弊风暴
 mjnbzxjlxy	满级农宝之小菊乐逍遥
+mjnddxdgl	满级女帝的现代攻略
 mjnh	米酒女孩
 mjnrzkp	摩羯女人最可怕
 mjnscfszlk	麻将女神传 粉碎者丽卡
@@ -4051,6 +4052,7 @@ mptsdyjs	冒牌天神[电影解说]
 mptthcltcxcn	孟婆投胎后成了团宠小厨娘
 mpw	马屁王
 mpwd	冒牌卧底
+mpwf	冒牌王妃
 mpwfwyqdcj	明判为妃：王爷请多赐教
 mpxj	冒牌小姐
 mpyc	冒牌院长
@@ -5395,6 +5397,7 @@ mtfsdsqdyjs	明天发生的事情[电影解说]
 mtfy	码头风云
 mtfy	码头风云2025
 mtfydyjs	码头风云[电影解说]
+mtfzsyz	迷途方知岁月真
 mtgh	瞒天过海
 mtghdyjs	瞒天过海[电影解说]
 mtghmrj	瞒天过海：美人计

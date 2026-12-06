@@ -1007,6 +1007,7 @@ tdss	剃刀杀神
 tdssh	她的私生活
 tdsx	天地诗心
 tdsxhwzjdwly	听懂兽心后我重建动物乐园
+tdsxjy	她的私心交易
 tdsxs	塔杜施先生
 tdsy	她的盛宴
 tdsy	她的盛焰
@@ -1287,6 +1288,7 @@ tf	313套房
 tf	听风
 tf	天罚
 tf	天罚2
+tf	天赋
 tf	头发
 tf	屠夫
 tf	屠夫2
@@ -1677,6 +1679,7 @@ thddk	桃花朵朵开
 thddsdxljdlq	逃婚大典，宿敌掀了家底来娶
 thdetwghclwyh	退婚第二天，我赶海成了万元户
 thdgs	鹈鹕的故事
+thdnjsjssy	退婚嫡女,竟是绝世神医
 thdnkcfyml	逃婚嫡女靠吃饭赢麻了
 thdrqzcmcz	退婚当日乔总拆门撤资
 thdrwjbyqx	退婚当日我嫁白衣卿相
@@ -2924,7 +2927,6 @@ tldnw	推理的女王2
 tldq	逃离地球
 tldqjh	逃离地球计划
 tldrdyjs	贪婪的人[电影解说]
-tlds	套路大师
 tlds	铁笼斗士2026
 tldw	天牢地网
 tldw	天罗地网
@@ -3515,6 +3517,7 @@ tmzsdyjs	屠魔战士[电影解说]
 tmzshsx	唐门之神犼双雄
 tmzsyy	他们曾是演员
 tmzwrnzwszdr	她目中无人，哪知我是掌舵人
+tmzws	天命在我手
 tmzx	甜蜜之血
 tmzxa	他们在相爱
 tmzygx	她埋在月光下
@@ -4724,7 +4727,6 @@ tt	天梯
 tt	她途
 tt	豚跳
 tt	逃脱
-tt	逃脱2012
 tt	逃脱2024
 tt	逃脱（2024）
 tt	铁头
@@ -5236,7 +5238,6 @@ twnlx	泰王纳黎萱
 twnlx	泰王纳黎萱2
 twnlx	泰王纳黎萱4
 twnlx	泰王纳黎萱5
-twnlx	泰王纳黎萱6
 twnq	天网孽情
 twnsman	90天我拿什么爱你
 twnxdqetxlzs	通往内心的桥－儿童心理诊所－

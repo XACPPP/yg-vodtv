@@ -2059,6 +2059,7 @@ flqjgl	福禄千金归来2
 flqjhsqc	福禄千金，横扫全城
 flqjjmhn	福禄千金4将门虎女
 flqjlnjs	福禄千金3龙女降世
+flqjzjm	福禄千金镇将门
 flqlxj	佛莱契历险记
 flqnsdyj	风落俏年时第一季
 flqs	奋力求生
@@ -2974,6 +2975,13 @@ frgllzcy	夫人归来，楼总撑腰
 frgllzcydej	夫人归来,楼总撑腰第二季
 frhbqsztzfl	夫人好薄情，世子他追疯了
 frhkdjz	芙蓉花开待君折
+frhqrdej	富人和穷人第二季
+frhqrdlj	富人和穷人第六季
+frhqrdqj	富人和穷人第七季
+frhqrdsj	富人和穷人第三季
+frhqrdsj	富人和穷人第四季
+frhqrdwj	富人和穷人第五季
+frhqrdyj	富人和穷人第一季
 frhsdqcksyy	夫人会赊刀全城开始预言
 frhwhwbzzqj	幡然悔悟后我不做真千金
 frhwhwdcqsez	幡然悔悟后，我独宠亲生儿子
@@ -3012,6 +3020,7 @@ frmtdzzg	夫人每天都在装乖
 frmyjrfzlwts	夫人满眼旧人,傅总沦为替身
 frmzrrwfkjndrl	夫人莫装柔弱为夫看见你打人了
 frn	芙蓉女
+frndmjcbzl	夫人,您的马甲藏不住啦
 frndxxscbzl	夫人，您的小心思藏不住啦
 frnh	夫人难哄
 frnjsyyzzsl	夫人你家少爷又在作死了

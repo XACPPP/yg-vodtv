@@ -1027,7 +1027,6 @@ hdlwdyjs	虎胆龙威[电影解说]
 hdlwl	海底两万里
 hdlwldyjs	海底两万里[电影解说]
 hdlwzmw	虎胆龙威之迷惘
-hdlx	红灯陋巷
 hdlzdhtxcsyl	和顶流组队后，她先吃上瘾了
 hdm	滑动门
 hdm	红灯梦2010
@@ -1541,7 +1540,6 @@ hfp	嗨放派
 hfp	护肤品
 hfpbs	魂飞魄不散
 hfpbsdyjs	魂飞魄不散[电影解说]
-hfpdej	嗨放派第二季
 hfpdsj	嗨放派第三季
 hfpjlswsqy	好风凭借力，送我上青云
 hfpscdzj	嗨放派·生存对战季
@@ -1620,6 +1618,7 @@ hfzmxbrc	侯府主母洗白日常
 hfzmyzsc	侯府主母养崽手册
 hfzmzsdfqj	侯府主母重生，带飞全家
 hfzmzszdfpzq	侯府主母重生，宅斗翻盘掌权
+hfzmzxgq	侯府主母只想搞钱
 hfzmzxlsch	侯府主母在线辣手摧花
 hfzq	侯府作妻
 hfzqjsdcnd	侯府真千金是当朝女帝
@@ -5355,7 +5354,6 @@ hsm	哈斯木
 hsm	花水木
 hsmb	黑色面包
 hsmd	黑色名单
-hsmdt	和莎莫的500天
 hsmdtdyjs	和莎莫的500天[电影解说]
 hsmdyjs	花水木 ハナミズキ[电影解说]
 hsmf	海上孟府
@@ -6018,6 +6016,7 @@ hw	厚望
 hw	呼我
 hw	回温
 hw	海王
+hw	火旺
 hw	灰屋
 hw	灰网
 hw	猴娃

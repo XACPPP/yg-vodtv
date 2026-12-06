@@ -17,7 +17,6 @@ la	裸爱
 labbxsdej	恋爱保镖24小时第二季
 labd	恋爱宝典
 labf	恋爱兵法
-labf	恋爱兵法2012
 labf	恋爱辩法
 labflb	恋爱播放列表
 labflbdej	恋爱播放列表第二季
@@ -969,6 +968,7 @@ lde	练胆儿
 ldedyjs	浪荡儿[电影解说]
 ldehhxthl	老爹二婚后，系统慌了
 ldfb	猎毒风暴
+ldfb	猎毒风暴2
 ldfnd	伦敦父女档
 ldfxdf	老大夫 小大夫
 ldfxdf	老大夫小大夫
