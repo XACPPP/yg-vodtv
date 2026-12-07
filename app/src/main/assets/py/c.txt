@@ -11,6 +11,7 @@ ca	宠爱2024
 ca	尘埃2018
 ca	拆·案
 ca	拆案2
+ca	藏·爱
 ca	藏爱
 ca	错爱
 ca	错爱1987
@@ -938,6 +939,7 @@ ccyxy	超次元学院2
 ccyxydyj	超次元学院第一季
 ccyxzsgflcst	朝朝有喜之四个夫郎宠上天
 ccyybxl	从此月元不相离
+ccyyxhwx	超次元游戏 海王星
 ccyyxhwx	超次元游戏海王星
 ccyyxhwxcmnpnpdgxj	超次元游戏 海王星 ～充满涅普涅普的感谢祭～
 ccyyxhwxmyygdzqzh	超次元游戏 海王星 ～沐浴阳光的紫茄子花～
@@ -1142,6 +1144,7 @@ cdyjs	刺[电影解说]
 cdyldfg	从地狱来的法官
 cdyldfgdyjs	从地狱来的法官[电影解说]
 cdyssws	差点意思事务所
+cdysswsdej	差点意思事务所第二季
 cdyx	刺刀英雄
 cdyxqjyrdllt	厨刀与小青椒-一日的料理帖-
 cdyxqjyrdlltdej	厨刀与小青椒-一日的料理帖- 第二季
@@ -2284,6 +2287,7 @@ cjmss	超级魔术师
 cjmteds	超级毛特儿大赛
 cjmx	成就梦想
 cjmx	超级明星
+cjmx	超级明星2007
 cjmxbb	超级明星爸爸
 cjmzzym	错将明珠作鱼目
 cjn	出嫁女
@@ -2588,6 +2592,7 @@ ckdlms	残酷的浪漫史
 ckdlmsdyjs	残酷的浪漫史[电影解说]
 ckdm	残酷的梦
 ckdnh	超可动女孩1/6
+ckdnh	超可动女孩16
 ckdsh	此刻的生活
 ckdsxs	残酷的实习生
 ckdxr	残酷的夏日
@@ -3642,6 +3647,7 @@ cnzhjsdy	从那之后就是地狱
 cnzj	超能追缉
 cnzjbxj	尘泥怎解冰心洁
 cnzmdej	超能造梦 第二季
+cnzmdej	超能造梦第二季
 cnzmdyj	超能造梦第一季
 cnzndwrym	沉溺在你的温柔眼眸
 cnzq	超能足球
@@ -4028,6 +4034,7 @@ crhlysdej	超人和露易斯第二季
 crhlysdsj	超人和露易丝第三季
 crhlysdsj	超人和露易丝第四季
 crhlysdyj	超人和露易丝 第一季
+crhlysdyj	超人和露易丝第一季
 crhmr	超人：毁灭日
 crhprw	超人4：和平任务
 crhprwdyjs	超人4：和平任务[电影解说]
@@ -5390,6 +5397,7 @@ csydyjs	蝉时雨[电影解说]
 csyez	超神异能者
 csyfwkjbzjsw	穿书妖妃：我靠举报自救上位
 csygbzj	初识与告别之间
+csyglte	仓鼠与格蕾泰尔
 csygmfpfjcsy	穿书遇闺蜜,反派夫君宠上瘾
 csygp	传说[预告片]
 csyj	串烧冤家

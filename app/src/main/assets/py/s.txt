@@ -1921,6 +1921,7 @@ sfxd	私法行动
 sfxhn	食分喜欢你
 sfxmzk	师傅呷么子咯
 sfxs	示范销售
+sfxzjxqwxym	生父携重金寻亲,我选养母
 sfy	三分野
 sfy	顺风鱼
 sfycy	苏菲与朝阳
@@ -6161,6 +6162,7 @@ sncf	少年朝奉
 sncftxwys	手捻春风，他许我余生
 sncfwdhqmjkl	十年错付，我订婚青梅急哭了
 sncfwxywjclj	十年错付，我携亿万家产另嫁
+sncfycgw	十年错付,一朝归位
 sncfzsfh	三年错付,转身风华
 snch	庶女成凰
 sncjh	少女闯江湖
@@ -10679,6 +10681,7 @@ sqqsyy	四驱桥圣粤语
 sqqzdd	深潜强制倒带
 sqr	深潜日
 sqrdxyxs	苏清苒的向阳新生
+sqrjlyhj	双卿入卷,揽砚怀瑾
 sqrqynpa	深情入侵，予你偏爱
 sqrqynpadej	深情入侵，予你偏爱第二季
 sqrqynpadsj	深情入侵，予你偏爱第三季
@@ -12861,6 +12864,7 @@ stj	双瞳祭
 stj	神统记
 stjbjsjrjwwel	神瞳鉴宝，绝色佳人皆为我而来
 stjbkjcfxrt	神瞳鉴宝：开局踹飞仙人跳
+stjbljbzrxkjjxst	神瞳鉴宝录鉴宝真人秀,开局觉醒神瞳
 stjbqwclxzjzz	收徒就变强：我成了修真界至尊
 stjbqzgsztddl	收徒就变强，这个师尊她当定了
 stjbqzgsztddldyj	收徒就变强这个师尊她当定了第一季
@@ -12931,6 +12935,7 @@ stlktajbgndhhdyj	斯特莱克探案集：布谷鸟的呼唤第一季
 stlktajcdej	斯特莱克探案集：蚕第二季
 stlktajdsj	斯特莱克探案集第四季
 stlktajdwj	斯特莱克探案集第五季
+stlktajlddmb	斯特莱克探案集：流动的墓碑
 stlktajmhzxdlj	斯特莱克探案集：墨黑之心第六季
 stlktajzesydsj	斯特莱克探案集：罪恶生涯第三季
 stllsjdgmnsbh	沙特联联赛 吉达国民VS艾卜哈 20240519
@@ -13476,6 +13481,7 @@ swsddyjs	死亡山地[电影解说]
 swsdgs	税务所的故事
 swsfpwclqykx	说我是反派：我成了气运克星
 swsfpwmjrczl	说我是反派，污蔑竟然成真了
+swsg	饰物书阁
 swshxzwjgg	死亡三号线之危机公关
 swshxzzzz	死亡三号线之最终章
 swshznf	守望山河终难复
@@ -13656,6 +13662,7 @@ swzy	死亡之域
 swzy	死亡之夜
 swzydyjs	死亡之夜[电影解说]
 swzz	死无罪证
+swzz	私吻栀子
 swzzemt	守望者：罪恶迷途
 swzzemtdyjs	守望者：罪恶迷途[电影解说]
 sx	三笑

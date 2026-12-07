@@ -949,6 +949,7 @@ aljc	安澜进城
 aljs	阿拉姜色
 aljsdyjs	阿拉姜色[电影解说]
 aljshn	暗恋·橘生淮南
+aljshn	暗恋·橘生淮南2021
 aljshn	暗恋橘生淮南（2021）
 alk	埃丽卡
 alk	艾丽卡
@@ -1007,6 +1008,7 @@ alsjbjx	阿拉斯加北极熊
 alsjdtjdej	阿拉斯加大淘金 第二季  (2011)
 alsjdtjdjj	阿拉斯加大淘金第九季
 alsjqq	爱来时静悄悄
+alsjrb	阿拉斯加日报
 alsjscz	阿拉斯加生存战
 alsjysdwjy	阿拉斯加野生动物救援
 alsjysdwjydej	阿拉斯加野生动物救援第二季
@@ -1576,6 +1578,7 @@ aqmbx	爱情面包屑
 aqmc	爱情牧场
 aqmf	爱犬莫福
 aqmfs	爱情魔发师
+aqmh	爱情盲盒
 aqmhh	爱情梦幻号
 aqmjmxxzlqgz	《爱阡陌》揭秘选秀之路潜规则
 aqmlt	爱情麻辣烫
@@ -1598,6 +1601,7 @@ aqmxdlj	爱情盲选第六季
 aqmxdqj	爱情盲选第七季
 aqmxdsj	爱情盲选 第十季
 aqmxdsj	爱情盲选第三季
+aqmxdsj	爱情盲选第四季
 aqmxdsyj	爱情盲选 第十一季
 aqmxdwj	爱情盲选第五季
 aqmxdyj	爱情盲选第一季
@@ -1722,6 +1726,7 @@ aqyj	阿奇一家
 aqyjjzy	2023爱奇艺尖叫之夜
 aqyjjzy	2024爱奇艺尖叫之夜
 aqyjjzy	2025爱奇艺尖叫之夜
+aqyjjzy	2026爱奇艺尖叫之夜
 aqyly	爱情与灵药
 aqyly	爱情与灵药2010
 aqylydyjs	爱情与灵药[电影解说]
@@ -1730,6 +1735,7 @@ aqyw	爱情尤物
 aqyx	爱情游戏
 aqyx	爱情银行
 aqyxgj	爱情游戏诡计
+aqyxyzdsz	爱情与信仰之第三者
 aqyxyzhrex	爱情与信仰之华人儿媳
 aqyy	爱情有约
 aqyyc	爱情与遗产
@@ -2189,6 +2195,7 @@ axfc	暗香浮沉
 axhs	暗巷回声
 axjbttxshwyzlyl	安小姐被偷听心声后，乌鸦嘴灵验了
 axjh	傲啸江湖
+axjl	爱侠降临
 axjsgc	安心即是归处
 axl	暗香来
 axl	阿修罗
@@ -2727,6 +2734,7 @@ azlwd	爱在零纬度
 azlyc	爱再来一次
 azlycdyjs	爱再来一次[电影解说]
 azlyz	爱在礼仪中
+azmga	爱之目光 愛のまなざしを
 azmhdw	阿滋漫画大王
 azmmxcj	爱在茫茫星辰间
 azmrf	爱子莫若父

@@ -1078,6 +1078,7 @@ fgxgedwj	法国小馆儿第五季
 fgxgedyj	法国小馆儿第一季
 fgxngwzkqf	凤归：侠女归位揍哭全府
 fgxs	法国香颂
+fgxsqaf	反骨先生请安分
 fgxsqlsa	风过杏山，千里思安
 fgxszhlsm	符狗下山之画灵师妹
 fgy	凤归云
@@ -1220,6 +1221,7 @@ fhj	风华鉴
 fhjb	非黑即白
 fhjcedyj	繁花烬处，恩断义绝
 fhjcjzx	浮华尽处见真心
+fhjczdyhhddsrj	凤还今朝之大虞皇后的都市日记
 fhjd	烽华绝代
 fhjd	繁华酒店
 fhjd	风华绝代
@@ -4406,6 +4408,7 @@ fyshz	凤驭山河昭
 fysjysjyn	风雨散尽，余生皆予你
 fysl	飞越苏联
 fyslx	风雨双流星
+fysmlhzr	飞越生命：灵魂重燃
 fysn	枫叶少年
 fyspt	风雨沙坡头
 fyss	浮云世事

@@ -1001,10 +1001,12 @@ tdsmj	天地神魔劫
 tdsmmg	他的失明玫瑰
 tdsmpat	她的神明偏爱她
 tdsqcrj	薙刀社青春日记
+tdsqsbhjgdhy	他的深情,是标好价格的谎言
 tdsqtbp	他的深情，她不配
 tdsqy	他的深情眼
 tdss	剃刀杀神
 tdssh	她的私生活
+tdssttdd	他的双手通天达地
 tdsx	天地诗心
 tdsxhwzjdwly	听懂兽心后我重建动物乐园
 tdsxjy	她的私心交易
@@ -1711,6 +1713,7 @@ thfs	头号粉丝2026
 thfsdwht	100天后分手的我和他
 thfw	头号绯闻
 thfx	太昊伏羲
+thfysbfp	特惠房源,恕不奉陪
 thg	她很乖
 thgddej	醍醐灌顶第二季
 thgddyj	醍醐灌顶第一季
@@ -1721,6 +1724,7 @@ thglwhwdtdm	桃花观里,我和我的徒弟们
 thglwhwdtdmdej	桃花观里,我和我的徒弟们第二季
 thglxdjclwddxls	太后归来，先帝竟成了我的大学老师
 thglzhhle	天后归来之黄昏恋歌
+thgmaqxwfstqhl	她和闺蜜爱骑行,我放手她却慌了
 thgsxj	童话故事下集
 thgtzd	她很乖，她装的
 thgywzzst	退婚高阳，我执掌盛唐
@@ -1997,6 +2001,7 @@ thzdwj	童话镇第五季
 thzdyj	童话镇第一季
 thzdzj	拓荒者的足迹
 thzf	桃花绽放
+thzhwbzwadt	退婚之后我不再为爱低头
 thzjx	棠花终见雪
 thzl	​汤河之恋​
 thzl	天河之恋
@@ -2927,6 +2932,7 @@ tldnw	推理的女王2
 tldq	逃离地球
 tldqjh	逃离地球计划
 tldrdyjs	贪婪的人[电影解说]
+tlds	套路大师
 tlds	铁笼斗士2026
 tldw	天牢地网
 tldw	天罗地网
@@ -3772,6 +3778,7 @@ tqdqwwfyzr	他弃定情网，我逢意中人
 tqdrwbzylsgyh	提亲当日，我把状元郎送给丫鬟
 tqdtm	踢球的她们
 tqdtshclmzq	退亲当天，梭哈彩礼买猪圈
+tqdtwmszjrbdj	提亲当天,我妈说这家人不对劲
 tqdwlxyt	叹气的亡灵想隐退
 tqdwlxytdej	叹气的亡灵想隐退第二季
 tqdyj	铁拳第一季
@@ -4693,6 +4700,7 @@ tszqwzw	透视之千万之王
 tszr	替身纸人2
 tszrjdyjs	天使在人间[电影解说]
 tszs	褪色之誓
+tszskygy	她山之石,可以攻玉
 tszsl	桃色追杀令
 tszsqzg	她是真神却装乖
 tszt	踏上征途2021
@@ -4727,6 +4735,7 @@ tt	天梯
 tt	她途
 tt	豚跳
 tt	逃脱
+tt	逃脱2012
 tt	逃脱2024
 tt	逃脱（2024）
 tt	铁头
@@ -5238,6 +5247,7 @@ twnlx	泰王纳黎萱
 twnlx	泰王纳黎萱2
 twnlx	泰王纳黎萱4
 twnlx	泰王纳黎萱5
+twnlx	泰王纳黎萱6
 twnq	天网孽情
 twnsman	90天我拿什么爱你
 twnxdqetxlzs	通往内心的桥－儿童心理诊所－
@@ -5490,6 +5500,7 @@ txjfsjq	偷心劫匪是娇妻
 txjg	铁血军歌
 txjgdej	天行九歌第二季
 txjgdyj	天行九歌第一季
+txjglqdd	唐小姐归来请低调
 txjgzydjz	天行九歌之驭鼎九州
 txjh	退休计划
 txjh	铁血军魂
