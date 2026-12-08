@@ -1182,6 +1182,7 @@ hdwldyjs	回到未来2[电影解说]
 hdwldyjs	回到未来3[电影解说]
 hdwldyjs	回到未来[电影解说]
 hdwlgy	回到未来（国语）
+hdwljazs	画地为牢,烬爱重生
 hdwmdbsnddyj	回到我们的八十年代第一季
 hdwns	魂断威尼斯
 hdwnsdyjs	魂断威尼斯[电影解说]
@@ -4097,6 +4098,7 @@ hmsmjtybpa	黑猫师妹今天也被偏爱
 hmsndlqjcr	昏迷三年，带领全家吃肉
 hmsnfyl	侯门少年风云录
 hmsnhssf	寒门少女横扫四方
+hmsnwzykqzx	昏迷三年,我终于看清真相
 hmsss	还没三十岁
 hmstwdxqsksas	寒门神童，我代写情书考上案首
 hmswsjtbpdyjs	9号秘事 万圣节特别篇[电影解说]
@@ -6797,6 +6799,7 @@ hychsebd	海、渔村和三个笨蛋
 hychyy	黑夜彩虹粤语
 hycj	好运春卷
 hyck	婚已成空
+hycl	荒野丛林
 hycpzx	谎言戳破真相
 hycq	火云传奇
 hycqdyjs	火云传奇[电影解说]
@@ -6999,6 +7002,7 @@ hygnaw	好一个你爱我
 hygnzzl	咁样过年至正路
 hygqbth	侯爷跪求不退婚
 hygqgm	好一个亲闺蜜
+hygqjmbshl	婚约过期姐妹不伺候了
 hygrm	何以故人梦
 hygs	婚姻故事
 hygsdyjs	婚姻故事[电影解说]

@@ -1773,6 +1773,7 @@ ygcacfpl	摇滚藏獒：乘风破浪
 ygcalsgm	摇滚藏獒：蓝色光芒
 ygcc	医冠楚楚
 ygcfdgs	一个船夫的故事
+ygcfjkwmzfdjzj	一根长发,揭开完美丈夫的局中局
 ygcl	有关沉沦
 ygcldrz	阳光灿烂的日子
 ygcldrzdyjs	阳光灿烂的日子[电影解说]
@@ -2984,6 +2985,7 @@ yhzx	银河之心
 yhzxlztgzxgb	影后追凶，陆总他甘做小跟班
 yhzxrw	银河之下热吻
 yhzy	约会之夜
+yhzy	野火逐泱
 yhzydyjs	约会之夜[电影解说]
 yhzygp	野孩子[预告片]
 yhzyysdyjs	一号自由勇士[电影解说]
@@ -3123,6 +3125,7 @@ yjdh	遇见敦煌
 yjdhh	永久的黄昏
 yjdhl	邀君渡红鸾
 yjdjs	一脚定江山
+yjdldpc	越界大佬的偏宠
 yjdljklyqjadj	一肩担两界,苦力养全家AI短剧
 yjdly	与君渡良夜
 yjdne	远嫁的女儿
@@ -3386,6 +3389,7 @@ yjqcxls	又见秦丞相李斯
 yjqddmzz	异界群敌 代码重组
 yjqddmzz	异界群敌代码重组
 yjqds	一家巧多事
+yjqj	一鉴千金
 yjqj	冤家亲家
 yjqlx	眼睛去旅行
 yjqlylr	远嫁千里遇良人
@@ -4005,6 +4009,7 @@ ylhj	幽零幻镜
 ylhjfbx	牙狼：黄金风暴 翔
 ylhjths	雨落寒阶听悔声
 ylhk	缘来花开
+ylhllhdgpzfl	要离婚了,老黄的股票涨翻了
 ylhlzy	牙狼：红莲之月
 ylhm	月落侯门
 ylhmszzjl	玉落侯门,深宅掌家路
@@ -4073,6 +4078,7 @@ ylksykddsj	亚莉克莎与凯蒂第三季
 ylksykddsj	亚莉克莎与凯蒂第四季
 ylksykddyj	亚莉克莎与凯蒂第一季
 ylksyxw	亚历克斯与夏娃
+yll	夜玲珑
 yll	妖铃铃
 yll	雨霖铃
 yllbbhr	隐龙老爸不好惹
@@ -5144,6 +5150,7 @@ ynjz	予你娇纵
 ynk	扬妮克
 ynkbgsdyjs	越南恐怖故事[电影解说]
 ynkcpjxsl	乙女卡池跑进现实了
+ynlcjyb	遇你,路从今夜白
 ynlm	夜念黎明
 ynlnyqq	愿你流年忆情浅
 ynlx	诱你沦陷
@@ -5404,6 +5411,7 @@ ypkcexqyclfjzm	应聘客串儿媳，却演成了傅家主母
 ypkl	一品狂龙
 ypklsda	伊普克雷斯档案
 ypkxfdl	一片苦心付东流
+yplc	一品良臣
 yplzs	一品猎罪师
 ypmbpypmty	一匹马奔跑，一匹马跳跃
 ypmxwzcglg	一盆毛血旺，砸出个老公
@@ -6331,6 +6339,8 @@ ysjszzdyj	异世界四重奏第一季
 ysjszzjcb	异世界四重奏剧场版
 ysjt	艺术警探
 ysjta	异世界探案
+ysjtdej	艺术警探 第二季
+ysjtsdtbp	艺术警探：2026圣诞特别篇
 ysjty	夜世界体验
 ysjwqktj	异世界温泉开拓记
 ysjwx	余生皆晚星
@@ -7515,6 +7525,7 @@ ywsczsxty	一屋三餐，重生惜团圆
 ywsd	欲望商店
 ywsdms	野武士的美食
 ywsdp	一碗水端平
+ywsds	因为是单身2
 ywsdyc	因为是第一次
 ywsfpdxjsyylmw	因为是反派大小姐所以养了魔王
 ywsgb	与往事干杯
@@ -7963,6 +7974,7 @@ yxjzy	于星降之夜
 yxjzyzzs	英雄戟之影子战士
 yxjzzaj	云小姐专治傲娇
 yxkckqlwfxqzdmm	银行卡存款清零，我发现妻子的秘密
+yxkcxkfwfxysnndmm	银行卡持续扣费,我发现已逝奶奶的秘密
 yxkns	浴血困牛山
 yxks	321游戏开始
 yxks	游戏开始
@@ -9546,6 +9558,7 @@ yzl	野猪岭
 yzl	野猪林
 yzl	鸢之恋
 yzlbwrmxyrdjl	夜之路标-围绕某嫌疑人的记录-
+yzlc	一种浪潮
 yzlcm	要做两次吗？
 yzlcmdyjs	要做两次吗？[电影解说]
 yzldej	玉昭令第二季

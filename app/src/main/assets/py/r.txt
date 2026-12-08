@@ -971,6 +971,7 @@ rnsbnbmnzcql	让你上班，你把美女总裁娶了
 rnsbndytshzc	让你上班你第一天闪婚总裁
 rnsbnqldtss	让你上班你娶了顶头上司
 rnscyw	若你说出愿望
+rnskdnzxbszl	让你送快递,你摘下冰山之莲
 rnslzmrngrsz	让你上恋综,没让你给人送终
 rnslzmrngrszadj	让你上恋综,没让你给人送终AI短剧
 rnsnkydlxzbzl	忍耐十年,科研大佬掀桌不装了
@@ -1606,6 +1607,7 @@ rxc	若熙传
 rxcadej	热血长安第二季
 rxcadyj	热血长安第一季
 rxcjzxn	若星辰皆指向你
+rxcqxxxzdfdl	热血传奇:乡下小子的奋斗路
 rxcx	热血痴心
 rxcxcbdzxks	入玄成仙，从不当赘婿开始
 rxdbthldgp	人 性大不同：荷兰德国篇

@@ -814,6 +814,7 @@ fephzcj	飞蛾扑火终成烬
 feq	法内情
 feqdjj	法内情大结局
 feqdyjs	法内情[电影解说]
+feqyj	芬恩奇遇记
 ferjdyjs	飞蛾日记[电影解说]
 fescq	凡尔赛传奇
 fesdej	凡尔赛 第二季（2017）
@@ -2307,8 +2308,10 @@ fmstyy	方谬神探粤语
 fmszq	浮梦试真情
 fmt	飞毛腿
 fmtc	蜂蜜甜橙
+fmtcbbclwwydgs	浮梦退场:保镖成了我唯一的归宿
 fmtddyj	封魔天帝第一季
 fmtgsls	飞毛腿冈萨雷斯
+fmtj	凤鸣天京
 fmtk	放牧天空
 fmtx	疯谋天下
 fmtxthnml	凤谋天下，太后逆命录
@@ -2750,6 +2753,7 @@ fqehdtwbhmsjdl	父亲二婚当天，我把后妈送进大牢
 fqehxmzhlxczj	父亲二婚小妈在婚礼现场捉奸
 fqfb	反千风暴
 fqfp	夫妻肺片
+fqfpdj	夫妻肺片 第二季
 fqfslzxtsw	肥妻翻身，厉总喜提上位
 fqfsxlcmysy	肥妻翻身小绿茶买一送一
 fqfwsnqwxsmhxs	非亲负我十年情，我携盛名换新生
@@ -3379,6 +3383,7 @@ fshqxjzzbf	分手后乔小姐专治不服
 fshqxsjhly	分手后乔先生急红了眼
 fshs	封神：祸商
 fshsgl	封神：画圣归来
+fshshlgjsqny	分手后闪婚,老公竟是前男友
 fshshzcccw	分手后闪婚总裁超宠我
 fshtcqjsbl	分手后团宠千金飒爆了
 fshtgxjtymys	分手后特工小姐她又美又飒
@@ -3649,6 +3654,7 @@ fsztwkctxx	凡手遮天:我靠词条修仙
 fsztwkctxxdej	凡手遮天,我靠词条修仙第二季
 fszw	锋尚之王
 fszw	风水之王
+fszwdej	风水之王第二季
 fszwzwjs	风水之王，紫薇降世
 fszxsgy	佛山赞先生国语
 fszy	赴死之宴
@@ -4683,6 +4689,7 @@ fzjqdyjs	复制娇妻[电影解说]
 fzjsbynw	风中聚散不由你我
 fzjt	凤掌九天
 fzjtgakm	封总今天挂男科没
+fzjtlhlm	傅总今天离婚了吗
 fzjtqqlm	傅总今天抢亲了吗
 fzjtrb	反转街头2人帮
 fzjxzzcq	傅总假戏真做宠妻

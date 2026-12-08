@@ -3312,6 +3312,7 @@ mmgt	萌猫归途
 mmgw	蒙面歌王
 mmgwc	妈妈跟我冲
 mmgwdmq	妈妈：怪物的母亲
+mmgwhjmj	蒙面歌王：黄金面具
 mmgx	秘密关系
 mmgxs	幕末高校生
 mmgxtb	秘密关系台版
@@ -3655,6 +3656,7 @@ mmzmygsrsj	秘密之门：仪轨杀人事件
 mmzmylgdd	妈咪，怎么有两个爹地
 mmzqdyjs	秘密之丘[电影解说]
 mmzqkl	妈妈，中秋快乐
+mmzs	秘密战士
 mmzshytx	秘密×战士 幻影甜心！
 mmzsqwjykwsmwzz	妹妹重生抢我机缘？可我是冥王崽崽
 mmzwdej	美妙之物第二季
@@ -4812,6 +4814,7 @@ msgd	美森谷地
 msgds	梦色糕点师
 msgdsdej	梦色糕点师第二季
 msggz	谋圣鬼谷子
+msgjswdzdnqs	面试官竟是我得罪的女骑手
 msglfysdyjs	马斯格雷夫仪式[电影解说]
 msglhwfzzgzbfdyj	末世归来,寒王妃专治各种不服第一季
 msgs	岷山诡事

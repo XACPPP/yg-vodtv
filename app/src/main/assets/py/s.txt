@@ -3401,6 +3401,7 @@ shycbwyzrj	深海渔场：鳖王养殖日记
 shycg	山河吟长歌
 shydtmm	闪婚影帝甜蜜蜜
 shyerc	神豪养儿日常
+shyf	守护一方
 shyfdjh	诗和远方的聚会
 shyh	试婚丫鬟
 shyhbpc	烧火丫鬟不爬床
@@ -5728,6 +5729,7 @@ smlx	食梦录像
 smlxdtmh	双面沦陷 动态漫画
 smlxjdyjs	沙漠历险记[电影解说]
 smlxt	森美旅行团
+smlxyc	上门龙婿叶辰
 smly	溯梦兰因
 smlynhdyjs	撒玛利亚女孩 사마리아[电影解说]
 smlyr	撒玛利亚人
@@ -10319,6 +10321,7 @@ snzdzzp	圣女贞德：战争篇
 snzfycwl	十年蛰伏，一朝为龙
 snzg	圣女之歌
 snzhp	神女杂货铺
+snzhwylxfx	四年之后,我有了新方向
 snzj	淑女之家
 snzjcsjhwtjh	庶女掌金册，三君护我踏京华
 snzjdfj	蛇年之绝地反击
@@ -12859,6 +12862,7 @@ sthtzdyjs	神探亨特张[电影解说]
 sthwbztjwf	三天后我不做替嫁王妃
 sthy	盛唐幻夜
 sthy	神探幻影
+sthzhwtqdmkj	三天后重回70,我提前囤满空间
 sthzmsyzsjzsl	时停！霍总秘书又在撒娇作死啦
 stj	双瞳祭
 stj	神统记

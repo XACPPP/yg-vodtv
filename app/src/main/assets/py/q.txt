@@ -690,6 +690,7 @@ qczc	青春之城
 qczdd	青春在大地
 qczdy	汽车总动员2014
 qczdy	汽车总动员2015
+qczfrdswnqmgzf	前朝宰辅入都市,唯念青梅共争锋
 qczg	青春之光
 qczg	青春之歌
 qczg	青春之歌1999
@@ -1312,6 +1313,7 @@ qhbjdyj	千谎百计第一季
 qhbjgy	千谎百计国语
 qhbjhwswxtqza	求婚被拒后，我手握系统娶真爱
 qhbjyy	千谎百计粤语
+qhbjzsh	切换吧济州生活
 qhbl	七侯笔录
 qhbl	乔和贝莉
 qhblw	奇幻芭蕾舞
@@ -3232,6 +3234,7 @@ qqjcc	奇巧计程车
 qqjccjcb	奇巧计程车剧场版
 qqjgm	千秋家国梦
 qqjhclzwhswd	权倾江湖,丛林之王横扫无敌
+qqjhlztxasws	权倾江湖,龙战天下傲世无双
 qqjhwbjqhswd	权倾江湖，我八极拳横扫无敌
 qqjhwcldjkx	权倾江湖，我成了顶级狂枭
 qqjj	亲戚姐姐

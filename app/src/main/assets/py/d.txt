@@ -1213,6 +1213,7 @@ deeesesedswyde	大儿二儿三儿四儿，都是王爷的儿
 defj	渡厄逢君
 deflzyfh	渡厄逢良,自有繁花
 degmm	第二个妈妈
+degxh	第二个信号
 degxtbzyjdn	第二个夏天，不再遇见的你
 degzr	第二个主人
 dej	1923第二季
@@ -2564,6 +2565,7 @@ djrs	道具人生
 djs	倒计时
 djs	倒计时2025
 djs	倒计时263
+djs	大祭司
 djs	定军山
 djs	杜鹃山
 djs	独角兽
@@ -3406,6 +3408,7 @@ dlz	冬来早
 dlz	地雷战
 dlz	多龙芝
 dlzadejdyjs	德里罪案 第二季[电影解说]
+dlzagsq	大佬总爱搞事情
 dlzb	堕落之堡
 dlzbtxdwl	大凉镇北:铁血帝王路
 dlzc	癫佬正传
@@ -5723,6 +5726,7 @@ dtsntxc	大唐少年天行传
 dtss	大唐诗圣
 dtssbhmeznbm	顶头上司变后妈儿子你别懵
 dtssclwdjz	顶头上司成了我的金主
+dtssdbygjswzj	顶头上司的白月光竟是我自己
 dtssj	第27天生死劫
 dtssjswdgqqf	顶头上司竟是我的过期前夫
 dtssjswdshlg	顶头上司竟是我的闪婚老公
@@ -6371,6 +6375,7 @@ dxjhmjglqnyqjqyl	大小姐换马甲归来,前男友全家求原谅
 dxjhnjsm	弟媳结婚你急什么
 dxjhyy	大笑江湖（粤语）
 dxjjdbpdnpbg	大小姐驾到别拼爹你拼不过
+dxjjdttsk	大小姐嫁到,通通闪开
 dxjjdttsk	大小姐驾到，通通闪开
 dxjjdzask	大小姐驾到渣男闪开
 dxjjsjjfg	大小姐九十九斤反骨
@@ -6403,6 +6408,7 @@ dxjt	喋血街头
 dxjtdyjs	喋血街头[电影解说]
 dxjtdzbq	大小姐她得罪不起
 dxjtgdtdldej	大小姐她给的太多了第二季
+dxjtgdtdldsj	大小姐她给的太多了第三季
 dxjthxalw	大小姐她好像暗恋我
 dxjtjbyl	大小姐她绝不原谅
 dxjtjctc	大小姐替嫁成团宠
@@ -7948,6 +7954,7 @@ dzxsmnzclsw	呆子下山，美女总裁赖上我
 dzxthqlxdcyzzr	带着系统回七零，先当村医再治人
 dzxtycnd	带着系统勇闯60年代
 dzxw	东张西望
+dzxwxmftdzl	大周仙王选妹夫头都炸了
 dzxxxs	大正小小先生
 dzy	大章鱼
 dzycx	电子云层下

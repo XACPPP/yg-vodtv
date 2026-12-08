@@ -4605,6 +4605,7 @@ zltjs	战略突击手
 zltqz	战略特勤组
 zltsj	007之雷霆杀机
 zltsjdyjs	007之雷霆杀机[电影解说]
+zlttwbdyb	这陆太太,我不当也罢
 zltzmchwbzkypl	撞了太子马车后，我抱着烤鸭跑了
 zltzsjqjhl	张老太重生记全家慌了
 zlwalddsswyxlg	糟了，我暗恋的大神是我游戏老公
@@ -6813,6 +6814,7 @@ zsglshjmwhq	战神归来守护绝美未婚妻
 zsglsxjfmzl	重生归来,四小姐锋芒再露
 zsglsxjjyqc	重生归来沈小姐惊艳全场
 zsglsxjtbzl	重生归来,四小姐她不装了
+zsglsxmhwdd	重生归来,师兄们护我登顶
 zsglszfnfwf	重生归来，世子妃虐翻王府
 zsgltsxjbzldej	重生归来,她四小姐不装了第二季
 zsgltsxjbzldsjwjp	重生归来,她四小姐不装了第三季完结篇
@@ -7736,6 +7738,7 @@ zswdd	这是我的岛
 zswddxsd	重生2002我的大学时代
 zswdej	朱砂吻第二季
 zswdfhsdnetqwdfm	重生1998，我的繁花时代  女儿唾弃我的坟墓
+zswdgnnffp	重生85:我带闺女逆风翻盘
 zswdhjsd	重生1998，我的黄金时代
 zswdkgrs	2002重生，我的开挂人生
 zswdl	重生武大郎
@@ -8075,6 +8078,7 @@ zszhwdnxrsl	转身之后：我的逆袭人生路
 zszhwwnedjlywwz	重生之后，我为女儿囤积了亿万物资
 zszhyx	再生 ～最后英雄～
 zszhztbjsbmsn	重生之孩子他爸竟是白毛少年
+zszhzyqy	转身之后,自有青云
 zszjbnwr	转身撞见八年温柔
 zszjfkhqj	重生2008:攥紧风口护全家
 zszjhsqssglz	只是在结婚申请书上盖了章
@@ -10390,6 +10394,7 @@ zzttdyjs	走走停停[电影解说]
 zzttl	蛀在糖糖裡
 zzttygp	走走停停[预告片]
 zztx	壮志童心
+zztx	执宰天下
 zztxmyj	周总他蓄谋已久
 zztxnbsdfpykyg	崽崽停下!你爸是大反派一口一个
 zztyy	站站停粤语

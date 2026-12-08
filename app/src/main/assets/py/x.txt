@@ -3145,6 +3145,7 @@ xjlsxbyrnslws	西甲联赛：西班牙人VS阿拉维斯20260131
 xjlsxbyrnsssa	西甲联赛 西班牙人VS奥萨苏纳 20241214
 xjlsxbyrnsssa	西甲联赛 西班牙人VS奥萨苏纳 20250901
 xjlsxbyrnstf	西甲联赛 西班牙人VS赫塔菲 20250419
+xjlsxbyrnstf	西甲联赛:西班牙人VS赫塔菲20261201
 xjlsxbyrnstf	西甲联赛：西班牙人VS赫塔菲20260321
 xjlsyyj	寻君路上遇冤家
 xjlx	镶金理想
@@ -6785,6 +6786,7 @@ xtxm	侠探西蒙
 xtxwl	新逃学威龙
 xtxwlwdgx	新逃学威龙：卧底高校
 xtxwtwnzjjhl	系统嫌我太窝囊，直接激活了
+xtxydbs	新同学有点本事
 xtxyzs	新推销员之死
 xtxzq	夏天协奏曲
 xtxzs	新甜心战士1994
