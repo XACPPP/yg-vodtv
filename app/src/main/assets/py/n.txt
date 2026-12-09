@@ -247,6 +247,7 @@ ncldxbmsglsn	农村来的小保姆是怪力少女
 ncldxdn	你迟来的许多年
 nclfcjfh	农村里飞出金凤凰
 nclhx	牛敞亮还乡
+ncllydzz	农场来了一堆祖宗
 nclrdej	纳粹猎人第二季
 nclrdyj	纳粹猎人第一季
 nclxwql	闹春莲萧舞起来
@@ -4110,6 +4111,7 @@ nztlf	女侦探连发
 nztls	女子推理社
 nztlsdej	女子推理社第二季
 nztlsdej	女子推理社第二季‎
+nztlsdsj	女子推理社 第三季
 nztlsdyj	女子推理社第一季
 nztmbrxxdgwzhnzjy	逆转天命：别人修仙打怪我专薅男主机缘
 nztmbrxxdgwzhnzjye	逆转天命:别人修仙打怪我专薅男主机缘二

@@ -1100,6 +1100,7 @@ tdxs	糖爹先生
 tdxsdylj	铁蛋消失的养老金
 tdxshhnwhqqb	徒弟，下山祸害你未婚妻去吧
 tdxshppxhn	听到心声后偏偏喜欢你
+tdxsthrs	她的心声太会惹事
 tdxszeyl	他的心声震耳欲聋
 tdxth	他的小桃花
 tdxwldtc	他的醒悟来得太迟
@@ -1821,6 +1822,7 @@ thlj	谈婚论嫁
 thljgrg	棠花落尽故人归
 thljyfn	桃花落尽又逢年
 thlkbbhz	天黑了，可爸爸还在
+thlnpdfpgl	退婚流女配的翻盘攻略
 thlsfbwmyjl	太好了是福宝，我们有救了
 thlspgwmyjl	太好了，是判官，我们有救了
 thlswclbqlbdqz	逃荒路上，我成了霸气老板的妻主
@@ -3035,7 +3037,6 @@ tlmjzs	铁勒马九壮士
 tlmk	逃离魔窟
 tlmkdyjs	逃离魔窟[电影解说]
 tlmsk	泰拉玛斯卡
-tlmtx	桃李满天下
 tlmzzf	跳龙门之争锋
 tlndsx	贪恋你的盛夏
 tlnh	陀螺女孩
@@ -3098,6 +3099,7 @@ tltb	同捞同煲
 tltbgy	同捞同煲国语
 tltbyy	同捞同煲粤语
 tltdd	逃离他的岛
+tltddbfzyldyj	她连天道都不放在眼里第一季
 tltgd	天龙特攻队
 tltgddyjs	天龙特攻队[电影解说]
 tltmlsqney	泰勒·汤姆林森：瞧你内样
@@ -3124,6 +3126,7 @@ tlxqdyjs	逃离猩球[电影解说]
 tlxqjb	逃离贤妻剧本
 tlxs	袒露新生
 tlxsqzs	套路先生请指示
+tlxtjszhjjctc	脱离系统金手指回家竟成团宠
 tlxxdnr	拖旅行箱的女人
 tlxz	天籁小镇
 tlxzd	逃离旋转岛
@@ -3210,6 +3213,7 @@ tm	逃命
 tm	铁门
 tmalsdyjs	甜美爱丽丝[电影解说]
 tmbb	甜蜜保镖
+tmbdymyyjxty	天命伴读:一梦一语皆循天意
 tmbf	天命不凡
 tmbgfyjdxtxcmd	兔谋不轨，傅爷家的小兔仙超萌的
 tmbj	甜蜜暴击
@@ -5969,6 +5973,7 @@ tyhy	甜有回音
 tyhydbb	太阳后裔的保镖
 tyhyszx	他以谎言试真心
 tyhywj	她以婚姻为局
+tyhzzsfwbjdyj	她以皇子之身,封王北境第一季
 tyj	棠野烬
 tyj	泰渝记
 tyjbcdwbaksnx	天眼鉴宝：从东莞保安开始逆袭
@@ -6504,6 +6509,7 @@ tzmy	瞳中魅影
 tzmztw	她在梦中跳舞
 tzndclsml	童贞男的初恋 神木丽
 tznfljryqjqs	太子你疯了，居然要娶九千岁
+tznfscslrs	铁掌农妇,扇出闪亮人生
 tzngzgb	他在逆光中告白
 tznhdhel	桃子男孩渡海而来
 tznr	天真男人

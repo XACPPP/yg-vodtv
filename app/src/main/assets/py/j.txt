@@ -656,7 +656,6 @@ jcr	继承人
 jcrj	警察日记
 jcrjdr	嫁错人，嫁对人
 jcrjdyjs	警察日记[电影解说]
-jcrs	交错人生
 jcrs	疾驰人生
 jcry	警察荣誉
 jcrzjjh	继承人拯救计划
@@ -2338,7 +2337,6 @@ jhwsxzwdxl	家和万事兴之我的新郎
 jhwxdxa	交换：危险的性爱
 jhx	烬痕香
 jhxcdyjs	旧恨新愁[电影解说]
-jhxcxntpl	结婚现场新娘逃跑了
 jhxd	江湖兄弟
 jhxdyjs	菊花香[电影解说]
 jhxdyjs	饥饿海峡[电影解说]
@@ -3517,6 +3515,7 @@ jldej	剑来 第二季
 jldej	家裂第二季
 jldfjchc	捡来的夫君超会宠
 jldfjqqcy	捡来的夫君权倾朝野
+jldfjstelgzmb	捡来的夫君是条恶龙该怎么办
 jldfjstz	捡来的夫君是太子
 jldfywlzghfdej	捡来的福运旺了整个侯府第二季
 jldfywlzghfdj	捡来的福运，旺了整个侯府第二季
@@ -4020,7 +4019,6 @@ jmfj	绝命反击
 jmfjdyjs	绝命反击[电影解说]
 jmfjn	旧梦赴锦年
 jmfkssczs	杰米·福克斯：适才之事
-jmfldxhsw	救命夫郎都想害死我
 jmfpttwyxyegjq	救命反派偷听我用谐音梗改剧情
 jmfq	假面夫妻
 jmfr	假面夫人
@@ -6087,6 +6085,7 @@ jstbbwmdsj	贾斯汀·比伯：我们的世界
 jstbgljcbwmgl	假死逃兵归来，家产被我卖光了
 jstdcds	敬盛堂的春大神
 jstdjb	金手套 短剧版
+jstdsnchh	救赎!她的少年超好哄
 jstdyjs	贾斯廷[电影解说]
 jstdyjs	金手套[电影解说]
 jstfyszgjj	既是土匪，又是镇国将军

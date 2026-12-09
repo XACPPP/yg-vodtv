@@ -2132,6 +2132,7 @@ awhdd	艾薇和豆豆
 awhddblbxk	艾薇和豆豆：芭蕾必修课
 awhddggkkz	艾薇和豆豆：鬼怪快快走
 awhqtwlbb	Ai未婚妻她武力爆表
+awhwwjbqsqswdyj	爱我恨我,玩家榜前十全是我第一季
 awjbxtd	爱我就别想太多
 awjpwkdy	爱我就陪我看电影
 awjrwkl	爱我就让我快乐
@@ -2736,7 +2737,6 @@ azlycdyjs	爱再来一次[电影解说]
 azlyz	爱在礼仪中
 azmga	爱之目光 愛のまなざしを
 azmhdw	阿滋漫画大王
-azmmxcj	爱在茫茫星辰间
 azmrf	爱子莫若父
 azmrm	爱子莫若母
 azmt	爱之迷途

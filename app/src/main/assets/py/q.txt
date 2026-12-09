@@ -211,6 +211,7 @@ qayz	亲爱一族
 qaz	乞爱者
 qaz	求爱者
 qazs	浅爱至深
+qazsdyj	浅爱至深第一季
 qb	奇兵
 qb	拳霸
 qb	拳霸2
@@ -1660,6 +1661,7 @@ qjglgmktwmg	千金归来：闺蜜开团我秒跟
 qjglhmegcbt	千金归来豪门哥哥宠不停
 qjgljjmwlh	千金归来舅舅们我来护
 qjgljsxhhwqj	千金归来，精神小伙护我全家
+qjglmjmjzdd	千金归来,满级马甲震帝都
 qjglmzzzwbf	千金归来：墨总追着我不放
 qjglnfyrh	千金归来，暖风拥入怀
 qjglnpdfj	千金归来：女仆的反击
@@ -2035,6 +2037,7 @@ qlcnfsj	七零丑女翻身记
 qlcnnzc	情落成泥碾作尘
 qlcs	潜龙出山
 qlcsjne	千里闯山救女儿
+qlcswgwbbltttqmdej	七零穿书我跟我爸爆了:糖糖糖青梅第二季
 qlcsynzjz	潜龙出山：一怒震九州
 qlcsyybsjxy	潜龙出山有眼不识金镶玉
 qlcszdsxl	潜龙出世之都市枭龙
@@ -3197,6 +3200,7 @@ qqgw	卿卿顾我
 qqgwdtm	全球高武·动态漫
 qqgxhwzhdf	前妻官宣后我重回巅峰
 qqgy	浅浅归聿
+qqgyjlwzegknt	全球诡异降临,我抓恶鬼开男团
 qqgz	茜茜公主
 qqgz	茜茜公主2
 qqgz	茜茜公主3
@@ -5297,6 +5301,7 @@ qyzms	青衣镇魔司
 qyznl	清月照南楼
 qyzrbg	亲犹在人不归
 qyzs	企业战士
+qyzsh	青玉案,枝上蘅
 qyzsshcjbfm	青云直上，闪婚超级白富美
 qyzsyxjsbht	全员重生：郁小姐誓不回头
 qyzw	契约之吻
@@ -5306,6 +5311,7 @@ qyzwydsj	犬勇者物语第三季
 qyzx	情欲之下
 qyzx	清冤昭雪
 qyzz	清誉昭昭
+qyzzszdkbxs	情意昭昭:邵总的哭包先生
 qz	全职
 qz	前奏
 qz	千子

@@ -2257,6 +2257,7 @@ djckjc	东京残酷警察
 djckjcdyjs	东京残酷警察[电影解说]
 djcx	东京残响
 djcxdyjwjxhlcjl	第九次心动预警：我家小狐狸成精了
+djcycjswfjyhg	夺娇,穿越成救赎王妃惊艳后宫
 djcz	大江沉重
 djczc	东京出租车
 djd	东极岛
@@ -3207,6 +3208,7 @@ dllzhj	杜拉拉追婚记
 dllzssnh	杜拉拉之似水年华
 dllztgl	渡灵：老祖她归来
 dllzymsdej	大楼里只有谋杀第二季
+dllzymsdlj	大楼里只有谋杀 第六季
 dllzymsdsj	大楼里只有谋杀第三季
 dllzymsdsj	大楼里只有谋杀第四季
 dllzymsdsjdyjs	大楼里只有谋杀 第四季[电影解说]
@@ -5560,6 +5562,7 @@ dthjdytcnmd	大唐皇家第一团宠尼命哒
 dthjdytcnmd	大唐，皇家第一团宠尼命哒
 dthxw	大唐好贤王
 dthxzwjjstzfadj	大唐憨婿之我姐姐是太子妃AI短剧
+dthxzwjjstzfdej	大唐憨婿之我姐姐是太子妃第二季
 dthydj	单挑荒野第一季
 dthydj	单挑荒野第二季
 dthyjj	单挑荒野绝境

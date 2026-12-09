@@ -583,6 +583,7 @@ sclselcs	山村老尸3：恶灵缠身
 sclselcsdyjs	山村老尸3：恶灵缠身[电影解说]
 sclsszeg	山村老尸2：色之恶鬼
 sclsszegdyjs	山村老尸2：色之恶鬼[电影解说]
+scm	狮城谜案
 scm	蛇草莓
 scmgc	说唱梦工厂
 scmgzdyjs	杀出魔鬼镇[电影解说]
@@ -5301,6 +5302,7 @@ slxmlbyywndgymsd	塑料兄妹俩不语，一味拿大哥颜面扫地
 slxmlbyywndgymsddej	塑料兄妹俩不语，一味拿大哥颜面扫地第二季
 slxmlbyywndgymsddsj	塑料兄妹俩不语,一味拿大哥颜面扫地第四季
 slxmlbyywndgymsddsj	塑料兄妹俩不语，一味拿大哥颜面扫地第三季
+slxmlbyywndgymsddwj	塑料兄妹俩不语,一味拿大哥颜面扫地第五季
 slxmsklxkx	塑料兄妹上啃老下啃小
 slxmsklxkxttzh	塑料兄妹，上啃老下啃小天天整活
 slxs	松庐相守
@@ -5417,7 +5419,6 @@ slzsdyjs	死灵之书[电影解说]
 slzsdyjs	闪灵战士[电影解说]
 slzsjznx	苏林重生记之逆袭
 slztygnr	山林中头一个女人
-slztzttzs	神龙征途之通天战神
 slzwkgmbdmjt	上流罪网：跨国名表盗卖集团
 slzwtnxbtx	神龙助我，土妞寻宝天下
 slzz	双龙争珠
@@ -6149,7 +6150,6 @@ snbtklxjdyj	史努比太空历险记第一季
 snbtklxjdyjzwpy	史努比太空历险记第一季中文配音
 snbtyy	师奶兵团粤语
 snbw	十年不晚
-snbwdjb	十年不晚 短剧版
 snbxdsj	史努比秀第三季
 snbxdyj	史努比秀第一季
 snbz	少年包拯
@@ -10786,6 +10786,7 @@ sqygp	沙丘2[预告片]
 sqyh	深情诱惑
 sqyjhbpzdlcst	失去眼镜后，被偏执大佬宠上天？
 sqykj	上青云,科举
+sqykjdej	上青云,科举第二季
 sqyl	深情陨落
 sqyq	三枪隐情
 sqyqp	尸囚狱：前篇
@@ -11209,6 +11210,8 @@ ssayswdyjs	杀手阿一 殺し屋1[电影解说]
 ssazzl	深山改造之路
 ssbam	生死巴拿马
 ssbampamdyjs	生死巴拿马 Panama[电影解说]
+ssbbx	随身百宝箱
+ssbbxdej	随身百宝箱第二季
 ssbcdz	食神·百厨大战
 ssbcgs	谁是宝藏歌手
 ssbcgshkb	谁是宝藏歌手 嗨看版
@@ -12197,6 +12200,7 @@ sssfxylqmttplcm	三十岁佛系养老，青梅天天跑来踹门
 sssgy	生死讼国语
 sssh	杀神十号
 sssh	生死圣皇
+ssshjh	神兽守护计划
 ssshwyddbhgjjdsj	生死圣皇：我一鼎打爆荒古禁忌第三季
 sssj	时尚世家
 sssj	生死瞬间
@@ -12367,6 +12371,7 @@ ssws	姝色无双
 ssws	嵩山武僧
 sswsdyjs	丧尸未逝[电影解说]
 sswsnnyq	岁岁无声,年年有期
+sswsnnyqdej	岁岁无声,年年有期第二季
 sswsrrjq	谁说我是柔弱娇妻
 sswszzjqy	石狮往事之掷茭情缘
 ssww	三生未晚
@@ -13831,6 +13836,7 @@ sxgcbzl	傻相公，藏不住了
 sxgcbzldej	傻相公，藏不住了第二季
 sxgcbzldsj	傻相公,藏不住了第三季
 sxgcbzldsj	傻相公,藏不住了第四季
+sxgcbzldwj	傻相公,藏不住了第五季
 sxgfr	首席干饭人
 sxgldejyzqyfbf	宿雪归离第二季：一纸契缘缚白发
 sxgldsjyzqyfbf	宿雪归离第三季一纸契缘缚白发
@@ -14254,6 +14260,7 @@ sxzg	盛夏之歌
 sxzg	盛夏逐光
 sxzgdej	水下中国第二季
 sxzgdyjs	师兄撞鬼[电影解说]
+sxzhqq	诗仙纵横全球
 sxzhs	山乡正红时
 sxzj	视线之间
 sxzjxqcwzn	傻小子觉醒，全村我最牛
