@@ -547,6 +547,7 @@ dca	电车男
 dcbffjs	毒潮：白粉飞纪事
 dcbh	大厨背后
 dcbwkjwzstchsh	大厂逼我氪金我转身推出黑神话
+dcbyf	单程博弈法
 dcbzlwzdnhxs	道长别装了我知道你会仙术
 dcc	搭错车
 dccbrb	单车踩爆日本
@@ -1024,6 +1025,7 @@ ddsjddr	对的时间对的人
 ddsjddr	对的时间，对的人
 ddsjddrdej	对的时间，对的人第二季
 ddsjmnzjjh	颠倒世界:美男拯救计划
+ddsjmnzjjhdyj	颠倒世界:美男拯救计划第一季
 ddslayt	等到胜利那一天
 ddslcchwfdl	得到神龙传承后我发达了
 ddslkjch	当大神来开家长会
@@ -1730,6 +1732,7 @@ dgsjgwclyzgybdsj	打个暑假工,我成了宇宙雇佣兵第四季
 dgsjgy	独孤神剑国语
 dgsjml	大怪兽加美拉
 dgsjmlzs	大怪兽加美拉：重生
+dgsjxdchltzf	东宫水晶鞋,独宠话痨太子妃
 dgskzzjmldhdn	大怪兽空中战 加美拉对混沌鸟
 dgsxlb	大公司小老板
 dgsy	打工声优！
@@ -4645,6 +4648,7 @@ drleqddfd	冬日恋歌情定大饭店
 drll	达人来了
 drmbd	大人们不懂
 drmjhwqylwsys	掉入魔界后我契约了无数妖兽
+drmy	单人蜜月
 drqc	当燃青春
 drqj	冬日奇境
 drqststdazj	冬日情书：他是她的男主角
@@ -5364,6 +5368,7 @@ dsxsdyjs	低俗小说[电影解说]
 dsxsdyjs	道士下山[电影解说]
 dsxsdzxlhhkqnxl	道士下山当赘婿：离婚后开启逆袭路
 dsxst	大宋小神探
+dsxswzrjzybbn	道士下山:我在人间斩妖八百年
 dsxszwfhs	道士下山之五封婚书
 dsxtegzr	大师兄他耳根子软
 dsxtzdfx	大师兄他正的发邪
@@ -6214,6 +6219,7 @@ dxdjwdsqyjtzygdyj	嫡媳当家,我带受气一家挺直腰杆第一季
 dxdljay	大胸的邻居阿姨
 dxdlpcdd	爹系大佬偏宠到底
 dxdlwjprndztl	读心大佬我家仆人脑洞炸天了
+dxdlyhly	爹系大佬,欲壑燎原
 dxdm	喋血丹盟
 dxdmm	大象的秘密
 dxdmwylswdgb	读心:大魔王原来是我的乖宝
@@ -7053,6 +7059,7 @@ dymdyjs	地狱门[电影解说]
 dymg	地狱魔谷
 dymhszzmyzshyngfcj	电影《迷魂山庄之魅影重生》荒野女鬼复仇记
 dymj	盗影迷局
+dymk	第一门客
 dymm	代孕妈妈
 dymm	第一名们
 dymmlnsxll	大姨妈没来,男神先来了

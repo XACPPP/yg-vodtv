@@ -427,6 +427,7 @@ qcfjswl	权臣夫君十五两
 qcfsx	青春分数线
 qcfxy	权臣缚汐月
 qcfxydej	权臣缚汐月第二季
+qcfxydsj	权臣缚汐月第三季
 qcfyb	青春飞一般
 qcgk	全城高考
 qcgkzbtzdrs	全城高考之被偷走的人生
@@ -463,6 +464,7 @@ qcja	青春寄爱
 qcjb	全城戒备
 qcjb	全城警报
 qcjd	钦差驾到
+qcjdmq	酋长家的毛球
 qcjdntmz	前尘尽断，逆徒莫追
 qcjds	全村皆大神
 qcjdyjs	青春祭[电影解说]
@@ -1044,6 +1046,7 @@ qfqlbwysgfr	前夫请留步，我已是顾夫人
 qfqqslhxy	前夫,请签收离婚协议
 qfqs	情逢棋手
 qfqzz	前夫请自重
+qfrgdwzxc	弃夫入宫,帝王掌心宠
 qfrrqfh	前夫日日求复合
 qfsczn	弃妃生存指南
 qfsdfpntqbwyclsm	前夫送的“废品”男团，全被我养成了神明
@@ -1678,6 +1681,7 @@ qjglwclgjne	千金归来，我成了管家女儿
 qjglwdbmdshm	千金归来我的爸妈都是豪门
 qjglwdqjszc	千金归来：我带全家上职场
 qjglwmhwdp	千金归来:我们互为底牌
+qjglwpsszrh	千金归来,我凭双手筑荣华
 qjglxtfm	千金归来：许她锋芒
 qjglzhysz	千金归来之慧眼识珠
 qjglzpzzz	千金归来之破钻之争
@@ -1821,6 +1825,7 @@ qjsxzpkyx	奇迹三雄之扑克游戏
 qjsyy	清洁师粤语
 qjsyzsh	且将岁月赠山河
 qjszl	拳击手之恋
+qjszy	欺君三载月
 qjtbssdrsznl	千金她被上司当软柿子捏了
 qjtczlsmz	奇迹探长之乱世谜踪
 qjtg	全境通告
@@ -2135,6 +2140,7 @@ qlgzjd	麒麟公主驾到
 qlhgaefdmgzldyj	全力挥杆：高尔夫大满贯之路第一季
 qlhjcdz	乾隆皇君臣斗智
 qlhqdglpdsgsy	七零悍妻:带个落魄大少搞事业
+qlhqdglpdsgsydejadj	七零悍妻:带个落魄大少搞事业第二季AI短剧
 qlhqfhzm	七零悍妻芳华正骂
 qlhqqndgtl	七零悍妻，强扭的瓜甜了
 qlhqyj	乾隆皇奇遇记
@@ -2327,6 +2333,7 @@ qlxql	千里寻亲路
 qlxs	情乱萧山
 qlxstszfgnadl	七零新生，替身丈夫该你挨打了
 qlxxdeedqczf	七零下乡，打恶人带全村致富
+qlxxshjs	秋令夏行:双魂救赎
 qlxymgzczwgb	签了协议，魔鬼总裁住我隔壁
 qlxyqbqjtc	七零小孕妻，被全家团宠
 qlxyz	乾隆下扬州
@@ -2442,6 +2449,7 @@ qmdj	奇门遁甲2020
 qmdjdjb	奇门遁甲 短剧版
 qmdjdyjs	奇门遁甲2[电影解说]
 qmdjdyjs	奇门遁甲[电影解说]
+qmdjfrzyfc	绮靡:督军夫人自有分寸
 qmdjfxhj	奇门遁甲：逢凶化吉
 qmdjg	驱魔大脚怪
 qmdjl	情满吊脚楼
@@ -2725,6 +2733,7 @@ qmyqzgs	清明夜迁葬诡事
 qmyr	奇门异人
 qmysbzx	情谋：云深不知雪
 qmysh	青木原树海
+qmyswzyzxdlh	全民御兽:我只养最凶的龙皇!
 qmyy	七美疑云
 qmyy	情谜粤语
 qmz	驱魔者
@@ -3275,6 +3284,7 @@ qqly	奇犬良缘
 qqly	群青领域
 qqlyzxs	七情六欲终消散
 qqlzbxzzsl	求求了朕不想再重生了
+qqmbxqj	青丘萌宝寻亲记
 qqmdyjs	敲敲门[电影解说]
 qqmfzyl	弃青梅，逢状元郎
 qqmln	亲亲米莱娜
@@ -3353,6 +3363,7 @@ qqskgxxcnrwqks	全球死考:刚下刑场你让我去考试2
 qqskgxxcnrwqks	全球死考:刚下刑场你让我去考试3
 qqskgxxcnrwqks	全球死考:刚下刑场你让我去考试?
 qqskgxxcnrwqksadsj	全球死考:刚下刑场你让我去考试啊第三季
+qqskgxxcnrwqksdsj	全球死考:刚下刑场你让我去考试第三季
 qqskgxxcnrwqksdyj	全球死考:刚下刑场你让我去考试第一季
 qqsnc	清清十年错
 qqsnx	拳拳少女心
@@ -3410,6 +3421,7 @@ qqwyxadj	情起屋檐下AI短剧
 qqwyxbnhdnelch	情起屋檐下:八年后的女儿来催婚
 qqwyxbnhdnelch	情起屋檐下:八年后的女儿来催婚2
 qqwyxbnhdnelch	情起屋檐下:八年后的女儿来催婚3
+qqwyxbnhdnelch	情起屋檐下:八年后的女儿来催婚4
 qqwyxcbzmxwr	情起屋檐下,藏不住满心温柔
 qqwyxdej	情起屋檐下第二季
 qqwyxtjjrl	情起屋檐下，同居即热恋
@@ -3787,6 +3799,7 @@ qsgmxlgx	奇石改命血路归乡
 qsgnzrnbylswqqjz	前生给你尊荣你不要,来世我去娶郡主
 qsgnzrnbylswqqjzdej	前生给你尊荣你不要,来世我去娶郡主第二季
 qsgrl	恰似故人来
+qsgs	清水故事
 qsgsnjfqdhhxrzadj	清水故事:农家夫妻的红火小日子AI短剧
 qsgsw	轻声告诉我
 qsgx	亲属关系

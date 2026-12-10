@@ -2868,6 +2868,7 @@ xhzjxs	喜欢这件小事
 xhzk	星合之空
 xhzldjj	寻欢作乐的姐姐
 xhzr	薪火重燃
+xhzrtdrladj	醒后撞入他的热恋AI短剧
 xhzs	猩红诊所
 xhzssjbqwzdfx	玄幻：做善事就变强，我正的发邪
 xhzswdjx	仙画在手，万敌皆休
@@ -3480,6 +3481,7 @@ xjyxdyjs	献祭游戏[电影解说]
 xjyy	玄鉴阴阳
 xjyydyjs	凶间疑影[电影解说]
 xjyyl	血溅鸳鸯楼
+xjyyzqndxcsys	心间云云之强扭的校草酸又涩
 xjyzf	仙剑云之凡
 xjyzsrs	星际异种收容所
 xjyzzxjzk	炫击勇者之炫击战卡
@@ -3978,6 +3980,7 @@ xlqysjmf	仙履奇缘3： 时间魔法
 xlr	训练日
 xlrcs	新狼人传说
 xlrcsdyjs	新狼人传说[电影解说]
+xlrh	寻灵入魂
 xlrh	心灵融合
 xlrh	星落燃婚
 xlrj	乡里人家
@@ -5334,6 +5337,7 @@ xrds	寻人大师1
 xrds	寻人大师2
 xrds	寻人大师3
 xrds	心软的神
+xrdssxt	瞎仁的说书系统!
 xrdsz	心软的使者
 xrdty	夏日的庭院
 xrdxx	夏日的星星
@@ -6162,6 +6166,7 @@ xss	相思树
 xss	血十三
 xssagggydcmsdl	小尸尸啊国国国呀，囤成末世大佬
 xssbg	新·杀手悲歌
+xssbxjtzxgdnzey	小师叔不想卷,她只想干掉女主而已
 xssccj	小三叔出村记
 xsscldyjs	新丧尸出笼[电影解说]
 xssd	血色圣诞
@@ -7722,6 +7727,7 @@ xxsnxsjs	修仙十年，下山即神
 xxsnxsjwdxyjq	修仙十年，下山即无敌：仙缘劫起
 xxsqmr	谢先生,请慢热
 xxsqqsndxzz	萧先生请签收你的小祖宗
+xxss	吸血讼师
 xxss	西夏死书
 xxssdqhmx	小小丧尸的奇幻冒险
 xxssdqk	小小圣手定乾坤
@@ -9210,6 +9216,7 @@ xzljsljdl	小助理竟是律界大佬
 xzlk	星之来客
 xzlm	寻找罗麦
 xzlm	寻找里美
+xzlmdzqz	玄针龙门,断指启祖
 xzln	寻找列侬
 xzlr	心宅猎人
 xzlrj	寻找路人假

@@ -284,6 +284,7 @@ pdzjdyjs	叛谍追击[电影解说]
 pdzjdyjs	炮弹专家[电影解说]
 pdzxy	贫道周闲云
 pe	珀尔
+pecsyylr	破厄传说,永夜恋人
 pedl	佩尔德利
 pedyjs	珀尔[电影解说]
 pegewg	盼儿归儿未归
@@ -1219,6 +1220,7 @@ psser	陪审十二人
 pssezy	帕斯尚尔战役
 psthhwcdjx	泼水退婚后我彻底觉醒
 pstm	破碎同盟
+pstm	骗世同盟
 psts	扑杀天使2
 pstsdej	扑杀天使第二季
 pstsdyj	扑杀天使第一季
@@ -1464,6 +1466,7 @@ pxws	咆哮无声
 pxxdhthbdc	偏心学弟后她悔不当初
 pxxkydzlzclbasw	拼夕夕砍一刀助力总裁老伴爱上我
 pxxsbsdxjzjxzl	貔貅心声傍身，大小姐直接掀桌了
+pxydjrbyyb	偏心眼的家人不要也罢
 pxyjczfdxs	婆媳冤家从针锋到相守
 pxyz	爬行异种
 pxyzdwsxxd	偏心养子，但我是修仙的

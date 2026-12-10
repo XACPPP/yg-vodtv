@@ -534,6 +534,7 @@ mdl	梅德林
 mdl	牡丹令
 mdlc	曼德拉草
 mdldlsn	玛德莲堕落少女
+mdldmt	谜底里的谜题
 mdlghwdrskgl	卖掉老公后我的人生开挂了
 mdljh	曼德林街13号
 mdlkls	马德琳·柯林斯
@@ -1258,6 +1259,7 @@ mghxd	湄公河行动
 mghxddyjs	湄公河行动[电影解说]
 mghy	暮光幻影
 mghygyb	暮光幻影 国语版
+mgj	媚骨劫
 mgj	猛鬼街
 mgj	猛鬼街2
 mgj	猛鬼街3
@@ -3148,6 +3150,7 @@ mmbp	妈妈别怕
 mmbpddtcth	妈咪别跑，爹地他超听话
 mmbpddtscqkm	妈咪别跑，爹地他是宠妻狂魔
 mmbpfxll	妈咪别怕，福星来了
+mmbpgzczynadj	妹妹别怕哥炸虫子养你AI短剧
 mmbpndbbzll	妈妈别怕，你的宝宝重来了
 mmbpnssdezzsl	妈妈别怕，你三岁的儿子重生了
 mmbpwfxygdlswqd	妈咪别怕，我发现有个大佬是我亲爹
@@ -3384,6 +3387,7 @@ mmllxbcsrcxj	忙忙碌碌寻宝藏·双人成行季
 mmlms	迷妹罗曼史
 mmlr	妹妹恋人
 mmlsl	梦魔灵蛇录
+mmlwjyd	妈妈离我近一点
 mmmf	美妙魔法
 mmmm	咩漫咪喵
 mmmm	妈妈，妈妈
@@ -3489,6 +3493,7 @@ mmsrz	美妙四人组
 mmsrzdyj	秘密三人组第一季
 mmss	渺渺兽世
 mmssdej	渺渺兽世第二季
+mmssdj	渺渺兽世第三季
 mmssdt	明明是死对头
 mmssdy	妈妈是神队友
 mmssdydj	妈妈是神队友 第四季
@@ -3870,6 +3875,7 @@ mntgdzhbdzz	迷你特工队之汉堡大作战
 mntgdzhbdzzygp	迷你特工队之汉堡大作战[预告片]
 mntgdzswll	迷你特工队之兽王力量
 mntgdzzjklw	迷你特工队之拯救恐龙王
+mntjdsfnftldejadj	萌奶团驾到,帅府闹翻天啦第二季AI短剧
 mntkmmrrcbhml	盲女她靠摸毛茸茸称霸豪门了
 mntyyzj	母女田园养猪记
 mntzz	玛尼图之舟
@@ -4450,6 +4456,7 @@ mrpb	末日庞贝
 mrpx	盲刃破晓
 mrqbcdyrkswdts	每日情报：从打渔人开始武道通神
 mrqbcdyrkswdtsdej	每日情报：从打渔人开始武道通神第二季
+mrqbcdyrkswdtsdlj	每日情报:从打渔人开始武道通神第六季
 mrqbcdyrkswdtsdwj	每日情报:从打渔人开始武道通神第五季
 mrqfk	美人七分狂
 mrqs	慕容骑士
@@ -6271,6 +6278,7 @@ mygwzdzjtydgwsjsdslm	命运/冠位指定 终局特异点 冠位时间神殿所�
 mygwzdzjtydgwsjsdslm	命运冠位指定 终局特异点 冠位时间神殿所罗门
 mygxbdzw	明月高悬不独照我
 mygxbzzt	明月高悬不再照她
+mygxdzn	明月高悬独照你
 mygxgsz	明月高悬挂神州
 mygxjztjg	鸣冤鼓下，九重天皆跪
 mygz	魔芋孤舟

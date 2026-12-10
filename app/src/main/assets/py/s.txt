@@ -232,6 +232,7 @@ sbnkqythqn	十八年亏欠,一摊护妻女
 sbnl	上班女郎
 sbnsz	三宝闹深圳
 sbnycfxdejadj	上班哪有吃饭香第二季AI短剧
+sbnycfxdsj	上班哪有吃饭香第三季
 sbpkbyxz	赛博朋克：边缘行者
 sbpkbyxzdej	赛博朋克：边缘行者 第二季
 sbppzlbqqs	三宝排排站老板请签收
@@ -1227,6 +1228,7 @@ sdtf	圣诞铁粉
 sdtgd	圣诞特攻队
 sdthhqdzj	死对头，婚后请多指教
 sdthlgnsw	谁懂！退婚老公黏上我
+sdtjdwalcj	死对头竟对我暗恋成疾
 sdtjrasw	死对头竟然爱上我
 sdtjsaldx	死对头竟是暗恋对象
 sdtjtcclm	死对头今天吃醋了吗
@@ -1704,6 +1706,7 @@ sezz	索尔之子
 sezz	苏恩之争
 sezzdyjs	索尔之子[电影解说]
 sf	四非2015
+sf	圣父
 sf	师傅
 sf	师傅2024
 sf	师父
@@ -2257,6 +2260,7 @@ sglzzzj	水果篮子最终季
 sgm	帅哥们
 sgmdyjs	帅哥们[电影解说]
 sgmj	神鬼妙计
+sgmmdlw	送给妈妈的礼物
 sgmq	四个母亲
 sgmrdzj	时光美人带崽记
 sgms	宋宫秘史
@@ -2269,6 +2273,7 @@ sgnh	石膏男孩
 sgnhhqt	谁跟你恨海情天
 sgnxsjxst	苏姑娘下山净显神通
 sgnz	拾光娘子
+sgnzjqjwtsjlhm	谁管你真假千金,我天生锦鲤好命
 sgpr	衰鬼迫人
 sgpryy	衰鬼迫人粤语
 sgq	上钩拳
@@ -3274,6 +3279,7 @@ shw	死后文
 shwc	水浒外传（1985）
 shwc	生化危城
 shwclmjco	死后我成了冥界CEO
+shwcwkdwycbms	尸海围城我开动物园称霸末世
 shwdjd	适合我的酒店
 shwdjddyjs	适合我的酒店[电影解说]
 shwdsltfw	死后我端上了铁饭碗
@@ -5419,6 +5425,7 @@ slzsdyjs	死灵之书[电影解说]
 slzsdyjs	闪灵战士[电影解说]
 slzsjznx	苏林重生记之逆袭
 slztygnr	山林中头一个女人
+slztzttzs	神龙征途之通天战神
 slzwkgmbdmjt	上流罪网：跨国名表盗卖集团
 slzwtnxbtx	神龙助我，土妞寻宝天下
 slzz	双龙争珠
@@ -6150,6 +6157,7 @@ snbtklxjdyj	史努比太空历险记第一季
 snbtklxjdyjzwpy	史努比太空历险记第一季中文配音
 snbtyy	师奶兵团粤语
 snbw	十年不晚
+snbwdjb	十年不晚 短剧版
 snbxdsj	史努比秀第三季
 snbxdyj	史努比秀第一季
 snbz	少年包拯
@@ -10087,6 +10095,7 @@ snrgsn	湿黏肉感熟女
 snrj	少女日记
 snrj	少女日记1976
 snrj	少女日记（1984）
+snrjhczjddn	庶女若槿:活成自己的嫡女
 snrsstj	少年忍师—司徒家2
 sns	少年15/16时
 sns	少年说
@@ -12102,6 +12111,7 @@ ssqnxzphjt	死神 千年血战篇 -祸进谭
 ssqnxzphjt	死神 千年血战篇 -祸进谭-
 ssqnxzpxkt	死神千年血战篇-相克谭-
 ssqq	酸涩芊芊
+ssqqnnsq	岁岁秋秋,年年诗晴
 ssqr	杀手情人
 ssqr	殊死七日
 ssqrm	缩水情人梦
@@ -13748,6 +13758,7 @@ sxcm	杀心慈母
 sxcmdyjs	杀心慈母[电影解说]
 sxcqzsesxcjh	生肖传奇之十二生肖闯江湖
 sxcrqcz	碎星沉入青瓷盞
+sxcsjrjksw	沙县厨神,金融街开沙味
 sxcx	水乡春晓
 sxcy	盛夏初遇
 sxcy	盛夏错缘
@@ -14557,7 +14568,7 @@ sygbdtqmh	声优广播的台前幕后
 sygbnbyfcnkjhh	十元管饱你不要,非吃那科技狠活
 sygbxckmsq	深夜隔壁学长困密室亲
 sygd	闪耀国度
-sygfbxqjb	兽医贵妃：陛下请驾崩
+sygfbxqjb	兽医贵妃:陛下请驾崩
 syghmydsn	失忆过后，满眼都是你
 syghzl	萨扬干旱之路
 syghznbj	塞野归鸿,栈暖边军
@@ -14771,6 +14782,7 @@ symxmyx	山有木兮木有心
 symxmyz	山有木兮木有枝
 symys	斯亚码勇士
 symz	蛇影谜踪
+symzdnw	深渊魔尊的女王
 synbdlslbdwj	山野奶爸，大力士老爸带娃记
 synbdlslbdwjdsj	山野奶爸，大力士老爸带娃记第三季
 synbdyjs	神勇奶爸[电影解说]
@@ -14793,6 +14805,7 @@ synhzsbygchll	十一年后早死白月光穿回来了
 synjjqmjydl	四爷你家娇妻马甲又掉了
 synjxzzzykgl	沈爷你家小祖宗嘴又开光了
 synl	三月女郎
+synmtbpqdgl	失忆女魔头被骗去打工了
 synnmgxglzt	神医农女，买个相公来种田
 synq	色狱女囚
 synqfwjrclm	神医娘亲：父王今日错了么
@@ -15182,6 +15195,7 @@ syzggyb	拾又之国国语版
 syzgmy	少爷装乖没用
 syzgy	守业者国语
 syzh	深渊之花
+syzh	胜意昭华
 syzj	寺宇之间
 syzj	时雨之记
 syzjdyjs	时雨之记[电影解说]
@@ -15263,6 +15277,7 @@ szbclfrkjnyxhl	邵总别藏了！夫人看见你有新欢了
 szbf	双珠不负
 szbfysslj	孙子兵法与三十六计
 szbhjjlcy	少主不慌，姐姐来撑腰
+szbhrmmjsjsqcadj	师尊不好惹,满门皆是惊世奇才AI短剧
 szbkwzssy	嫂子别哭，我真是神医
 szbld	神在巴厘岛
 szbntexzjxx	师尊别闹，徒儿想正经修仙
@@ -15711,6 +15726,7 @@ szw	狮子王3
 szwbazzgy	盛装舞步爱作战国语
 szwbazzyy	盛装舞步爱作战粤语
 szwbzlndmmqbmpgl	摄政王别装了，你的秘密全被猫曝光了
+szwcqjdyj	摄政王宠妻记第一季
 szwd	庶子无敌
 szwd	庶子问鼎
 szwdaldx	摄政王的暗恋对象

@@ -22,6 +22,7 @@ taldbsw	他暗恋的不是我
 talgdmy	探案录骨笛魔音
 talsdtdwhgzbb	天啊噜，死对头对我好感值爆表
 talwcyzbzks	他暗恋我，从一张壁纸开始
+talwhdn	他暗恋我好多年
 tamj	她那么骄
 tapddej	探案拍档第二季
 tapddsj	探案拍档第三季
@@ -376,6 +377,7 @@ tcdyl	她从地狱来
 tcdzsspr	天才的重生审判日
 tcesblsqxf	她揣二十八两三钱寻父
 tcezsmmm	天才儿子神秘妈咪
+tcfb	铁窗风暴
 tcfbzzl	她从风暴中走来
 tcffxlgh	天赐非凡系列歌会
 tcfgxsm	天才反骨小师妹
@@ -693,6 +695,7 @@ tcxcn	甜宠小厨娘
 tcxcngljzlsw	团宠小厨娘：高冷剑尊赖上我
 tcxcs	天才小厨神
 tcxds	天才小钓手
+tcxeszmbql	团宠小鹅:师尊们别抢了
 tcxfb	团宠小福宝
 tcxfqwjsxxll	团宠小福妻，误嫁神仙新郎郎
 tcxfx	团宠小福星
@@ -1890,6 +1893,7 @@ thrw	头号人物
 thrz	头号人质
 thrzdyjs	头号人质[电影解说]
 ths	特化师
+thsbqjzcg	退婚失败,全家在吃瓜
 thsbszdbxhzhs	太后十八岁，整顿不孝皇子皇孙
 thscbdej	探花是草包第二季
 thscbdyj	探花是草包第一季
@@ -3037,6 +3041,7 @@ tlmjzs	铁勒马九壮士
 tlmk	逃离魔窟
 tlmkdyjs	逃离魔窟[电影解说]
 tlmsk	泰拉玛斯卡
+tlmtx	桃李满天下
 tlmzzf	跳龙门之争锋
 tlndsx	贪恋你的盛夏
 tlnh	陀螺女孩
@@ -3377,6 +3382,7 @@ tmmdyjs	甜蜜蜜[电影解说]
 tmmmmcz	甜梦猫美梦成真！
 tmmmmcz	甜梦猫：美梦成真！
 tmmrjh	唐门：美人江湖
+tmmx	天命盲婿
 tmnyrlnbjcwffder	透明男与人类女～不久成为夫妇的二人～
 tmnz	同名男子
 tmnzdyjs	同名男子[电影解说]

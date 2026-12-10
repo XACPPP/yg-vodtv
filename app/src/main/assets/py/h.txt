@@ -363,6 +363,7 @@ hbrq	婚不容情
 hbrs	黑白人生
 hbrzwdbrkjhsmsdndej	护镖人之无敌镖人，开局护送灭世帝女第二季
 hbrzwdbrkjhsmsdndlj	护镖人之无敌镖人,开局护送灭世帝女第六季
+hbrzwdbrkjhsmsdndqj	护镖人之无敌镖人,开局护送灭世帝女第七季
 hbrzwdbrkjhsmsdndsj	护镖人之无敌镖人，开局护送灭世帝女第三季
 hbrzwdbrkjhsmsdndsj	护镖人之无敌镖人，开局护送灭世帝女第四季
 hbrzwdbrkjhsmsdndwj	护镖人之无敌镖人，开局护送灭世帝女第五季
@@ -1544,6 +1545,7 @@ hfp	嗨放派
 hfp	护肤品
 hfpbs	魂飞魄不散
 hfpbsdyjs	魂飞魄不散[电影解说]
+hfpcdlrsbl	婚房跑错,大佬人设崩了
 hfpdej	嗨放派第二季
 hfpdsj	嗨放派第三季
 hfpjlswsqy	好风凭借力，送我上青云
@@ -2140,6 +2142,7 @@ hhmjfrtssqy	婚后迷局:夫人她收拾全员
 hhmq	湖海迷情
 hhmrywjtbflm	皇后每日一问：今天被废了吗？
 hhms	婚后慢熟
+hhmsdej	婚后慢熟第二季
 hhmsdj	婚后慢熟Ai短剧
 hhmwdzyglwbfxnal	黑化魔王的治愈攻略:我被反向溺爱了
 hhmy	黑湖魅影
@@ -3345,6 +3348,7 @@ hlhhwjeswdlg	婚礼悔婚,我捡个兽王当老公
 hlhhygqwfh	和离后，侯爷跪求我复婚
 hlhjdzdblfmaq	黑莲花姐弟,整顿八零父母爱情
 hlhjehyzjc	和离后，捡个侯爷炸京城
+hlhjgzwsdtdyj	和离后嫁给渣王死对头第一季
 hlhjmdnbbqy	和离后，将门嫡女步步青云
 hlhk	花落花开1995
 hlhkcmzry	黑莲花:快穿魔主荣耀
@@ -4126,6 +4130,7 @@ hmwdyjs	黑魔王[电影解说]
 hmwj	荒谬无稽
 hmwl	虎猛威龙
 hmwldfcymx	108 ~海马五郎的复仇与冒险~
+hmwxadj	华门闻心AI短剧
 hmwygehe	海明威与盖尔霍恩
 hmwz	黑马王子
 hmwzy	寒门武状元
@@ -4657,6 +4662,7 @@ hqhsjjsefsl	换亲后少将军死而复生了
 hqhsm	好奇害死猫
 hqhsmdyjs	好奇害死猫[电影解说]
 hqhwclbjdxjc	和亲后我成了暴君的心尖宠
+hqhwclbjdxjcdej	和亲后我成了暴君的心尖宠第二季
 hqhwffjqyz	换亲后我扶夫君青云志
 hqhwgzhhccqsf	换亲后我改造混混成宠妻首富
 hqhwgzjlzccqsf	换亲后：我改造街溜子成宠妻首富
@@ -5211,6 +5217,7 @@ hshgfswjnz	皇上和贵妃是我家逆子
 hshgn	黑色灰姑娘
 hshhxsj	撼山河撼向世界
 hshj	红色火箭
+hshjj	黑神话巨匠
 hshjl	红色呼叫铃
 hshls	火烧红莲寺
 hshlsdyjs	火烧红莲寺[电影解说]
@@ -5460,6 +5467,8 @@ hsrqqldnhdyjs	红丝绒秋千里的女孩[电影解说]
 hsrqstsydjq	护士人妻：三天三夜的激情
 hsrs	海上人生
 hsrs	混世人生
+hsrs	红衫入世
+hsrsdej	红衫入世第二季
 hsrw	幻视任务
 hsrx	婚色如许
 hsrxm	祸水入仙门
@@ -7327,6 +7336,7 @@ hyqjldyjs	豪勇七蛟龙[电影解说]
 hyqjlxj	豪勇七蛟龙续集
 hyql	合约情侣
 hyqlh	黑狱群龙会
+hyqnzy	婚有七年之痒
 hyqq	好友请求
 hyqq	狐言卿卿
 hyqqdyjs	好友请求[电影解说]

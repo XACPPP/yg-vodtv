@@ -1127,6 +1127,7 @@ fhb	粉红豹2006
 fhbdyjs	粉红豹[电影解说]
 fhbh	浮华背后
 fhbjnwbfxgnwzfqc	发红包就能万倍返现，过年我炸翻全村
+fhbjtwxsaqjsnes	腹黑暴君听我心声:爱卿竟是女儿身2
 fhbk	非婚不可เมียจำเป็น
 fhbkgf	芳华不可辜负
 fhblwbd	凤凰不落无宝地
@@ -2239,6 +2240,7 @@ fmdrqzj	驸马大人请指教
 fmds	伏魔大师
 fmdtk	风马的天空
 fmdtwkqqfzl	复明当天，我看清前夫嘴脸
+fmdyjclj	伏魔第一季:苍狼劫
 fmdyw	父母的愿望
 fmdz	凤鸣东昭
 fmdz	蜂蜜的针
@@ -2957,6 +2959,7 @@ frcsj	芙蓉春色娇
 frdfkrjdej	肥瑞的疯狂日记第二季
 frdfkrjdsj	肥瑞的疯狂日记第三季
 frdfkrjdyj	肥瑞的疯狂日记第一季
+frdgqdszd	夫人的乖巧都是装的
 frdhsesxbdn	夫人带回三个缩小版的您
 frdjb	复燃短剧版
 frdkbb	夫人，大可不必
@@ -3068,6 +3071,7 @@ frtetdmmy	夫人她能听懂喵喵语
 frtg	凡人天骨
 frthqj	夫人她会拳脚
 frtjsdjhm	夫人她竟是顶级豪门
+frtjtygsyladj	夫人她今天又搞事业了AI短剧
 frtjtyxzfl	夫人她今天又想造反了
 frtkbcyml	夫人她靠扮丑赢麻了
 frtlswl	夫人她礼尚往来
@@ -3709,6 +3713,7 @@ ftfbzzz	反贪风暴5：最终章
 ftfbzzzgy	反贪风暴5：最终章（国语）
 ftfd	非天非地
 ftfdlfp	翻天覆地龙凤配
+ftff	废土封妃
 ftfsthywwl	福团·费斯特：好运旺旺来
 ftgy	佛陀国语
 fth	法特赫
@@ -4084,6 +4089,7 @@ fxsn	飞行少年
 fxsndezshk	傅先生你的儿子是黑客
 fxsndxtwcbl	傅先生，你的心跳我承包了
 fxsnzdydjo	傅先生你追的有点紧哦
+fxsqzawyc	傅先生,请再爱我一次
 fxsqzkjyd	封先生,请再靠近一点
 fxstgyfs	傅先生他甘愿俯首
 fxstjlpbhr	傅先生替嫁老婆不好惹
@@ -4419,6 +4425,7 @@ fysn	枫叶少年
 fyspt	风雨沙坡头
 fyss	浮云世事
 fyssdyjs	浮云世事[电影解说]
+fysx	飞鱼盛夏
 fysy	风云岁月
 fysyxyzs	风雨寿宴，向阳重生
 fyszfygdtj	法医世子妃，验骨断天机
