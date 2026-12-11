@@ -1373,6 +1373,7 @@ fhxdz	反黑行动组
 fhxfgy	反黑先锋国语
 fhxfyy	反黑先锋粤语
 fhxhycf	繁华谢后遇春风
+fhxl	封号修罗
 fhxqj	烽火小千金
 fhxqw	烽火嗅蔷薇
 fhxs	飞虎雄师
@@ -1640,6 +1641,7 @@ fjzhtyfcc	分家之后,她迎风成长
 fjzhycf	焚烬之后有春风
 fjzmymychtdwb	夫君怎么又没有藏好他的尾巴
 fjzpwbwyzdhbw	分家住破屋，不，我银子都花不完
+fjzqrtbhr	傅家掌权人她不好惹
 fjzs	富江3：重生
 fjzs	富江4：重生
 fjzsdyjs	富江3：重生[电影解说]
@@ -2277,6 +2279,7 @@ fmldddl	肥妈李鼎打大佬
 fmlh	伏魔罗汉
 fmllj	肥猫流浪记
 fmlljdyjs	肥猫流浪记[电影解说]
+fmlshmddgwsdx	父母离世,黄毛弟弟供我上大学
 fmlwzzmskmzydyj	焚魔录：我在镇魔司氪命斩妖第一季
 fmlx	凤鸣凌霄
 fmlysqwxzhl	驸马另有所求，我选择和离
@@ -4509,6 +4512,7 @@ fyzl	飞跃之旅
 fyzm	焚羽重鸣
 fyzmj	伏妖·诛魔镜
 fyzqczgzglks	风云再起，从掌公主归来开始
+fyzqzpxzx	风云再起之破晓追凶
 fyzr	父以子荣
 fyzr	福运之人
 fyzrdhz	负有责任的孩子

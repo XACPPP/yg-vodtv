@@ -2480,6 +2480,7 @@ djldzgdej	典籍里的中国第二季
 djllh	东京流浪汉
 djlmgs	冬季浪漫故事
 djlsbllnsb	德甲联赛 柏林联VS汉堡 20250929
+djlsbllnsb	德甲联赛:柏林联VS汉堡20261205
 djlsbllnsdhm	德甲联赛 柏林联VS海登海姆 20250510
 djlsbllnsdhm	德甲联赛 柏林联VS海登海姆 20251129
 djlsbllnsestyje	德甲联赛 柏林联VS荷尔斯泰因基尔 20250302
@@ -4341,6 +4342,7 @@ dqfwsn	地球防卫少年
 dqfy	大乾法医
 dqfy	大清风云
 dqfy	第七封印
+dqfycbyzkstbzsct	大乾风云:从病秧子开始蜕变走上朝堂
 dqfysbyg	当前夫遇上白月光
 dqg	大清官
 dqgbzn	地球改变之年
@@ -5439,6 +5441,7 @@ dszaaqhsw	大叔之爱：爱情或死亡
 dszadej	大叔之爱第二季
 dszadyj	大叔之爱第一季
 dszaq	第三种爱情
+dszcldjdxx	大山走出来的绝代枭雄
 dszcwdlann	大叔支持我的恋爱（脑内）
 dszcz	大叔再出招
 dszdlf	渎神者的灵扉
@@ -5816,6 +5819,7 @@ dtzaz	大唐重案组
 dtzaz	大唐重案组2025
 dtzc	动态侦测
 dtzfkhtzhmj	地铁站分开后，她追悔莫及！
+dtzj	冻土追击
 dtzx	电台之星
 dtzxd	敌特在行动
 dtzy	豆田战役
@@ -7262,6 +7266,7 @@ dysknxsbzzc	德云社跨年相声北展专场2018
 dysknxszc	德云社跨年相声专场2017
 dysknxszcbzz	德云社跨年相声专场北展站2021
 dysl	东瀛双辣
+dysl	刀吟丝路
 dysmhtknxszcnjz	德云社孟鹤堂跨年相声专场南京站2019
 dysmhtxssrzcdlz	德云社孟鹤堂相声生日专场大连站2019
 dysmhtxszcbzz	德云社孟鹤堂相声专场北展站2019
@@ -7504,6 +7509,7 @@ dyz	盗月者
 dyzbhc	东游之白狐传
 dyzbhcdyjs	东游之白狐传[电影解说]
 dyzbxfm	东游之八仙伏魔
+dyzczbyjs	第一直臣只办一件事
 dyzdj	大约在冬季
 dyzdxc	大眼仔的新车
 dyzdyjs	代孕者[电影解说]

@@ -750,6 +750,7 @@ hczqldej	嗨唱转起来第二季
 hczqldyj	嗨唱转起来第一季
 hczqwnzwzjxz	魂穿追妻文女主,我直接掀桌
 hczr	蝗虫之日
+hczx	火场追凶
 hczz	洪城主宰
 hczzdtw	横冲直撞大逃亡
 hczzhfh	横冲直撞火凤凰
@@ -922,6 +923,7 @@ hdggy	霍东阁国语
 hdgk	海底怪客
 hdgl	魂帝归来
 hdgm	蝴蝶公墓
+hdgqbcm	回到过去变成喵
 hdgqwcn	回到过去未成年
 hdgqybn	回到过去拥抱你
 hdgy	荒岛归一
@@ -4101,6 +4103,7 @@ hmsg	81号美术馆
 hmsgzchmwdcw	后妈上岗，总裁和萌娃都宠我
 hmsj	荒漠杀机
 hmsl	寒门司令
+hmsm	哈米什谜案
 hmsmjtybpa	黑猫师妹今天也被偏爱
 hmsndlqjcr	昏迷三年，带领全家吃肉
 hmsnfyl	侯门少年风云录
@@ -4438,6 +4441,7 @@ hnzqc	憨娘镇全村
 hnzqcdej	憨娘镇全村第二季
 hnztjhdejsety	哄男主同居后第二季，树讷甜阳
 hnztjhdyj	哄男主同居后第一季
+hnzxwxfldwq	荒年赘婿,我媳妇力大无穷
 hnzyc	还能这样吃？
 hnzyq	和你在一起
 hnzyqdyjs	和你在一起[电影解说]
@@ -5029,6 +5033,7 @@ hscs	好事成双
 hscs	好事成双2023
 hscs	黑色城市
 hscsd	回声潮世代
+hscszzsljygcl	花丝参赛作遭损,冷静依规处理
 hsct	黑色池塘
 hscwy	皇室丑闻夜
 hscwydyjs	皇室丑闻夜[电影解说]
@@ -5421,6 +5426,7 @@ hsnzj	红色娘子军
 hsnzjdyjs	红色娘子军[电影解说]
 hspcxsr	皇上偏宠心上人
 hsplaxm	婚纱飘零爱消弭
+hsptbsym	何生菩提·半世萤梦
 hspx	红色皮鞋
 hsq	淮水情
 hsqcpzk	混世奇才庞振坤
@@ -5962,6 +5968,7 @@ htwfc	海棠未负春
 htwhdyjs	黑桃王后[电影解说]
 htwjyrg	海棠未尽伊人归
 htww	婚途未晚
+htwwab	婚途未晚AI版
 htwy	黑土无言
 htwyz	汉太尉杨震
 htwzs	海豚王之死

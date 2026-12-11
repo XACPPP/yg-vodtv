@@ -243,6 +243,7 @@ ncjsdyj	南城警事第一季
 ncjxyck	南城积雪已成空
 ncjzt	怒闯九重天
 nckjslhdjlfq	农场空间山里汉的锦鲤福妻
+nckjslhdjlfqdej	农场空间山里汉的锦鲤福妻第二季
 ncldxbmsglsn	农村来的小保姆是怪力少女
 ncldxdn	你迟来的许多年
 nclfcjfh	农村里飞出金凤凰
@@ -300,6 +301,7 @@ ncxmgq	奶茶香满宫墙
 ncxmqjd	农村小萌妻嫁到
 ncxnn	农场小牛牛
 ncxnn	农场小牛牛3
+ncxq	南初向晴
 ncxtczwlzpncldqszz	农场小天才之完了,这破农场来的全是祖宗4
 ncy	南城宴
 ncy	女村医

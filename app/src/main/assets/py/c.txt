@@ -976,6 +976,7 @@ cczwdbszw	从出租屋到别墅之王
 cczwtys	从此再无团圆时
 cczwy	朝朝知我意
 cd	初冬
+cd	刺灯
 cd	刺蝶
 cd	沉底鳄
 cd	炽道
@@ -1681,6 +1682,7 @@ cgyhybn	穿过云海拥抱你
 cgyldlx	穿过月亮的旅行
 cgyldlxdyjs	穿过月亮的旅行[电影解说]
 cgyldlxygp	穿过月亮的旅行[预告片]
+cgylwmpllmmcd	擦干眼泪,我们陪乐乐慢慢长大
 cgymd	柴哥与喵弟
 cgymyjn	穿过阴霾遇见你
 cgysxy	穿过月色相拥
@@ -1987,6 +1989,7 @@ chysdyjs	沧海渔生[电影解说]
 chyw	痴汉艳娃
 chywdjh	村花一吻定京婚
 chyy	仓皇一夜
+chyy	沉海余音
 chyy	车祸疑云
 chyydyjs	仓皇一夜[电影解说]
 chyywdlgjrscc	错换姻缘，我的老公竟然是厂长
@@ -2256,6 +2259,7 @@ cjly	成家立业
 cjlybjfps	错结良缘：并肩赴平生
 cjlygdr	错嫁良缘顾大人
 cjlyhlhfcst	错嫁良缘：婚礼换夫宠上天
+cjlytlks	从救了一条龙开始
 cjlywkffnbjc	错嫁良缘:纨绔夫妇闹遍京城
 cjlywyxjc	错嫁良缘：王爷心尖宠
 cjlywzxxzqrs	错嫁良缘，我在乡下重启人生

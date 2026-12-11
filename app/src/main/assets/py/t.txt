@@ -3334,6 +3334,7 @@ tmhy	甜蜜谎言
 tmhyj	天命红颜劫
 tmhzxhlsw	替妹还债，校花赖上我
 tmjbxpshwazzjxj	天命剧本胁迫示好,我暗自铸就新君
+tmjd	铁门禁地
 tmjgcqwd	甜蜜教官宠妻无度
 tmjh	甜蜜计划
 tmjhlhyhdhz	他们结婚了还有很多孩子
@@ -3705,6 +3706,7 @@ tplwystwzn	摊牌了！我有神瞳我最牛
 tplwzbsbjz	摊牌了我真不是败家子
 tplwzdyxt	摊牌了,我真的有系统
 tplwzglqfcsdd	摊牌了，我这个炼气废柴是大帝
+tplwzssx	摊牌了,我真是神仙!
 tplxb	太平轮(下)·彼岸
 tplxbdyjs	太平轮(下)·彼岸[电影解说]
 tplxxqjjshzz	摊牌了乡下千金竟是活祖宗
@@ -4766,6 +4768,7 @@ ttaq	天台爱情
 ttaq	逃逃爱情
 ttaqdej	逃逃爱情第二季
 ttba	忐忑不安
+ttbhqbnlmqmsa	头条背后：琼贝妮·拉姆齐谋杀案
 ttbj	太太不急
 ttbjlnlgssf	太太别卷了，你老公是首富
 ttbjxsqffswh	偷听暴君心声，弃妃翻身为后
@@ -5154,6 +5157,7 @@ ttyzsjl	太太又在撒娇了
 ttzdcz	天堂真的存在
 ttzg	天堂之歌
 ttzgstttgbkp	糖糖助攻：沈太太她高不可攀
+ttzjbcffqtxhqy	通透掌家不藏锋,夫妻同心护亲缘2
 ttzjjdej	天堂镇警局第二季
 ttzjjdsj	天堂镇警局第三季
 ttzjjdsj	天堂镇警局第四季
@@ -5289,6 +5293,7 @@ twsszmxlzy	桃纹双生张曼晞 龙梓妍
 twsy	体外实验
 twtcy	她为她撑腰
 twtw	突围突围
+twtxxlykj	他为她卸下冷硬铠甲
 twws	台湾往事
 twws	台湾往事2018
 twwt	天文：问天
