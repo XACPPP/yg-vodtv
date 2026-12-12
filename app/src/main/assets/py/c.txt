@@ -1704,6 +1704,7 @@ cgzdxrygl	长公主殿下荣耀归来
 cgzdy	长公主的鱼
 cgzgdxfl	长公主高调休夫了
 cgzglqygy	长公主归来,全员跪迎
+cgzglqygy	长公主归来,全员跪迎2
 cgzglzzbf	长公主归来，专治不服
 cgzh	晨光正好
 cgzjdedssjj	长公主驾到，尔等速速觐见
@@ -2101,6 +2102,7 @@ cjdldbsbhxbm	残疾大佬的八十八号小保姆
 cjdmgr	沉静的美国人
 cjdmljjfzmletbdmy	抄家的懵了将军府怎么连个铜板都没有
 cjdmly	纯洁的玛利亚
+cjdmr	超级倒霉日
 cjdpz	超级大骗子
 cjds	春季大赏
 cjdsdjmy	成绩单上的金敏英
@@ -2126,6 +2128,7 @@ cjdzzdej	吃鸡大作战第二季
 cjdzzdsj	吃鸡大作战第三季
 cjdzzdsj	吃鸡大作战第四季
 cjdzzdyj	吃鸡大作战第一季
+cjey	错觉而已
 cjf	从军赋
 cjf	长街逢
 cjfb	超级风暴
@@ -5282,6 +5285,8 @@ cssnszmdyjs	藏书室女尸之谜[电影解说]
 cssnxylpxz	穿书侍女驯养落魄仙尊
 cssqn	穿梭三千年
 cssrzy	虫师 蚀日之翳
+csssnptzycshdl	穿书兽世:女配她终于吃上好的了
+csssnptzycshdladej	穿书兽世:女配她终于吃上好的了啊第二季
 csssnptzycshdldyj	穿书兽世:女配她终于吃上好的了第一季
 csssphnpzycshdl	穿书兽世:炮灰女配终于吃上好的了
 csssq	春深锁双阙
@@ -5432,6 +5437,7 @@ csymflg	长生一梦，付流歌
 csymwbz	错赏鱼目误宝珠
 csyn	春色旖旎
 csynshynqs	此生一念山河,一念情深
+csynshynqsdej	此生一念山河,一念情深第二季
 csynssxa	此生一诺，岁岁心安
 csynylb	此生与你永离别
 csyp	传世银牌
@@ -5631,6 +5637,7 @@ cthskdyjs	春天花盛开[电影解说]
 ctht	苍天厚土
 cthydty	穿透幻影的太阳
 cthyz	春棠花欲醉
+ctjbsqjsnes	朝堂惊变:少卿竟是女儿身
 ctjd	长腿间谍
 ctjq	潮童假期
 ctjsndxydj	从替嫁庶女到兴业当家
@@ -6583,6 +6590,7 @@ cygdwkcscs	穿越古代，我靠抄诗成圣
 cygdwkmsdfqj	穿越古代,我靠美食带飞全家
 cygdwkycfzrnx	穿越古代，我靠一车肥猪肉逆袭
 cygdwkysrtzzwgl	穿越古代,我靠医术让太子自我攻略
+cygdwkyznxdsf	穿越古代,我靠养崽逆袭当首富
 cygdwkzzcyfjjc	穿越古代,我靠妆造产业富甲京城
 cygdwxgymt	穿越古代，无限供应馒头
 cygdwxzhbz	穿越古代，无限召唤白粥

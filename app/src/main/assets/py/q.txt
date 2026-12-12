@@ -655,6 +655,7 @@ qcxtbbgzyych	青春湘潭·步步高之夜演唱会
 qcxtjshys	青春学堂2：寄生和野史
 qcxwbfcszfcbll	全城笑我抱废柴谁知废柴变龙鳞
 qcxwbzcqk	青春向晚,不做痴情客
+qcxwbzcqkdej	青春向晚,不做痴情客第二季
 qcxwdxg	全村嫌我大席贵
 qcxwjbkwkghzcw	全村笑我捡贝壳，我靠赶海赚成王
 qcxwmfkwkjqzsy	全村笑我买废矿，我靠金泉赚十亿
@@ -2838,6 +2839,7 @@ qnfsgzdnyg	七年风霜过，终得暖阳归
 qnfshcs	弃女翻身化厨圣
 qnfsthddcwst	弃女翻身：屠户爹爹宠我上天
 qngcxsmdej	全能鬼才小师妹(第二季)
+qngcxsmdsj	全能鬼才小师妹第三季
 qngcxsmdyj	全能鬼才小师妹第一季
 qnglcdqjdzq	弃女归来，踹掉全家当自强
 qnglqcjj	弃女归来，全城警戒
@@ -2845,6 +2847,7 @@ qnglyyzd	弃女归来：以医证道
 qnglzqjtysynd	弃女归来，真千金她又飒又能打
 qngs	全能歌手
 qngs	全能高手
+qngsbpyy	千年古尸被迫营业
 qnh	千年狐
 qnh	牵牛花
 qnhdyjs	千年湖[电影解说]

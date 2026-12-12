@@ -2166,6 +2166,7 @@ jhmszyxtwkbthblzzcsadj	激活美食治愈系统,我靠摆摊火遍了整座城�
 jhmwhsyysxx	捡回萌娃后盛爷以身相许
 jhmxbrkxwjh	截胡魔修:别人苦修我截胡
 jhmyzt	讲话没有在听
+jhmzbsschl	姐和萌崽被盛世宠婚啦
 jhna	京华念安
 jhna	京婚溺爱
 jhnb	救火奶爸
@@ -3359,6 +3360,7 @@ jkjnw	加康加年味
 jkjnwdej	加康加年味 第二季
 jkjnwdsj	加康加年味 第四季
 jkjnwdsj	加康加年味第三季
+jkjzqyxdcts	九块九造桥游戏,打穿天山
 jkka	剑客卡南
 jkldswyfc	杰克·里德：死亡与复仇
 jkledej	杰克·莱恩第二季
@@ -6330,6 +6332,7 @@ jsystbe	讲述伊斯坦布尔
 jsythdtzdlsmrq	假少爷退婚当天，真大佬上门认亲
 jsytjx	皆是予他锦绣
 jsywl	今生缘未了
+jsywrnjlmsdwcxyd	近视眼误入农家乐:魔神对我垂涎欲滴!
 jsywrsrsjwdwcxyd	近视眼误入收容所：九尾对我垂涎欲滴
 jsywrsrsjwdwcxyddej	近视眼误入收容所：九尾对我垂涎欲滴第二季
 jsyx	寄生异形
@@ -8764,6 +8767,7 @@ jzmsr	镜中陌生人
 jzmy	镜中秘影
 jzmy	镜中魅影
 jzmyw	急诊摸鱼王
+jzmyw	急诊摸鱼王2
 jzmyzz	家族命运之战
 jznddej	家族纽带第二季
 jznddyj	家族纽带第一季

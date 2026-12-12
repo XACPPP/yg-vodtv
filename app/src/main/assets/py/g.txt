@@ -2252,6 +2252,7 @@ gmm	鬼妈妈
 gmmcadj	诡梦迷城AI短剧
 gmmd	诡墓迷灯
 gmmdyjs	鬼名模[电影解说]
+gmmmcwfwzdhwtj	国民妹妹从无绯闻,直到和我同居
 gmmt	古墓迷途
 gmmt	古墓迷途2
 gmmyxtsx	古墓蟒影血瞳苏醒
@@ -3574,6 +3575,7 @@ gwadgedgs	怪物：艾德·盖恩的故事
 gwadgedgsdyjs	怪物：艾德·盖恩的故事[电影解说]
 gwb	公文包
 gwbcysh	狗尾巴草也是花
+gwbdx	蛊王别动心
 gwbh	给我庇护
 gwc	谷文昌
 gwcb	给我翅膀

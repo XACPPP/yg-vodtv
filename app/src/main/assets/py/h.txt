@@ -49,6 +49,7 @@ hajq	黑暗机器
 hajscdyjs	黑暗寄生虫[电影解说]
 hajsnwzzqc	黑暗祭祀：女巫诅咒前传
 hajyqcgd	和俺姐一起穿古代
+hajyqcgdtlwlwkj	和俺姐一起穿古代,她练武来我科举!
 hakj	黑暗空间
 halcdyjs	黑暗楼层[电影解说]
 haldsns	黄阿丽：单身女士
@@ -2302,6 +2303,7 @@ hhxdfz	婚后心动法则
 hhxdgxsdalxs	婚后心动顾先生的暗恋心事
 hhxdhzbtl	婚后心动，霍总别太撩
 hhxdjxs	婚后心动进行时
+hhxdmssdej	花海下的魔术师第二季
 hhxdmssdyj	花海下的魔术师第一季
 hhxdt	会呼吸的痛
 hhxj	浣花洗剑
@@ -4321,6 +4323,7 @@ hnj	红男爵
 hnjdyjs	红男爵[电影解说]
 hnjfdyjs	海南鸡饭[电影解说]
 hnjfwdqjghbf	荒年捡夫,我带全家赶海暴富
+hnjfwdqjghbfdej	荒年捡夫,我带全家赶海暴富第二季
 hnjgdn	回娘家过大年
 hnjhfwzjyczs	荒年嫁憨夫，我直接养成战神
 hnjm	汉娜姐妹

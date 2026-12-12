@@ -4002,6 +4002,7 @@ nzjsg	女主角失格
 nzjsgdyjs	女主角失格[电影解说]
 nzjsnbwszynpzh	女主角？圣女？不，我是杂役女仆（自豪）
 nzjsxxz	男主竟是小香猪
+nzjsxxzdej	男主竟是小香猪第二季
 nzjtwflwbdyj	男主祭天我法力无边第一季
 nzjwbw	年终奖五百万
 nzjxfpnecsza	男主觉醒：反派女二才是真爱
