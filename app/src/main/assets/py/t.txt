@@ -6291,6 +6291,7 @@ tzbl	檀至白露
 tzbldyjs	兔子暴力[电影解说]
 tzbtk	挑战吧！太空
 tzbw	特种兵王
+tzbwzjxzj	特种兵王之机械战警
 tzbwztj	特种兵王3战天娇
 tzbwzyzhb	特种兵王之原子核爆
 tzbzhfh	特种兵之火凤凰
