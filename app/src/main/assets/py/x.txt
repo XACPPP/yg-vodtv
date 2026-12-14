@@ -1760,6 +1760,7 @@ xflqm	幸福来敲门2012
 xflqmtjws	幸福来敲门 天津卫视2022
 xfls	幸福路上
 xflttzsbmfphsr	下放老太太重生白米饭配红烧肉
+xfltzzsnzs	掀翻乐坛,重铸十年之声
 xflx	西非历险
 xfm	新风貌
 xfm	血符门
@@ -2503,6 +2504,7 @@ xhgrg	星河故人归
 xhgtzwgt	星河滚烫，再无归途
 xhgy	新婚公寓
 xhgy	新婚羔羊
+xhgy	星核归夜
 xhgysj	校花诡异事件
 xhgysjdyjs	校花诡异事件[电影解说]
 xhha	先哄后爱
@@ -2842,6 +2844,7 @@ xhyxjyw	辛亥元勋蒋翊武
 xhyy	小孩与鹰
 xhyy	新婚有瘾
 xhyyfzdxjc	新婚有瘾:傅总的心尖宠
+xhyyfzdxjcdej	新婚有瘾:傅总的心尖宠第二季
 xhyzswyjswjeh	新婚夜，战神王爷竟是我家二哈
 xhyzszhwbjl	新婚夜重生：这婚我不嫁了
 xhz	仙后座
@@ -6475,6 +6478,7 @@ xszswjsay	信手斩神,我即是暗影
 xszswjsaydej	信手斩神,我即是暗影第二季
 xszszysbwqz	西施重生，这一世不为棋子
 xsztdsj	消失在他的世界
+xszwcygdxljyjt	驯兽之王从养狗到训练巨鹰军团
 xszww	新：胜者为王
 xszykz	消失在远空中
 xszylsdej	99.9：刑事专业律师第二季
@@ -6553,6 +6557,7 @@ xtdmjhlf	嘘，他的马甲会漏风
 xtdmm	夏天的秘密
 xtdnqqcyhhzqq	下堂嫡女权倾朝野后，皇子求娶
 xtdqy	心跳的契约
+xtdrjdttsk	小桃大人驾到,通通闪开
 xtdsxa	想听到说相爱
 xtdtbsscjysg	先天道体八岁手搓九阳神功
 xtdwb	夏天的尾巴
@@ -6963,6 +6968,7 @@ xwk	小悟空
 xwkdqxzdysm	胸外科：盗取心脏的医生们
 xwkgjdqfytx	仙娃开挂救爹娶妃赢天下
 xwkjwyztwg	仙王开局威压诸天万古
+xwlazyjlbz	携娃恋爱之冤家路不窄
 xwlazyjlbzdej	携娃恋爱之冤家路不窄第二季
 xwlddfn	小维拉德的烦恼
 xwlddjz	西瓦拉多大决战
@@ -9190,7 +9196,7 @@ xzjslwsml	仙尊降世沦为上门郎
 xzjss	限制级杀手
 xzjst	寻找寄生体
 xzjsw	下载即死亡
-xzjszxwjshszbcxsm	昔尊今姝之修为尽失后，师尊变成小师妹
+xzjszxwjshszbcxsm	昔尊今姝之修为尽失后,师尊变成小师妹
 xzjt	现在加糖
 xzjx	心之界限
 xzjxmn	寻找见习魔女

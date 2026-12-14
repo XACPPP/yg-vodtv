@@ -2003,6 +2003,7 @@ dhq	对花枪
 dhqalda	代号Qualidea
 dhqbqwyblxwgjsdttkl	大婚前薄情王爷变了心，我改嫁死对头他哭了
 dhqlhmfrhsw	都换亲了好命夫人还是我
+dhqm	帝后情谋
 dhqm	毒海情迷
 dhqnbsdyx	敦煌，千年不散的宴席
 dhqnynshynqs	帝后千年一念山河,一念情深
@@ -2699,6 +2700,7 @@ djtzf	大家庭主妇
 djw	渡京雾
 djwclsy	渡京雾，蝉落深渊
 djwcydxd	顶级暗卫穿越到现代
+djwdej	渡京雾第二季
 djwdyj	渡京雾第一季
 djwfcz	东京卍复仇者
 djwggnbt	渡京雾：乖乖女别逃
@@ -3649,6 +3651,7 @@ dmlh	顶门立户
 dmljjswclqny	对门邻居竟是我初恋前男友
 dmljldbyrs	大明，李景隆的别样人生
 dmljldbyrsdlj	大明,李景隆的别样人生第六季
+dmljldbyrsdqjgzj	大明,李景隆的别样人生第七季(更至350集)
 dmljldbyrsdsj	大明，李景隆的别样人生第三季
 dmljldbyrsdsj	大明，李景隆的别样人生第四季
 dmljldbyrsdwj	大明，李景隆的别样人生第五季
@@ -4326,6 +4329,7 @@ dqdsmdyj	地球大扫描第一季
 dqdsqgdsym	大乾毒士,千古第三阳谋!
 dqdsqgdsymdej	大乾毒士,千古第三阳谋!第二季
 dqdsqgdsymdsj	大乾毒士,千古第三阳谋!第三季
+dqdsqgdsymdsj	大乾毒士,千古第三阳谋!第四季
 dqdyd	大庆第一帝
 dqdyj	大群第一季
 dqdyjdyjs	大群 第一季[电影解说]
@@ -6511,6 +6515,7 @@ dxndawyddm	殿下：你的暗卫有点呆萌
 dxndawyddy	殿下,你的暗卫有点呆呀2
 dxndawyddy	殿下，你的暗卫有点呆呀
 dxndd	大学你懂得
+dxndmddl	殿下,您的猫德掉了
 dxnntscej	殿下娘娘她恃宠而骄
 dxnrzhm	读心女人最好命
 dxnsdxshdej	大学女生的性生活第二季

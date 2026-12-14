@@ -1188,6 +1188,7 @@ sdsrwbcsxx	数到十，让我变成沈晓旭
 sdss	四大杀手
 sdsswc	四大神兽外传
 sdssy	圣诞绅士夜
+sdswfj	宿敌是我夫君
 sdsxdoxmmrj	21岁的胜夏的偶像秘密日记
 sdsxhjtdyjs	神笛少侠洪吉童[电影解说]
 sdsxs	圣斗士星矢Ω
@@ -2033,6 +2034,7 @@ sgcdyj	水果传第一季
 sgcgbjttwqbxs	深宫吃瓜，暴君偷听我全部心声
 sgchxyex	时光淬火，向阳而行
 sgclxtlhxyhhde	嗦嘎！穿来喜提离婚协议和好大儿
+sgclxtlhxyhhdedej	嗦嘎!穿来喜提离婚协议和好大儿第二季
 sgcmdyjs	深宫残梦[电影解说]
 sgcnycs	蚀骨宠溺予春色
 sgcqeqks	三国，从抢二乔开始
@@ -3668,6 +3670,8 @@ sjcszcq	双界穿梭铸传奇
 sjcszftms	三界传说之浮屠秘术
 sjcwdzs	蛇君缠我定终生
 sjcwshydhb	三角窗外是黑夜动画版
+sjcybpjcszzwadej	谁家穿越被迫继承少主之位啊第二季
+sjcybpjcszzwadyj	谁家穿越被迫继承少主之位啊第一季
 sjczl	沙井村之恋
 sjd	三角地
 sjd	世间道
@@ -5837,6 +5841,7 @@ smqr	双面情人
 smqrdyjs	双面情人[电影解说]
 smqsl	生命启示录
 smqswytxmlg	沙漠求生,我有天选木灵根
+smqswytxmlgdsj	沙漠求生,我有天选木灵根第三季
 smqsz	生命启示者
 smqwsnwwkywpll	师妹抢我圣女位,我扛妖王跑路了
 smqwtzfwztdnhs	庶妹抢我太子妃？我转头当你皇婶
@@ -11330,6 +11335,7 @@ ssch	双生赤狐
 ssch	岁岁春欢
 ssch	盛世宠婚
 sschmyzjs	岁岁春欢:明月照嘉岁
+sschmyzjsdej	岁岁春欢:明月照嘉岁第二季
 sschrgj	岁岁春欢惹国舅
 sscjh	申社长计划
 sscjyx	谁是超级英雄
@@ -11770,6 +11776,7 @@ ssjs	生死竞赛2
 ssjs	说散就散
 ssjsja	上司竟是旧爱
 ssjsn	声声皆是你
+ssjssdxn	双生劫:蛇神的新娘
 ssjswhf	上司竟是未婚夫
 ssjswlx	圣上竟是我老乡
 ssjsyxtamjzjty	神手技师有系统，按摩加钟就躺赢
@@ -12006,6 +12013,7 @@ ssmt	双姝美探
 ssmtxtbqj	锁锁美同学@提不起劲
 ssmw	双生迷雾
 ssmwjdwsnmlz	十岁萌娃驾到，我是你们老祖
+ssmwsctwgdszwdyj	三岁萌娃双穿,投喂古代摄政王第一季
 ssmwztszzgl	双生迷雾之替身转正攻略
 ssmxp	水色明信片
 ssmyjq	杀手没有假期
@@ -12496,6 +12504,7 @@ ssybbnnx	谁说哑巴不能逆袭
 ssybdyjs	殊死一搏[电影解说]
 ssybzbwfdzxj	岁岁有宝:镇北王府的掌心娇
 ssycbfhk	山水一程·奔赴浩坤
+ssycfpl	嫂嫂要乘风破浪
 ssycrrg	沈三爷宠人入骨
 ssyda	死神遇到爱
 ssydbj	十三邀第八季
@@ -14082,6 +14091,7 @@ sxsbdsr	手心手背都是肉
 sxsblwy	沈先生，别来无恙
 sxsbq	深宵闪避球
 sxsbywdlsj	沈先生别用我的脸撒娇
+sxscbzxd	沈先生藏不住心动
 sxsddej	搜寻死党第二季
 sxsddyj	搜寻死党第一季
 sxsdg	审讯室：德国
@@ -14110,6 +14120,7 @@ sxsnjxbmyqdrl	沈先生，你家小保姆又去怼人了
 sxsnrcrl	沈先生你认错人了
 sxsnrcrl	盛先生你认错人了
 sxsnxzn	四小时逆袭指南
+sxsqfkwdsw	司先生请放开我的手腕
 sxssghjs	沈先生是个狠角色
 sxsshfrcszqj	时先生！闪婚夫人才是真千金
 sxsslbqj	实习生是老板千金

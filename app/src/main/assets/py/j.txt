@@ -888,6 +888,7 @@ jddf	绝地刀锋
 jddfcybxjks	剑道巅峰从一把锈剑开始
 jddfg	极地大反攻
 jddg	禁断典阁
+jddgqjwytzky	拒当东宫妾嫁王爷,太子哭晕
 jddh	禁断动画 19
 jddh	禁断动画17
 jddh	禁断动画18
@@ -1388,6 +1389,7 @@ jdzz	金殿之争
 jdzzq	绝对自治权
 jdzzwywhzzt	极道葬主：我以万魂镇诸天
 je	基恩
+jeafxtdpwjdsw	捡个南方小土豆,配我家单身娃
 jeaszlg	捡个男神做老公
 jebedzylzfj	捡个耙耳朵状元郎做夫君
 jebrlgmxdtswdks	捡个病弱老公，没想到他是我的靠山
@@ -2018,6 +2020,7 @@ jhdmdks	聚会的目的：开始.2
 jhdmm	结婚的秘密
 jhdnmtx	京华嫡女谋天下
 jhdp	惊魂动魄
+jhdppcqjhymcz	九号当铺:破产千金化影魔偿债
 jhdpztjzjk	九号当铺：诸天君主皆客
 jhdqmrdyjs	教皇的驱魔人[电影解说]
 jhdrwjqg	拒婚当日我嫁乞丐
@@ -3243,6 +3246,7 @@ jjzdsj	烬九州第十季
 jjzdsj	烬九州第四季
 jjzdsj	烬九州：第十季
 jjzdsj	烬九州：第四季
+jjzdsjj	烬九州:第十九季
 jjzdssj	烬九州第十三季
 jjzdssj	烬九州第十四季
 jjzdswj	烬九州第十五季
@@ -5369,6 +5373,7 @@ jryrwrdw	假如有人温柔待我
 jrywj	巨人与玩具
 jryxd	今日宜心动
 jryxh	今日宜喜欢
+jryxhysypa	今日宜喜欢,余生宜偏爱
 jryxjldqhmx	巨人与小精灵的奇幻冒险
 jryy	佳人有约
 jryy	巨人粤语
@@ -6725,6 +6730,7 @@ jtxdemdyjs	阶梯下的恶魔[电影解说]
 jtxdj	九天玄帝诀
 jtxdt	惊天侠盗团
 jtxdyj	07届同学第一季
+jtxdzxdyj	镜头下的真相第一季
 jtxmz	锦庭雪满枝
 jtxnzssqy	九天玄鸟之双世情缘
 jtxs	惊天12小时
@@ -7153,6 +7159,7 @@ jxcg	级小厂工
 jxcg	锦绣长歌
 jxch	锦秀成凰
 jxchxdnzc	假戏成婚心动难自持
+jxchyssdsj	旧巷炊火与书声第三季
 jxcj	9局下2出局
 jxcjjzxtwsjjw	觉醒超级建造系统，我是基建王
 jxck	警校刺客
@@ -8343,6 +8350,7 @@ jyyldjb	家有一老 短剧版
 jyylqhl	季爷又来求婚了
 jyyml	加油呀！茉莉
 jyyny	今夜有南音
+jyyq	家有妖妻
 jyyq	惊艳一枪
 jyyqgy	惊艳一枪国语
 jyyqwagz	今夜一起为爱鼓掌

@@ -1054,6 +1054,7 @@ alx	安乐乡
 alxctdwbbl	暗恋学长他对我表白了
 alxj	安丽小姐
 alxj	阿黎星际
+alxjdej	阿黎星际第二季
 alxjjsd	奥拉星：进击圣殿
 alxjrdyj	爱乐新家人第一季
 alxsj	暗恋小说家
@@ -2128,6 +2129,7 @@ awgj	阿旺归家
 awgs	爱玩怪兽
 awgwygj	爱我给我一个家
 awh	爱无痕
+awhc	暗卫回村
 awhdd	艾薇和豆豆
 awhddblbxk	艾薇和豆豆：芭蕾必修课
 awhddggkkz	艾薇和豆豆：鬼怪快快走
