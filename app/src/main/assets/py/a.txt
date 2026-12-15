@@ -1358,6 +1358,7 @@ anxmyj	爱你蓄谋已久
 anxxtncm	爱你像心跳难触摸
 any	AI女友
 anybl	安娜与贝拉
+anycyc	爱你,阴差阳错
 anygwdyjs	安娜与国王[电影解说]
 anyhc	欸乃夜航船
 anyjscbl	AI男友竟深藏不露
@@ -1899,6 +1900,7 @@ asfmp	爱是非卖品
 asfn	爱是愤怒
 asglf	阿什格罗夫
 asgw	爱是怪物
+asgygz	AI输给一根针
 ashejzl	爱上华尔街之狼
 ashjl	爱上海军蓝
 ashldyq	爱是欢乐的源泉
@@ -2454,6 +2456,7 @@ aysw	爱与死亡
 ayswdyjs	暗影守卫[电影解说]
 aysxqnzk	爱意失序，情难自控
 aysxs	爱意失序时
+aysy	暗夜噬影
 aysz	暗影使者
 ayszldyjs	爱与死之路[电影解说]
 ayszxjl	爱意随真心降临
@@ -2610,6 +2613,7 @@ azd	爱在39度
 azdddyjs	矮子当道[电影解说]
 azdej	暗中第二季
 azdej	暗战 第二季
+azdeswxs	爱在第二十五小时
 azdfd	爱在大饭店
 azdhdz	肮脏的黑袋子
 azdhdzdyjs	肮脏的黑袋子[电影解说]

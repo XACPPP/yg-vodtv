@@ -1578,6 +1578,7 @@ jfjz	飓风将至
 jfjzbl	解放军在巴黎
 jfjzbldyjs	解放军在巴黎[电影解说]
 jfk	82家房客
+jfkb	疾风狂飙
 jflapstazdcf	杰弗里·爱泼斯坦：肮脏的财富
 jfldem	杰弗里·多尔默
 jflj	街坊邻居
@@ -2147,6 +2148,7 @@ jhlndzqs	假婚六年,当众清算
 jhlnhneyrxsdm	结婚六年后女儿要认小三当妈
 jhlpsdlzcscxz	假婚老婆是顶流总裁，首充血赚
 jhls	九河龙蛇
+jhlx	假婚沦陷
 jhlynwyfyj	江湖路远你我缘分已尽
 jhlywzdbs	江湖路远我掌东北势
 jhlzgy	江湖浪子国语
@@ -2357,6 +2359,7 @@ jhxjr	江湖喜剧人2
 jhxl	旧婚新恋
 jhxlx	江湖小龙侠
 jhxs	劫后新生
+jhxsdgm	520惊魂:消失的闺蜜
 jhxsfltytmj	激活新手福利天眼通满级
 jhxsjdxt	激活行善积德系统
 jhxsssbhn	旧火新生,岁岁伴淮宁
@@ -3019,6 +3022,7 @@ jjs	狙击手2009
 jjs	解决士
 jjsbldyjs	紧急搜捕令[电影解说]
 jjsbwy	狙击手·白乌鸦
+jjscgswpbzydjj	惊觉身处故事,我偏不走原定结局
 jjscsdhwnxqc	拒绝三从四德后，我逆袭全村
 jjsd	尖叫圣诞
 jjsdqrglsc	江教授的前任攻略手册
@@ -3825,6 +3829,7 @@ jlwz	精灵王座
 jlx	九里香
 jlxbdgy	机灵小不懂国语
 jlxbshlysfg	救了寻宝鼠，换了一生富贵
+jlxcywdtdssjzn	机灵小差役,我的徒弟是神君之女
 jlxd	吉丽喜多
 jlxd	惊雷行动
 jlxd	蛟龙行动
@@ -4113,6 +4118,7 @@ jmjj	绝命狙击
 jmjl	绝密较量
 jmjm	姐妹姐妹
 jmjnmxs	锦门娇女觅新生
+jmjqr	惊梦旧情人
 jmjry	绝美鲛人月
 jmjs	绝命救赎
 jmjscqzlsdatq	假面教师：从妻子离世的那天起
@@ -5098,6 +5104,7 @@ jqssl	佳期姗姗来
 jqstjsnd	九千岁她竟是女的
 jqstpyqw	九千岁他偏要娶我
 jqstsggn	九千岁她是个姑娘
+jqsyzqbxjb	九千岁有旨,请陛下驾崩
 jqszndmkcllr	绝情师尊，女帝们哭成了泪人
 jqszndmkcllrdej	绝情师尊，女帝们哭成了泪人第二季
 jqszq	金钱试真亲
@@ -5662,6 +5669,9 @@ jsgddsj	僵尸国度第四季
 jsgddwj	僵尸国度第五季
 jsgddyj	僵尸国度第一季
 jsgdgb	旧时光的告白
+jsgdl	警是个大佬
+jsgdlg	警是个大佬国
+jsgdly	警是个大佬粤
 jsgg	巨兽格果
 jsggcw	景少乖乖宠我
 jsgj	惊悚诡计
@@ -6938,6 +6948,7 @@ jwfycz	精武风云·陈真
 jwfyczdyjs	精武风云·陈真[电影解说]
 jwfydyjs	甲午风云[电影解说]
 jwgcqgy	晋文公传奇国语
+jwgjd	叫我冠军队
 jwgx	姜味关系
 jwgz	矫枉过正
 jwhaydcw	九尾狐男友独宠我
@@ -6987,6 +6998,7 @@ jwmgy	精武门国语
 jwmh	金屋梦痕
 jwmjwmdyjs	精武门 精武門[电影解说]
 jwmxn	九尾猫·仙逆
+jwnahwhzarbrzghh	九五年赶海,我护着爱人把日子过红火
 jwnds	街舞女斗士2
 jwnpg	九尾女判官
 jwnyzjdfj	绝望女友之绝地反击
@@ -7236,6 +7248,7 @@ jxfs	机械飞升
 jxfsblj	锦绣浮生不恋君
 jxfsdej	仅限粉丝第二季
 jxfy	竞选风云
+jxfy	驾校风云
 jxfymxdeh	极限飞跃：冒险的内涵
 jxfz	极限父子
 jxgf	剑心归凤
@@ -8357,6 +8370,7 @@ jyyqwagz	今夜一起为爱鼓掌
 jyyqyy	惊艳一枪粤语
 jyys	吉原炎上1987
 jyys	江阴要塞
+jyyscztfpzg	家有月嫂,程总他父凭子贵
 jyysg	解忧音声馆
 jyyw	京夜诱温
 jyywdej	今夜余温第二季
@@ -9054,6 +9068,7 @@ jzyf	家在远方
 jzyf	精忠岳飞
 jzygdwx	郡主一勾帝王心
 jzygqy	烬栀谣宫墙雨
+jzygsn	加州阳光少女
 jzyh	警字一号
 jzyjjfz	举重妖精金福珠
 jzyjsq	江州月，郡守情

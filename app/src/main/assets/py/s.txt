@@ -246,6 +246,7 @@ sbqxc	神笔奇侠传
 sbr	守坝人
 sbrbxzymsxydej	史比瑞：奔向自由：马术学院第二季
 sbrbxzymsxydyj	史比瑞：奔向自由：马术学院第一季
+sbrs	生不如死2
 sbrsjd	刷爆人生绩点
 sbrzhmtypctcty	随爸入赘豪门，拖油瓶成团宠躺赢
 sbrzhmtyptyctc	随爸入赘豪门，拖油瓶躺赢成团宠
@@ -259,6 +260,7 @@ sbsdmnskkswdwtm	塞巴斯蒂·曼尼斯卡科：是我的问题吗？
 sbsdmxsdb	十八岁的梦想是当兵
 sbsdsj	十八岁的瞬间
 sbsdtk	十八岁的天空
+sbsdwbtddkxbd	十八岁的我,把他逗得哭笑不得
 sbsdyjs	斯宾塞[电影解说]
 sbsfydnd	烧饼师傅，有点能打
 sbsgzsjscjdl	十八岁高中生竟是超级大佬
@@ -459,6 +461,7 @@ scgdwlpjs	神穿古代我龙袍加身
 scgfjtf	双钗共赴旧庭芳
 scghh	杀出个黄昏
 scghhdyjs	杀出个黄昏[电影解说]
+scgjwzljxf	双穿古今,我在两界享福
 scglm	杀出个黎明
 scglm	杀出个黎明3
 scglmdyj	杀出个黎明第一季
@@ -766,6 +769,7 @@ scztdyj	书虫侦探第一季
 scztpyrzwbj	少城主他偏要入赘我镖局
 sczxfsz	上城之下：犯上者
 sczy	神赐之眼
+sczylyn	私藏折月亮予你
 sczyy	守诚者粤语
 sczyz	生存主义者
 sczzwdzysz	三次砸中我的正缘世子
@@ -809,6 +813,7 @@ sdbjty	30岁的保健体育
 sdbkl	圣诞不快乐
 sdblb	神的病历簿
 sdblwyhkjdfgdxd	时代变了,我用黑科技带飞古代兄弟
+sdbnqwne	谁都不能欺我女儿
 sdbrdbdcn	谁都别惹东北嫡长女
 sdbs	圣诞变身
 sdbsgj	四叠半时光机
@@ -837,6 +842,7 @@ sdcmdyjs	师弟出马[电影解说]
 sdcmhlybzdpa	扫地出门，换来一辈子的偏爱
 sdcq	圣殿春秋
 sdcq	沙地传奇
+sdcqkwzqjcjen	收到拆迁款,我装穷进城见儿女
 sdcs	四渡赤水
 sdcs	圣诞传说
 sdcsdyjs	四渡赤水[电影解说]
@@ -1812,6 +1818,7 @@ sfja	四方极爱2
 sfjd	宋服嫁到
 sfjd	师傅驾到
 sfjdjlq	首辅家的锦鲤妻
+sfjdysxq	首辅家的药膳小妻
 sfjdzjsbc	煞风景的早间首班车
 sfjlb	神父俱乐部
 sfjn	首辅娇娘
@@ -2140,6 +2147,7 @@ sghlhygzl	四个婚礼和一个葬礼2019
 sghml	水怪2：黑木林
 sghmldyjs	水怪2：黑木林[电影解说]
 sghmt	深宫活命途
+sghmyfdwpbsqy	四个黄毛义父带我平步上青云
 sghndhm	时光和你都很美
 sghndht	时光和你都很甜
 sghqgfnnbzc	深宫红墙：贵妃娘娘不争宠
@@ -2952,6 +2960,7 @@ shjl	山海绝伦
 shjl	蜀汉酒楼
 shjldhg	深海巨灵大海龟
 shjldhmwkchbhl	闪婚九零当后妈我靠才华爆红了
+shjlgcqk	闪婚捡了个宠妻狂
 shjlnxhmjcr	闪婚捡漏年下豪门继承人
 shjm	深海巨蟒
 shjmm	山海经密码
@@ -2963,6 +2972,7 @@ shjqdljsdxlg	闪婚，京圈大佬竟是爹系老公
 shjqdyj	四海鲸骑第一季
 shjqfrtsfcbzl	闪婚娇妻：夫人她身份藏不住了
 shjqjsjbdl	闪婚娇妻竟是鉴宝大佬
+shjqmrhhtbblx	闪婚京圈美人,婚后他步步沦陷
 shjqtfcb	闪婚娇妻甜分超标
 shjqtzyfrtlznc	闪婚京圈太子爷夫人她来自农村
 shjr	晒后假日
@@ -3032,6 +3042,7 @@ shlgbygzyz	伺候老公白月光坐月子
 shlgcbzdyj	闪婚老公藏不住第一季
 shlgcwrh	闪婚老公宠我入怀
 shlgdcw	闪婚老公独宠我
+shlgdlx	闪婚老公动了心
 shlgdmjcbzl	闪婚老公的马甲藏不住啦
 shlgdss	闪婚老公大十岁
 shlgjsjtdl	闪婚老公竟是集团大佬
@@ -4044,6 +4055,7 @@ sjnzylhhhd	谁叫你这样灵魂互换的
 sjpc	深居叵测
 sjpcdyjs	深居叵测[电影解说]
 sjpjlywfqzgd	受尽婆家冷遇我奋起争公道
+sjplhfyjcw	上进破落户非要娇藏我
 sjq	四季情
 sjq	四季情2025
 sjqael	时间去哪儿了
@@ -4535,6 +4547,7 @@ sjzzdej	世界之战第二季
 sjzzdyjs	世界之战[电影解说]
 sjzzdyjs	烧酒战争[电影解说]
 sjzzyj	时间褶皱：余烬
+sk	失控
 sk	失控2019
 sk	失控2025
 sk	尸坑
@@ -5054,6 +5067,7 @@ sljssxrs	刷礼解锁神仙人生
 sljstjdyjs	少林僵尸天极[电影解说]
 sljszyhb	胜利即是正义(韩版)
 sljt	森林尽头
+sljtgnbrmxjdrzghh	爽利街头姑娘,把软萌小家的日子过红火
 sljxlsn	神龙剑侠吕四娘
 sljyt	撕裂记忆体
 sljyt	撕裂记忆体2022
@@ -6130,6 +6144,7 @@ snaq	剩女爱情
 snaqbglyzjfd	四年感情,败给了一张缴费单
 snasjj	少女爱上姐姐
 snaw	说你爱我2020
+snaydl	十年爱意凋零
 snazm	是你啊竹马
 snb	少年班
 snb	少年邦
@@ -6188,6 +6203,7 @@ sncfzsfh	三年错付,转身风华
 snch	庶女成凰
 sncjh	少女闯江湖
 snckzlzbkz	三年成空知来者不可追
+snclbyxr	少年!村里不养闲人
 sncqtxj	少年出拳天下惊
 sncs	狮女传说
 sncs	蛇女传说
@@ -6906,6 +6922,7 @@ snkdjxssbjs	2023斯诺克单局限时赛 半决赛 20231209
 snkdjxssbjslz	2023斯诺克单局限时赛 半决赛 20231209（李照）
 snkdjxssdl	2023斯诺克单局限时赛 第3轮 20231209
 snkdjxssdllz	2023斯诺克单局限时赛 第3轮 20231209（李照）
+snkdjxssdytwc	斯诺克单局限时赛第一天晚场
 snkdjxssjadnkwesjsxenye	斯诺克单局限时赛128进64 安东尼·科瓦尔斯基9-15萨希尔·纳亚尔 20251212
 snkdjxssjaefdwsfzybl	斯诺克单局限时赛128进64 阿尔菲·戴维斯26-61范争一（柏林） 20251211
 snkdjxssjalfblbyl	斯诺克单局限时赛64进32 奥利弗·布朗59-17白雨露 20251213
@@ -10234,6 +10251,7 @@ snxkxzfxca	少年侠客行之风雪长安
 snxmzfpyjc	送你小猫之反派银渐层
 snxn	善男信女
 snxqc	衰鸟向前冲
+snxqxzglbme	十年寻亲,孝子归来报母恩
 snxsyyy	十年相思予云瑶
 snxsyyydej	十年相思予云瑶第二季
 snxx	少年枭雄
@@ -12804,6 +12822,7 @@ stbjygcs	身体比记忆更诚实
 stbqt	神探包青天
 stbtt	苏糖不太甜
 stbz	胜天半子
+stbzwjnhpr	神瞳辨真伪,解难护旁人
 stcbxj	石头村变形记
 stcfrxh	山棠乘风入谢怀
 stcg	山塘茶馆
@@ -13123,6 +13142,7 @@ stws	深潭往事
 stwsd	神探伍士德
 stwsj	史塔维斯基
 stwx	盛唐无邪
+stwxfhtdmjcyd	收徒无线返还,徒弟们矜持一点
 stwyjztzdpyswg	双筒望远镜之兔子的朋友是乌龟
 stwzbzj	神瞳：我自辩忠奸
 stx	史塔西
@@ -13943,6 +13963,7 @@ sxjtysym	苏小姐她又飒又美
 sxjydyjs	私刑监狱[电影解说]
 sxjygyy	苏小姐又乖又野
 sxjz	死刑将至
+sxjzqp	手信集·重庆篇
 sxjzysfg	时小姐只有三分乖
 sxjzzyy	兽戏金枝折玉叶
 sxkf	嗜血狂蜂
@@ -14614,6 +14635,7 @@ syhbdej	深夜航班 第二季
 syhbdyj	深夜航班 第一季
 syhbdyjs	鲨鱼黑帮[电影解说]
 syhbsxtzwyzxt	失业后被甩，系统助我赢在新途
+syhcjsdt	失忆后错嫁死对头
 syhclzcdygns	失忆后成了总裁的月光女神
 syhd	失业皇帝
 syhdcm	水与火的缠绵
@@ -14677,6 +14699,7 @@ syhyxhsljlh	商业婚姻ー喜欢上了就离婚ー
 syhzaclzjay	失忆后，渣男成了最佳男友
 syhzgtkjwbgl	失忆后，这个提款机我不干了
 syhzlanl	失忆后朕恋爱脑了
+syhzmmtdzzg	失忆后竹马每天都在装乖
 syhzx	岁宴何曾歇
 syj	伸冤记
 syj	双夭记
@@ -15022,6 +15045,7 @@ sytw	石油天王
 sytwdej	石油天王第二季
 sytwdyjdyjs	石油天王 第一季[电影解说]
 sytwsfzjhwzsycee	室友偷我身份证结婚，我重生严惩恶人
+sytwsjwbgt	室友偷我手机,我不惯她!
 sytwzpwlbpdfedzsml	室友偷我照片网恋,被骗的富二代找上门了
 sytxdptrc	矢野同学的普通日常
 sytxgcrj	矢野同学观察日记
@@ -15108,6 +15132,7 @@ syxndnzl	谁允许你当女主了
 syxnz	神医小娘子
 syxnzr	所有邪佞之人
 syxq	鲨鱼星球
+syxs	拾野驯色
 syxsajqjpfl	神医下山，傲娇千金破防了
 syxsbmnzcblz	神医下山，被美女总裁逼领证
 syxsdzbf	神医下山，鼎镇八方
@@ -15302,10 +15327,12 @@ szbhjjlcy	少主不慌，姐姐来撑腰
 szbhrmmjsjsqcadj	师尊不好惹,满门皆是惊世奇才AI短剧
 szbkwzssy	嫂子别哭，我真是神医
 szbld	神在巴厘岛
+szbnhgqzqjzfhw	失踪八年回归,妻子全家装富护我
 szbntexzjxx	师尊别闹，徒儿想正经修仙
 szbpsdej	师尊不怕事第二季
 szbpsdyj	师尊不怕事第一季
 szbpwdnals	师尊别跑，我带您搞灵石
+szbqnpdpsybljq	书中悲情女配,打拼事业不恋旧情
 szbsyq	生之白蛇缘起
 szbxmlbmdxsylgl	师尊别吸猫了！本喵的心声要漏光了
 szbxs	似曾不相识

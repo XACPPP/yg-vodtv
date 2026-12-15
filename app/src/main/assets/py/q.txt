@@ -2027,6 +2027,7 @@ qlay	清流暗涌
 qlb	桥隆飙
 qlb	麒麟臂
 qlbdms	前老板的面试
+qlbfntwqxlc	千里奔赴那天,我清醒离场
 qlbfwdsdszj	千里奔赴：我的宿敌是知己
 qlbgwfshlbd	器灵不乖我反手换了把刀
 qlbh	权力背后
@@ -2339,6 +2340,7 @@ qlxql	千里寻亲路
 qlxs	情乱萧山
 qlxstszfgnadl	七零新生，替身丈夫该你挨打了
 qlxxdeedqczf	七零下乡，打恶人带全村致富
+qlxxfpjcybbg	七零小媳妇,婆家撑腰步步高
 qlxxshjs	秋令夏行:双魂救赎
 qlxymgzczwgb	签了协议，魔鬼总裁住我隔壁
 qlxyqbqjtc	七零小孕妻，被全家团宠
@@ -2378,6 +2380,7 @@ qlzdq	千里走单骑
 qlzdqdyjs	千里走单骑[电影解说]
 qlzf	弃龙作父
 qlzg	绮丽之国
+qlzgxnbfnrz	七零逐光,携女奔赴暖日子
 qlzgyb	七龙珠 国语版
 qlzkqjcnxj	七零糟糠妻京城逆袭记
 qlzl	情侣治疗
@@ -2989,6 +2992,7 @@ qnyssbfs	前男友誓死不放手
 qnyssmtdxhwfh	前男友上司每天都想哄我复合
 qnysswywszzm	千年御兽师，我以五圣镇宗门
 qnysswywszzmdej	千年御兽师，我以五圣镇宗门第二季
+qnytzyxr	前男友他嘴硬心软
 qnyxt	千年一响甜
 qnyxwqwfsmxtjz	前女友嫌我穷，我反手买下她金主
 qnyzsqbwnn	前女友重生,全被我拿捏
@@ -4161,6 +4165,7 @@ qszlxdyyxs	青石镇录像带:雨夜戏声
 qszmsbf	雀圣3自摸三百番
 qszq	枪神再起
 qszqjsdw	前世忠犬，今生帝王
+qszsl	情深朱砂落
 qsztt	其实在天堂
 qsztxns	雀圣之脱线女神
 qszwsc	青蛇之万兽城
@@ -4873,6 +4878,7 @@ qyb	青与碧
 qybfwfsfkyzc	全域冰封：我反手复刻一座城
 qybgqq	七月半鬼娶亲
 qybhfrtydmjt	秦爷别慌夫人她有弹幕剧透
+qybhfwykdmdqyzsl	气运被换,废王爷靠倒霉蛋青云直上了
 qybhzfpwddl	全员崩坏，这反派我当定了
 qybjgmxzrg	栖云伴君寡母携子入宫
 qyblbyxydjmzcjl	祈愿病历簿 研修医的解谜诊察记录

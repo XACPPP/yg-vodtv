@@ -593,6 +593,7 @@ ycgd	医次搞定
 ycgdnr	50英尺高的女人
 ycgfc	夜闯寡妇村
 ycgjz	郓城攻坚战
+ycglysdjc	叶辰归来,医术动江城
 ycgz	奕岑孤舟
 ycgzfb	迎春阁之风波
 ycgzfbycgzfbdyjs	迎春阁之风波 迎春閣之風波[电影解说]
@@ -2112,6 +2113,7 @@ ygqdx	砚骨倾帝心
 ygqdyjs	渔光曲[电影解说]
 ygqk	一杆青空
 ygqk	一杆青空2025
+ygqltcxh	月光倾落,她成新欢
 ygqrdyjs	阳光情人[电影解说]
 ygqs	一个拳手
 ygqs	勇敢骑士
@@ -3871,6 +3873,7 @@ ylcbsyy	娱乐插班生粤语
 ylcd	一路长大
 ylcdyjs	幽灵船[电影解说]
 ylcf	杨柳春风
+ylcf	隐龙藏锋
 ylcggsd	一路闯关过圣诞
 ylcj	隐龙出京
 ylcjc	玉兰辞惊春
@@ -4818,6 +4821,7 @@ ymmdyjs	夜茫茫[电影解说]
 ymmj	野蛮秘笈
 ymmmjhj	野蛮妈妈结婚记
 ymmqdszsw	一名母亲的三重死亡
+ymmxhwqgjxtszm	圆梦名校后,我勤工俭学踏实逐梦
 ymmxtszx	原梦冒险团-蜀中行
 ymn	余命10年
 ymn	姚明年
@@ -5268,6 +5272,7 @@ yntr	与你徒然
 yntt	一念天堂
 ynttdyjs	一念天堂[电影解说]
 ynttyndy	一念天堂一念地狱
+yntx	一念踏险
 yntx	与你同形
 yntx	与你同行
 yntx	诱你偷香
@@ -5437,6 +5442,7 @@ ypmxxyex	以票明心，向阳而行
 ypmyxwdq	一盘没有下完的棋
 ypqc	一票青春
 ypqy	玉佩奇缘
+ypqyxsmnfys	玉佩牵缘,携三萌暖赴余生
 yprempclxj	影评人：恶魔片场历险记
 ypsa	一品神丐
 ypsbhclzcnedhb	应聘失败后，成了总裁女儿的后爸
@@ -5480,6 +5486,7 @@ yq	引擎
 yq	月球
 yq	月球2023
 yq	渔枪
+yq	用情
 yq	疫起
 yq	远亲
 yq	遗弃
@@ -6747,6 +6754,7 @@ ysy	宇杀员
 ysy	有兽焉
 ysy	永生羊
 ysy	野山鹰
+ysyblhdxnzq	一身硬本领,护得小女周全
 ysybytbczdjhlx	御兽异变:一条不存在的进化路线
 ysydej	有兽焉第二季
 ysydlj	有兽焉 第六季
@@ -8324,6 +8332,7 @@ yxzm	以孝之名
 yxzm	益西卓玛
 yxzm	野小子们
 yxzmdyjs	12游戏罪幕[电影解说]
+yxzmzhfc	以仙之名,纵横凡尘
 yxzqyhwqdkp	与血族契约后,我强得可怕?
 yxzs	一夕珠生
 yxzs	影像之书
@@ -8935,6 +8944,7 @@ yyrj	养鸭人家
 yyrj	诱宴入局
 yyrjh	鸢鸢入景怀
 yyrjh	鸢鸢入烬怀
+yyrjtclrdzqr	雨夜入局,她从利刃到执棋人
 yyrmdwxwl	夜夜入梦帝王寻我来
 yyrny	月圆人难圆
 yyrpndpll	愿有人陪你颠沛流离
@@ -9910,6 +9920,7 @@ yzyqfssxf	一纸玉契：赴三世相逢
 yzys	一招一食
 yzysh	一指愈山河
 yzysq	燕子与山雀
+yzywclsddqz	一睁眼,我成了宿敌的妻子
 yzywl	越州异闻录
 yzyx	一兆游戏
 yzyx	一兆游戏2023

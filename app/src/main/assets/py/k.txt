@@ -719,6 +719,7 @@ kjalyjn	苦尽柑来遇见你
 kjalyjn	苦尽甘来遇见你
 kjalzfmdry	苦尽甘来之父母的荣耀
 kjalzjn	苦尽甘来终见你
+kjalzyn	苦尽柑来再遇你
 kjanwcdyfp	开局拿捏，我成第一反派
 kjbbgwfszhswdxlq	开局被逼宫，我反手召唤十万大雪龙骑
 kjbbhwlpyjym	开局被逼婚，我老婆又骄又媚
@@ -1274,6 +1275,7 @@ klcg	苦乐村官
 klcmr	快乐长门人
 klcmx	可怜慈母心
 klcr	考拉超人
+klcs	困龙出世
 klcs	快乐串烧
 klcs	狂龙出山
 klcswzcldpcwxx	狂龙出山,我在城里打拼成为枭雄

@@ -1810,6 +1810,7 @@ fksjxtdtm	疯狂升级系统 动态漫
 fksny	疯狂少女营
 fksqzhlgw	疯狂暑期之哈喽怪物
 fksx	疯狂思想
+fksydzcd	非快速眼动之窗 2026 冬
 fksydzcx	非快速眼动之窗2023夏
 fksydzcxc	非快速眼动之窗 2025 新春
 fksyejjzdtww	疯狂刷厌恶，姐姐主动投喂我
@@ -2471,6 +2472,7 @@ fnxddlz	愤怒小队第零章
 fnxdgwyygqzs	愤怒小队公务员与7个欺诈师
 fnxdgwyygqzsdyjs	愤怒小队 公务员与7个欺诈师[电影解说]
 fnxs	飞女刑事1987
+fnxt	凡女仙途
 fnxxwzmxdhfsa	凡女修仙，我真没想到会飞升啊
 fnxy	父女向阳
 fnxyzsb	蕃尼学院之圣杯
@@ -3859,6 +3861,7 @@ fwjx	法网缉凶
 fwkcc	风味快餐车
 fwkmbjzchhll	父王，开门，本郡主闯祸回来啦
 fwlhss	访问连环杀手
+fwls	符文灵姝
 fwlsgwksqcjscdh	分我烂水沟？我靠神犬成就水产大亨
 fwmrcbzl	废物美人藏不住了
 fwnhdej	绯闻女孩第二季
@@ -4842,6 +4845,7 @@ fztdyj	副总统第一季
 fztdyjs	副总统[电影解说]
 fztm	凤织天命
 fztqqdfc	复制体前妻的复仇
+fzttdbyghll	傅总,太太的白月光回来了
 fzttdlhsxl	封总，太太的离婚生效了
 fzttgnlhhjl	封总，太太跟你离婚很久了
 fztthsm	傅总太太好神秘

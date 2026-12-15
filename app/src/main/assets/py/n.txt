@@ -485,6 +485,7 @@ ndtxdsbj	女帝天下毒士保驾
 ndtxgtksmjsn	你对她下蛊？她可是苗疆圣女
 ndty	你的太阳
 ndwbglwzsqs	你赌我不敢离，我转身起诉
+ndwbxtkclgc	80年代:我把小摊开成了工厂
 ndwcycfhn	70年代，我穿越成凤凰男
 ndwd	你的味道
 ndwdacal	你的我的那场暗恋
@@ -1261,6 +1262,7 @@ nhwl	怒火威龙
 nhwmshxtt	你好，我们是欢喜天团
 nhwqq	你好，王清清
 nhwsjc	你好，我是警察
+nhwsnqddrsnzj	你好,我是你钦定的人生女主角
 nhwssxsrstlzlaydmn	你好、我是受心上人所托来做恋爱药的魔女
 nhwswnjqbndzcrzs	你毁我嗓，我拿金曲把你钉在耻辱柱上
 nhwyhwznqy	你护我烟火，我助你青云
@@ -1694,6 +1696,7 @@ nlsztyxxd	难撩！师尊他一心修道
 nltsxsdsfsswdl	那老头是相术大师风水术无敌了
 nlw	奴隶屋
 nlwg	逆旅微光
+nlwpssrh	逆鳞为聘神嗣入怀
 nlwwr	奴隶未亡人
 nlwzm	你令我着迷
 nlx	女领袖
@@ -3839,6 +3842,7 @@ nyzd	暖阳自渡
 nyzdsj	你眼中的世界
 nyzdsj	你眼中的世界2014
 nyzdsjdyjs	你眼中的世界[电影解说]
+nyzhdbs	纽约最后的扒手
 nyzhy	暖阳照寒夜
 nyzjdazxs	孽欲追击档案之邪杀
 nyzjjsg	暖阳照进旧时光

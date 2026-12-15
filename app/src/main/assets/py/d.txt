@@ -198,6 +198,7 @@ dbdwhn	对比的我和你 コントラスト
 dbdxe	东北“大仙儿”
 dbdxhnswswnf	东北地下皇，你说我是窝囊废
 dbdxxs	大悲大喜24小时
+dbdyjay	东北大姨嫁南洋
 dbdyjs	担保[电影解说]
 dbdyjs	蝶变[电影解说]
 dbdyjs	赌霸[电影解说]
@@ -464,6 +465,7 @@ dbwszdjjjdjm	东北往事之东江姐姐带进门
 dbwszdsd	东北往事之大时代
 dbwszdszs	东北往事之大叔真帅
 dbwszegdj	东北往事之二哥当家
+dbwszfbbd	东北往事之风波不断
 dbwszfgzt	东北往事之富贵在天
 dbwszhdfyn	东北往事之黑道风云20年
 dbwszjxrs	东北往事之锦绣人生
@@ -783,6 +785,7 @@ ddbadns	丢掉吧，安达女士。
 ddbaxhbtj	低调保安：校花别太急
 ddbb	大盗鲍伯
 ddbbxshwclbmmdnxzy	读懂宝宝心声后，我成了宝妈们的暖心挚友
+ddbcs	读档吧,厨神!
 ddbd	倒蛋部队
 ddbhmbcsyqj	爹地别慌萌宝厨神养全家
 ddbj	敌对边境
@@ -2018,6 +2021,7 @@ dhqyhzqjhgbrldsj	夺回气运后,真千金回归不忍了第四季
 dhqyhzqjhgbrldsj	夺回气运后，真千金回归不忍了第三季
 dhqytnyqszl	订婚前一天，男友却失踪了
 dhqyzyzg	大汉情缘之云中歌
+dhqzyhhwgjszwfyzs	大婚前状元悔婚,我改嫁摄政王扶摇直上
 dhr	蛋黄人
 dhrjgryy	灯火如旧,故人已远
 dhrjxwgqs	订婚日记:携娃归情深
@@ -2650,6 +2654,7 @@ djswdyjs	夺金三王[电影解说]
 djsxdej	镀金盛夏第二季
 djsxdyj	镀金盛夏第一季
 djsxsdzf	度假时消失的丈夫
+djsxswdbkjzfql	倒计时72小时,我囤爆空间重返七零
 djsxy	独角兽学院
 djsxz	刀尖上行走
 djsy	刀剑神域2
@@ -3130,6 +3135,7 @@ dlg	第六感
 dlg	第六感1999
 dlg	第六感2003
 dlg	第六感2020
+dlgcfs	当流光错付时
 dlgcsgg	第六感城市观光
 dlgcsgg	第六感：城市观光2
 dlgdyjs	第六感[电影解说]
@@ -5720,6 +5726,7 @@ dtqm	胴体情迷
 dtqx	冻土潜行
 dtqy	洞庭情缘
 dtqydyy	大提琴与点38粤语
+dtqyjlxx	大提琴遇见梨想型
 dtrh	夺她入怀
 dtrm	登堂认母
 dtrs	登堂入室
@@ -5938,6 +5945,7 @@ dwhgly	大卫和歌利亚
 dwhgly	大卫和歌莉娅
 dwhhndmz	当我呼唤你的名字
 dwhj	带我回家
+dwhj	带我回家2026
 dwhj	等我回家
 dwhjdyjs	带我回家[电影解说]
 dwhll	爹，我回来了
@@ -6731,6 +6739,7 @@ dxysh	大笑夜生活
 dxyszysxhgwl	地星源圣：这一世校花归我了
 dxyx	读心游戏
 dxyxdwy	大象与小蝶物语
+dxyxkdmm	带血银行卡的秘密
 dxyy	赌侠1999（粤语）
 dxyyjnygp	多幸运遇见你[预告片]
 dxyyz	短信一月追
@@ -7053,6 +7062,7 @@ dyls	地狱老师2014
 dyls	地狱老师（1996）
 dyls	第一律师
 dylsbxf	但愿来生不相逢
+dylswts	大雨淋湿梧桐树
 dylx	第一炉香
 dylxylch	大雨落下眼泪成海
 dylyg	第一缕阳光

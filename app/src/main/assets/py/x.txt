@@ -3352,6 +3352,7 @@ xjsm	星际神明
 xjsmqqzz	星君算命，全球最准
 xjsmszn	星际兽没收指南
 xjsnbya	相见时难别亦难
+xjsnszgdhgl	下嫁三年,沈总高调回归了
 xjsntlxsdxhl	下嫁十年,他连休书都写好了
 xjsntzql	谢教授你太直球了
 xjsnyxfwyklcg	戏精庶女有仙法,王爷快来吃瓜
@@ -3956,6 +3957,7 @@ xlnkysdszx	心灵内科医生稻生知性
 xlnn	喜乐农女
 xlnqn	想了你七年
 xlnt	小洛逆天
+xlnttclcxdsf	醒来那天,她才露出仙帝身份
 xlnw	邪灵女巫
 xlnx	心灵逆袭
 xlny	心灵暖阳
@@ -4465,6 +4467,7 @@ xmqyjdej	熊猫奇遇记 第二季
 xmr	小美人1951
 xmr	熊猫人
 xmrdyjs	笑面人[电影解说]
+xmrh	蓄谋惹火
 xmrj	叙梦入局
 xmrj	小满人间
 xmrsdyjs	戏梦人生[电影解说]
@@ -4678,6 +4681,7 @@ xnfsrm	许你浮生若梦
 xnfxsbttfpddgql	小奶凤心声被偷听，反派爹爹更强了
 xnfxsbttfpddgql	小奶凤心声被偷听，反派爹爹更强了2
 xng	小奶狗
+xngl	秀女攻略
 xngm	虚拟革命
 xngn	凶男寡女
 xngry	许你更如意
@@ -6579,6 +6583,7 @@ xtgb	心跳告白
 xtgb	心跳戈壁
 xtgbj	心跳告白季
 xtgcdej	仙途归尘第二季
+xtgfc	玄天归凡尘
 xtgjhnsdlqjdh	系统刚激活，女神打来求救电话
 xtgjhqdqlgncf	系统刚激活，亲爹娶了个女财阀
 xtglacks	心跳归零爱才开始
@@ -9122,6 +9127,7 @@ xzglwkszqydzml	修真归来，纨绔世子强亿点怎么了
 xzglxxmjhlhwesmtl	仙祖归来：修仙满级回来后，我儿孙满堂了
 xzglyhysq	携子归来：烟火遇深情
 xzglywqssjx	携子归来：一往情深深几许
+xzglzfc	仙尊归来镇凡尘
 xzglzmbzwl	行者归来之萌宝战武林
 xzgme	闲着干嘛呢？
 xzgt	凶宅怪谈
@@ -9417,6 +9423,7 @@ xztsh	血战天狮号
 xztswy	新·座头市物语
 xztswy	续座头市物语
 xztwxssfzppdcw	仙尊他无心俗世纷争，偏偏独宠我
+xztxtccpjylxrs	携子同行,她拆穿骗局迎来新人生
 xztxzzcjh	侠者天下之重出江湖
 xztyskl	仙尊他又失控了
 xztyskldej	仙尊他又失控了第二季
@@ -9433,6 +9440,7 @@ xzwjszz	蝎子王3：救赎之战
 xzwlhzs	蝎子王5：灵魂之书
 xzwls	夏至吻落时
 xzwmxxdyjs	现在我们学校[电影解说]
+xzwqnglesmtwml	修真五千年归来,儿孙满堂我懵了
 xzwrdyjs	寻找蛙人[电影解说]
 xzws	行者武松
 xzwsd	血战微山岛
