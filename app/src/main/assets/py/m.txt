@@ -1447,6 +1447,7 @@ mgpmgzf	美国派4：美国重逢
 mgpr	猛鬼迫人
 mgprdyjs	猛鬼迫人[电影解说]
 mgpryy	猛鬼迫人(粤语)
+mgpsgddqtdyyg	民国篇:砂锅大的拳头倒有一个
 mgpy	美国朋友
 mgpydyjs	美国朋友[电影解说]
 mgqclg	玫瑰汽车旅馆
@@ -2359,6 +2360,7 @@ mjwxlhh	莫将晚霞落黄昏
 mjwxwdwzbjxxlj	满级文修，我的文字不讲修仙逻辑
 mjwy	萌菌物语
 mjwz	魔界王子
+mjx	明局暗心
 mjx	眉间雪
 mjxb	秘境寻宝
 mjxcg	满级修车工
@@ -4531,6 +4533,7 @@ mrxb	末日校巴
 mrxc	末日幸存
 mrxcgsspdlcf	末日小餐馆，丧尸排队来吃饭
 mrxcnrkq	没人想朝女人开枪
+mrxdhfyny	梦然心动,寒风遇暖阳
 mrxfqh	美人兮凤求凰
 mrxg	美人心蛊
 mrxgdfwcfcwknxcs	每日吸功大法，我从废柴纨绔逆袭成神
@@ -5039,6 +5042,7 @@ msqdhladyjs	美食、祈祷和恋爱[电影解说]
 msqdyjs	卖身契[电影解说]
 msqdyjs	梅山奇案[电影解说]
 msqf	暮色栖凤
+msqlzsf	盲神潜龙震四方
 msqnj	妙手青囊记
 msqqctwclwlfsdej	末世：全球词条，我成了亡灵法师第二季
 msqqdxbsyc	妙手驱奇毒,相伴岁月长
@@ -5327,6 +5331,7 @@ mszn	牧师之女
 mszn	美食指南
 mszndyjs	牧师之女[电影解说]
 msznjh	末世1宅男进化
+mszs	妙手宗师
 mszswblwlmcygy	末世重生我把烂尾楼卖出一个亿
 mszswbzsm	末世重生：我不做圣母
 mszswdcssjdaqq	末世重生：我的超市是绝对安全区

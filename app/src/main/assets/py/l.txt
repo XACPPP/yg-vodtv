@@ -2420,6 +2420,7 @@ lhxfsgzrj	懒汉媳妇是个粘人精
 lhxfy	龙虎新风云
 lhxgthc	猎户相公太会宠
 lhxjsdxyn	猎户心尖上的小医女
+lhxld	灵魂巡逻队
 lhxp	轮回相片
 lhxq	灵魂相锲
 lhxs	灵幻先生
@@ -2576,6 +2577,7 @@ ljcsjhnygdbylg	两界穿梭：饥荒年，一个大饼养老公
 ljcsjsqyrw	雷击穿书解锁情缘任务
 ljcswjlcsf	两界穿梭，我捡漏成首富
 ljcswksfpdhn	两界穿梭，我靠收废品度荒年
+ljcswpdmdzsydg	两界穿梭,我凭倒卖打造商业帝国
 ljcswypmhhj	两界穿梭：我用泡面换黄金
 ljcswyrwqwlhtxzj	两界穿梭：我用热武器物理横推修真界
 ljcswzqlndwbc	两界穿梭：我在七零年代挖宝藏
@@ -4201,6 +4203,7 @@ lqzc	沥青之城
 lqzczsfpsxadj	龙气镇朝:重生反派失效Ai短剧
 lqzmnhhlm	冷情宗门你后悔了吗
 lqzsscfqyml	灵泉在手，双穿夫妻赢麻了
+lqztwjsxqwqdh	灵气种田:我家生鲜全网抢断货
 lqztwjsxqwqdhdej	灵气种田:我家生鲜全网抢断货第二季
 lqzx	篮球之心
 lqzz	狼群之中
@@ -6191,6 +6194,7 @@ lymz	狼牙魔咒
 lyn	零一年
 lynazax	良言难改执拗心
 lync	良缘难成
+lyncxgpczzf	林玉娘传:携公婆出族致富
 lynex	洛阳女儿行
 lynl	龙有逆鳞
 lynlxl	陆爷你沦陷了
@@ -6363,6 +6367,7 @@ lyynlqq	流云医女陆青青2
 lyyq	老友有钱
 lyyq	老爷与犬
 lyyslxs	老有意思旅行社
+lyysqyh	老有意思群友会
 lyyty	狼野与兔月
 lyyx	流萤有序
 lyyx	狼牙英雄

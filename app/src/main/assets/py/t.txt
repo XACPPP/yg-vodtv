@@ -805,6 +805,7 @@ tdaj	脱单告急
 tdalxmyj	他的暗恋蓄谋已久
 tdaqfqs	他的爱恰逢其时
 tdasycpj	她的爱是一场骗局
+tdayxmyj	他的爱意蓄谋已久
 tdayzy	他的暗夜占有
 tdb	踢到宝
 tdbb	糖豆八部
@@ -1408,6 +1409,7 @@ tgbdgs	托管班的故事
 tgbkwd	图棍不可妄动
 tgbn	特工别闹
 tgbphwdqcfjzf	堂哥背叛后，我带全村发家致富
+tgbwlm	她告别伪浪漫
 tgbzaemlczdgs	提高标准：阿尔玛·理查兹的故事
 tgcbs	特工插班生
 tgcbsdyjs	特工插班生[电影解说]
@@ -4394,6 +4396,7 @@ tsl	他是龙
 tsl	她死了
 tsl	特斯拉
 tslbj	特斯拉笔记
+tsldcr	她是龙的传人
 tsldyjs	他是龙[电影解说]
 tsldyjs	她死了[电影解说]
 tslg	替身老公
@@ -5191,6 +5194,7 @@ ttzt	通天之塔
 ttzw	天堂之吻
 ttzw	天堂之吻2011
 ttzy	逃脱者也
+ttzylxksgj	偷偷在月亮心口撒个娇
 ttzzbpqgzfzztw	饕餮崽崽被抛弃，公主府追着投喂
 ttzzdyjs	图腾诅咒[电影解说]
 ttzzxs	偷听主子心声
@@ -5766,6 +5770,7 @@ txxmdyjs	踏血寻梅[电影解说]
 txxmdyjs	踏雪寻梅[电影解说]
 txxmtxxmdyjs	踏血寻梅 踏血尋梅[电影解说]
 txxphcs	踏雪携魄护苍生
+txxq	同行相轻
 txxs	脱线先生
 txxs	铁血信使
 txxsm	太虚小师妹
@@ -6173,6 +6178,7 @@ tyxmlzlfjdsj	太乙仙魔录之灵飞纪第三季
 tyxmlzlfjdyj	太乙仙魔录之灵飞纪第一季
 tyxnr	天涯小娘惹2
 tyxq	天涯寻亲
+tyxs	天医下山
 tyxtj	她与雪同寂
 tyxtkjanglxh	天眼系统：开局拿捏高冷校花
 tyxy	天涯侠医
@@ -6559,6 +6565,7 @@ tzqlndcfpl	她在七六年代乘风破浪
 tzqpwbnzswqlbyg	她装穷骗我八年，转身我娶了白月光
 tzqqngarcyl	通知全球，那个男人出狱了
 tzqqngarhll	通知全球那个男人回来了
+tzqxbxd	涂总请先别心动
 tzr	讨债人
 tzr	讨债人2
 tzrdyjs	讨债人[电影解说]

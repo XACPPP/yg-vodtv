@@ -2465,6 +2465,7 @@ hjbbd	喝酒吧！笨蛋
 hjbc	黄金宝藏
 hjbcdyjs	黄金宝藏[电影解说]
 hjbd	黄金部队
+hjbdhyctx	1985黄金遍地,慧眼藏天下
 hjbdls	呼叫班德拉斯
 hjbdsgy	伙记办大事国语
 hjbdsyy	伙记办大事粤语
@@ -3984,6 +3985,7 @@ hmjm	豪门惊梦
 hmjqwkkjptx	寒门崛起:我靠科技平天下
 hmjqwzgdyscdlsyr	寒门崛起：我在古代用诗词打脸所有人
 hmjxlfrww	侯门锦绣：老夫人威武
+hmjxzzxwkl	后妈觉醒,崽崽向我靠拢
 hmjz	寒门骄子
 hmjzm	侯门锦帐谋
 hmkmglhwrar	护妹狂魔，归来后无人敢惹
@@ -4281,6 +4283,7 @@ hndfl	汉娜的法律
 hndfphtdwytjc	狠虐大反派后他对我言听计从
 hndjwyhzyrz	后娘当家:王爷喊着要入赘
 hndlc	汉娜的旅程
+hndnx	恨女的逆袭
 hndqm	汉娜的驱魔
 hndshm	嘿！你大事很妙
 hndsj	汉娜第三季
@@ -7683,6 +7686,7 @@ hyzw	荒野之王
 hyzw	荷叶之屋
 hyzw	谎言之屋
 hyzwdhkq	合约之外，灯火可亲
+hyzwszxdx	合约之外,沈总先动心
 hyzx	幻影追凶
 hyzx	幻影追凶1999
 hyzx	火药之心

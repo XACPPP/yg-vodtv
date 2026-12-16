@@ -148,6 +148,7 @@ dbbjdyjs	独臂伯爵[电影解说]
 dbbkhqcsyl	大巴被扣后，全村傻眼了
 dbbl	东北不冷
 dbblqm	当爸爸来敲门
+dbbqjdjflanstl	东北彪妻驾到,娇夫恋爱脑上头了
 dbbqlx	冻冰冰去旅行
 dbbszj	肚爸爸生子记
 dbbxbbhqtgs	大爸爸，小爸爸和其它故事
@@ -484,6 +485,7 @@ dbxbnxfyx	电波系彼女幸福游戏
 dbxbws	东北寻宝往事
 dbxfbhr	东北媳妇不好惹
 dbxgjcj	东北小哥进城记
+dbxgpzxqwqyzqchj	东北小钢炮装贤妻,围裙一摘全城喊姐
 dbxj	大冰小将
 dbxj	电波袭击
 dbxjdyjs	大兵小将[电影解说]
@@ -2506,6 +2508,7 @@ djlslwksnsgsb	德甲联赛 勒沃库森VS奥格斯堡 20240518
 djlslwksnsgsb	德甲联赛 勒沃库森VS奥格斯堡 20250426
 djlslwksnsgsb	德甲联赛：勒沃库森VS奥格斯堡20260418
 djlspdbensb	德甲联赛:帕德博恩VS汉堡20261024
+djlspdbensewsbg	德甲联赛:帕德博恩VS埃尔沃斯贝格20261212
 djlspdbensfhm	德甲联赛：帕德博恩VS霍芬海姆20260921
 djltlhqsh	大奖临头,离婚请稍后
 djlwdyb	刀剑乱舞 电影版
@@ -3803,6 +3806,7 @@ dmxcdyjs	夺命小丑[电影解说]
 dmxcjt	丹麦小村教堂
 dmxd	盗命兄弟
 dmxdbzzl	倒霉熊的杯子之旅
+dmxddfasan	代码写担当,父爱守安宁
 dmxdqysh	蒂莫西的奇异生活
 dmxdqyshdyjs	蒂莫西的奇异生活[电影解说]
 dmxdyjs	大迷信[电影解说]
@@ -4507,6 +4511,7 @@ dqwcdsj	大器晚成第三季
 dqwcdyj	大器晚成第一季
 dqwcdyjdyjs	大器晚成 第一季[电影解说]
 dqwg	大秦文公
+dqwq	夺契为妻
 dqwskjwccyzdg	大秦汪事开局我穿成嬴政的狗
 dqwsnsn	地球外少年少女
 dqwy	大墙无言
@@ -5071,6 +5076,7 @@ dskz	都市狂尊
 dskzw	迪斯科之王
 dsl	大骚乱
 dslbragqg	都说了,别惹那个乞丐
+dslbrt	都说了别惹她
 dslbxzgs	都说了不想做高手
 dsldbjs	大山里的搏击手
 dsldct	大山里的春天
@@ -5220,6 +5226,7 @@ dsqkydyjs	单身请开眼[电影解说]
 dsqlm	都市俏辣妹
 dsqmsz	都市奇门少主
 dsqnqlwmb	大叔，求你娶了我妈吧
+dsqnydzcwsf	搭讪前男友的100种错误示范
 dsqs	屌丝骑士
 dsqs	都市枪手
 dsqsdyjs	单身骑士[电影解说]
@@ -6856,6 +6863,7 @@ dycsr	对影成三人
 dycsswhhzdxaahy	大渝筹算师:我和皇子定下AA婚约
 dycwmla	弹一场完美恋爱
 dycwzdcwzmxtt	电影虫王战队超王者：冒险天堂
+dycxybn	等一场雪拥抱你
 dycyg	等一场月光
 dycyjhxdak	第一次遇见花香的那刻2
 dycywzc	低压槽：欲望之城

@@ -1064,6 +1064,7 @@ alyhb	阿伦与伙伴
 alyj	暗恋越界
 alyjkx	暗恋有迹可循
 alyltzlxl	暗恋，原来他早沦陷了
+alyn	暗恋屿你
 alys	安乐医师
 alys	阿洛伊斯
 alysdq	安玲与史迪奇
@@ -1898,6 +1899,7 @@ asfbdyjs	暗杀风暴[电影解说]
 asfjl	爱上费加罗
 asfmp	爱是非卖品
 asfn	爱是愤怒
+asftk	埃什夫·泰克
 asglf	阿什格罗夫
 asgw	爱是怪物
 asgygz	AI输给一根针
@@ -2791,6 +2793,7 @@ azsjzw	爱在算计之外
 azsl	爱在是隆
 azsls	爱子十六岁
 azsmjzs	爱在生命交织时
+azsnyhs	爱在斯年樱花时
 azsq	爱在深秋
 azssby	爱在生死边缘
 azswyczs	爱在三万英尺之上

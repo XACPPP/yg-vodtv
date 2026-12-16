@@ -3986,6 +3986,7 @@ gxscsnx	瓜香深处是农心
 gxsd	感谢上帝
 gxsddyjs	感谢上帝[电影解说]
 gxsdgh	顾先生，搭个伙
+gxsdjdpa	顾先生的绝对偏爱
 gxsdlptx	顾先生的落跑甜心
 gxsdpzjs	顾先生的偏执救赎
 gxsdqycn	顾先生的契约厨娘
@@ -4692,6 +4693,7 @@ gzmsnjcbqj	光之美少女剧场版全集
 gzmssyhq	顾总,秘书是隐婚妻
 gzmsx	公子墨上香
 gzmtdxpezsw	顾总每天都想凭儿子上位
+gzmwhmnzczsm	拐走萌娃后美女总裁找上门
 gzmy	诡宅魅影
 gzmy	闺中蜜友
 gzmytml	贵族名媛塔玛拉

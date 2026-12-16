@@ -691,6 +691,7 @@ jcsjmtf	旧尘散尽满庭芳
 jcsmlgjcw	娇宠  神秘老公娇宠我
 jcsndbrm	蕨草少女的白日梦
 jcsntrg	今朝善念他日果
+jcsqwdxjzdhf	嫁沉睡秦王,嫡小姐整顿侯府
 jcssj	江城生死局
 jcssy	巨齿鲨2：深渊
 jcsszb	巨齿鲨山寨版
@@ -1810,6 +1811,7 @@ jgm	锦宫谋
 jgmjzyyjj	巾帼名将之云缨将军
 jgmmbhr	巾帼妈妈不好惹
 jgnjjl	假贵女进阶录
+jgnjs	嫁给宁教授
 jgnn	酒鬼奶奶
 jgnxzqnls	巾帼女校最强男老师
 jgnzy	巾帼女状元
@@ -5256,6 +5258,7 @@ jrh	坚忍号
 jrhe	节日欢歌
 jrhfrzdg	拒认侯府入主东宫
 jrhh	假日火花
+jrhj	渐入婚境
 jrhldtwxszshl	旧人婚礼当天，我携三子送贺礼
 jrhm	嫁入豪门
 jrhmhwbfjjkl	嫁入豪门后，我把夫家架空了
@@ -5624,6 +5627,7 @@ jsfb	金属风暴
 jsfc	僵尸坟场
 jsfc	极速复仇
 jsfc	极速飞驰
+jsfcdf	极速飞车·巅峰
 jsfcdyjs	极速复仇[电影解说]
 jsfh	僵尸复活
 jsfh	烬上繁花
@@ -6889,6 +6893,7 @@ jwcdx	精武村大侠
 jwcdyjs	健忘村[电影解说]
 jwcdyzwq	旧屋残冬,养子无情
 jwcf	金屋藏夫
+jwcf	金屋藏锋
 jwcfg	娇吻春风港
 jwcj	吉屋藏娇
 jwcj	金屋藏娇
@@ -7293,6 +7298,7 @@ jxhtcsngl	觉醒后天才少女归来
 jxhtmdhhl	觉醒后他们都后悔了
 jxhtsbxy	觉醒后，她飒爆校园
 jxhwclmgzgfcds	觉醒后，我成了缅国掌管翡翠的神
+jxhwgxrsjb	觉醒后我改写人生剧本
 jxhwjglsdt	觉醒后，我嫁给了死对头
 jxhwjjhtc	觉醒后，我拒绝回头草
 jxhwjtfqjx	觉醒后，我教他分清界限
@@ -8463,6 +8469,7 @@ jz	脚注
 jz	记住
 jz	记者
 jz	锦诛
+jzam	家在澳门
 jzaphjglqcbll	捡只阿飘回家高冷权臣不冷了
 jzbdxwmzsqyhy	简总别动心我们只是契约婚姻
 jzbesntw	君子报恩十年太晚
@@ -8896,6 +8903,7 @@ jzsdgsdsj	急诊室的故事第四季
 jzsdgsdyj	急诊室的故事第一季
 jzsdht	敬这盛大荒唐
 jzsdjjsddg	加州圣诞：旧金山的灯光
+jzsdjmwqjbtm	家族世代贱民,我却金榜题名
 jzsdlel	决战斯大林格勒
 jzsdlq	加州圣诞恋曲
 jzsdqj	急诊室的奇迹

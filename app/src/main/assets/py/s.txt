@@ -1073,6 +1073,7 @@ sdlwdaq	谁动了我的爱情
 sdlwdcqk	谁动了我的拆迁款
 sdlwdhy	谁动了我的婚姻
 sdlwdhyk	谁动了我的会员卡
+sdlwdjt	谁动了我的家庭
 sdlwdmx	谁动了我的梦想
 sdlwdwhq	谁动了我的未婚妻
 sdlwdyjs	鼠胆龙威[电影解说]
@@ -2549,6 +2550,7 @@ shbl	上海堡垒
 shbl	生活伴侣
 shbldyjs	上海堡垒[电影解说]
 shbll	说好不流泪
+shblmjynbhr	闪婚八零,苗疆医女不好惹
 shblwdhcfrkbtqj	闪婚八零，我的会长夫人靠摆摊起家
 shbmdsdjmzyj	事后帮忙打扫的继母·真由酱
 shbs	四海本色
@@ -3051,6 +3053,7 @@ shlgjsycdl	闪婚老公竟是隐藏大佬
 shlgjxpzsw	闪婚老公竟想凭子上位
 shlglzd	闪婚老公来真的
 shlglzdfxsdwrbh	闪婚老公来真的：傅先生的温柔庇护
+shlgmjcbz	闪婚老公马甲藏不住
 shlgnxxtd	闪婚老公内心戏太多
 shlgpwdgx	闪婚老公捧我当歌星
 shlgqjw	闪婚老公请就位
@@ -4917,6 +4920,7 @@ sldtw	胜利大逃亡
 sldtwdyjs	胜利大逃亡[电影解说]
 sldwg	失落的微光
 sldwj	少狼第五季
+sldwwfgj	神龙带我往返古今
 sldwz	十楼的蚊子
 sldx	三狼喋血
 sldx	闪亮的性
@@ -5190,6 +5194,7 @@ slrj	失恋日记
 slrj	杀戮人机
 slrjdyjdyjs	杀戮人机 第一季[电影解说]
 slrlga	狩龙人拉格纳
+slrmw	守陵人秘闻
 slro	颂乐人偶
 slrqjq	101岁老人跷家去
 slrwdq	萨拉热窝的桥
@@ -6920,8 +6925,14 @@ snkdjxssbfzyjs	2023斯诺克单局限时赛 八分之一决赛 20231209
 snkdjxssbfzyjslz	2023斯诺克单局限时赛 八分之一决赛 20231209（李照）
 snkdjxssbjs	2023斯诺克单局限时赛 半决赛 20231209
 snkdjxssbjslz	2023斯诺克单局限时赛 半决赛 20231209（李照）
+snkdjxssdetlcc	斯诺克单局限时赛第二天凌晨场
+snkdjxssdetwc	斯诺克单局限时赛第二天晚场
 snkdjxssdl	2023斯诺克单局限时赛 第3轮 20231209
 snkdjxssdllz	2023斯诺克单局限时赛 第3轮 20231209（李照）
+snkdjxssdstlcc	斯诺克单局限时赛第三天凌晨场
+snkdjxssdstwc	斯诺克单局限时赛第三天晚场
+snkdjxssdstwc	斯诺克单局限时赛第四天晚场
+snkdjxssdytlcc	斯诺克单局限时赛第一天凌晨场
 snkdjxssdytwc	斯诺克单局限时赛第一天晚场
 snkdjxssjadnkwesjsxenye	斯诺克单局限时赛128进64 安东尼·科瓦尔斯基9-15萨希尔·纳亚尔 20251212
 snkdjxssjaefdwsfzybl	斯诺克单局限时赛128进64 阿尔菲·戴维斯26-61范争一（柏林） 20251211
@@ -12105,6 +12116,7 @@ sspb	生死排爆2025
 sspbg	少数派报告
 sspbg	少数派报告2015
 sspbgdyjs	少数派报告[电影解说]
+sspcwqxwses	岁岁偏宠,吾妻小我十二岁
 sspd	生死拍档
 sspj	双姝破局
 sspj	神圣骗局
@@ -13223,6 +13235,7 @@ styzls	神偷燕子李三
 styzsdyjs	双头鹰之死[电影解说]
 stzcs	身体最诚实
 stzgl	神探朱古力
+stzgmlswdjzy	2026视听中国·马栏山微短剧之夜
 stzhhdxs	十天之后回到现实
 stzhj	神探之痕迹‎
 stzhsh	水退之后2伤痕
@@ -13896,6 +13909,7 @@ sxglyzqyfbf	宿雪归离：一纸契缘缚白发
 sxgn	盛夏光年
 sxgndyjs	盛夏光年[电影解说]
 sxgy	双星赶月
+sxhdnzwzxsqb	谁稀罕当女主,我只想上清北
 sxhdydqc	赛小花的远大前程
 sxhgf	少侠好功夫
 sxhjs	神仙婚介所
@@ -14546,6 +14560,7 @@ sydtrbq	失忆的她惹不起
 sydtwdzshqwhyadj	寿宴当天,我当众撕毁千万婚约AI短剧
 sydwzqhzc	失忆帝王追妻火葬场
 sydxjcf	四爷的心尖宠妃
+sydxs	素云的新生
 sydydgbzl	始于赌约的告别之恋
 sydyj	圣域第一季
 sydyj	闪耀的赢家
@@ -14664,6 +14679,7 @@ syhjhztdyxt	失业后，激活诸天钓鱼系统
 syhjpjjrzyql	所以和金牌经纪人在一起了
 syhkqzfgl	失忆后，开启追夫攻略
 syhlgmtzxqmf	失忆后老公每天在线求名分
+syhlgtzwlw	失忆后老公他只忘了我
 syhmmdxz	事业和妈妈的选择
 syhmx	十一号谜线
 syhmzttzbs	失忆后魔尊天天装不熟
@@ -14932,6 +14948,7 @@ syrs	梭鱼人生
 syrsclssnxks	肆意人生：从六十岁逆袭开始
 syrsmsdfy	神医入世，妙手定风云
 syrsyy	三一如三粤语
+syrszynhl	肆意人生之一念化龙
 syrtl	谁又惹她了
 syryqja	三亿日元抢劫案
 syryqzsnddyj	守夜人,迎娶重生女帝!第一季
@@ -15764,6 +15781,7 @@ sztmczg	失踪：他们存在过
 sztpyc	沈总他偏要宠
 sztpycz	师尊他偏要藏拙
 sztqsstdqgn	少主她其实是天道亲闺女
+szttwxs	谁在偷听我心声
 sztwhx	谁在替我呼吸
 sztyjgrldg	山庄通异界古人来打工
 sztyjtysdyjs	死者田园祭 田園に死す[电影解说]
