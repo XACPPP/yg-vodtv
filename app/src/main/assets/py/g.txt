@@ -722,6 +722,7 @@ gf	共犯
 gf	共犯2013
 gf	功夫
 gf	功夫2016
+gf	功夫2026
 gf	寡妇
 gf	寡妇2019
 gf	工夫
@@ -4557,6 +4558,7 @@ gzfrtehsww	顾总夫人她能化身万物
 gzfryzbzclhl	顾总，夫人又在扮猪吃老虎了
 gzfs	关中匪事
 gzfth	怪贼飞天狐
+gzfy	广州风云
 gzfy	庚子风云
 gzg	港之光
 gzg	过昭关
