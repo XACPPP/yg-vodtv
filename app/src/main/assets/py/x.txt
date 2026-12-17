@@ -1318,6 +1318,7 @@ xdssq	心动上上签
 xdsts	兄弟是天生
 xdswdzblf	兄弟送我的治病良方
 xdsxn	心动时想你
+xdsxs	小道士下山
 xdsy	心荡神摇
 xdsy	新道师爷
 xdszdyjs	雪的丧章[电影解说]
@@ -1374,6 +1375,7 @@ xdxjclxd	心动陷阱（迟来心动）
 xdxsj	小店兴衰记
 xdxsx	新喋血双雄
 xdxsz	新：大夏神主
+xdxx	心动相许
 xdxxqcs	心动讯息请查收
 xdxxwdwzlssj	现代修仙，我打蚊子连升十级
 xdxy	夏岛悬疑
@@ -1692,6 +1694,7 @@ xfglszy	修复格雷森庄园
 xfh	喜福会
 xfhax	幸福海岸线
 xfhb	驯服《黑豹》
+xfhbkhfdzwyzdtx	休夫后搬空侯府,带着王爷争夺天下
 xfhbzxs	相逢何必曾相识
 xfhcgzdmjcbzl	休夫后，长公主的马甲藏不住了
 xfhfpzylqsfl	休夫后肥婆在娱乐圈杀疯了
@@ -3043,6 +3046,7 @@ xjfm	行军粉末
 xjfqdyb	戏精夫妻第一部
 xjfqstsbehgc	雪尽逢青山  替师报恩护孤雌
 xjfrbyljjdxl	戏精夫人别演了，将军动心了
+xjfszjltxsdyj	夏烬风声之降临他心上第一季
 xjfy	仙剑风云
 xjfy	穴界风云
 xjg	窨井盖
@@ -4081,6 +4085,7 @@ xlws	雪落无声
 xlwsdej	修罗武神 第二季
 xlwt	星落晚棠
 xlwyc	喜乐无忧传
+xlwyrjshhyh	序列:我一人即是黄昏议会
 xlxbl	寻鹿香巴拉
 xlxdyjs	细路祥[电影解说]
 xlxf	侠路相逢
@@ -7807,6 +7812,7 @@ xxwjxzzmm	相信我：假先知真面目
 xxwjyy	向西闻记粤语
 xxwkxtdjs	修仙：我靠系统当剑神
 xxwmdxrwxcx	向仙文明，大夏让我先成仙
+xxwmljfs	向仙文明两界飞升
 xxwnhxdwzzjzrg	修仙万年回现代,我重振家族荣光
 xxwnlxj	小熊维尼历险记
 xxwnwyzhdql	修仙万年，我又重回地球了
@@ -7922,6 +7928,7 @@ xxzbdssyjqy	玄学主播的十世阴间情缘
 xxzc	膝下之臣
 xxzch	嚣行终成悔
 xxzd	西行正道
+xxzdfxdlqxxh	修仙自带返现,道侣倾心相候
 xxzdq	笑星撞地球
 xxzdxw	刑讯者的下午
 xxzdyjs	小鞋子 بچه های آسمان[电影解说]
@@ -8860,6 +8867,7 @@ xyzls	新燕子李三
 xyzls	新燕子李三2013
 xyzlt	新勇者莱汀
 xyzmgtsjqdyjs	侠影之谜：哥谭市崛起[电影解说]
+xyznbnzdcbzwrm	惜月之女扮男装都藏不住万人迷
 xyzndsj	下一站你的世界
 xyzqjxsybtjl	咸鱼真千金,心声又被听见了
 xyzqjzztzybhl	咸鱼真千金在种田综艺爆红了
@@ -9150,6 +9158,7 @@ xzh	雪中灰
 xzh	雪中红
 xzh	雪之花
 xzhdx	雪中悍刀行
+xzhdxdh	雪中悍刀行动画
 xzhgzdmm	寻找灰公主的秘密
 xzhh	小镇横祸
 xzhj	笑着回家

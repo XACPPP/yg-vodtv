@@ -491,6 +491,7 @@ ccfcszwycmsnd	穿成废材师尊，我养出灭世女帝
 ccfctdlyhxszxll	穿成废柴徒弟，冷艳狐仙师尊心乱了
 ccfcwkcjlpnffp	穿成废柴我靠残疾老婆逆风翻盘
 ccfcwywzfsnxfct	穿成废柴王爷，我装疯三年掀翻朝堂
+ccfcxynzjfqtj	穿成废柴咸鱼女主卷翻全天骄
 ccfggzhwkzfnngj	穿成废宫公主后，我靠做饭拿捏公爵
 ccfjzlwhgmxzl	穿成富家妯娌，我和闺蜜掀桌了
 ccfmygzsaqsq	穿成驸马爷，公主谁爱娶谁娶
@@ -921,6 +922,7 @@ ccyd	春潮夜渡
 ccyd	纯纯欲动
 ccyd	虫虫欲动
 ccyddej	春潮夜渡第二季
+ccyddsjgzj	春潮夜渡第三季(更至50集)
 ccyddtmhdej	宠宠欲动 动态漫画第二季
 ccyddtmhdyj	宠宠欲动 动态漫画第一季
 ccydj	超次元对决
@@ -941,6 +943,7 @@ ccytwzhgzdzc	穿成羊驼，我在皇宫整顿职场
 ccyxwlazdzwrmm	穿成游戏文里男主的植物人妹妹
 ccyxwlazdzwrmmadj	穿成游戏文里男主的植物人妹妹AI短剧
 ccyxwlazdzwrmmdejj	穿成游戏文里男主的植物人妹妹第二季162集
+ccyxwlazdzwrmmdsj	穿成游戏文里男主的植物人妹妹第三季
 ccyxy	超次元学院1
 ccyxy	超次元学院2
 ccyxydyj	超次元学院第一季
@@ -2004,6 +2007,7 @@ chzdqx	错后终得清醒
 chzdyjs	春花子[电影解说]
 chzedyj	吃货真饿第一季
 chzfzqrs	村花绽放重启人生
+chzgt	炊火照归途
 chzh	厂花重回1988
 chzj	斥侯之剑
 chzj	赤火追缉
@@ -3362,6 +3366,7 @@ cmts	除魔天师
 cmtxymgzzdgs	草莓甜心与莓果沼泽的怪兽
 cmw	猜谜王
 cmwdmxz	吃魔物的冒险者
+cmwfhxjwy	财迷王妃和戏精王爷
 cmwjx	蝉鸣无尽夏
 cmwl	慈母无泪
 cmwl	草莽威龙
@@ -5560,6 +5565,7 @@ cszmc	城市捉迷藏
 cszmtzxl	穿书70，竹马他真香了
 cszn	超市之女
 cszphbstdqgn	穿书之炮灰变身天道亲闺女
+cszphndthj	穿书之炮灰女的桃花记
 cszqnpnxrs	穿书1999：最强男配逆袭人生
 cszr	成事在人
 cszr	成神之日
@@ -6051,6 +6057,7 @@ cxdln	赤霞雕流年
 cxdlqgy	雌雄大老千国语
 cxdlqyy	雌雄大老千粤语
 cxdm	晨曦的梦
+cxdntdbcyl	丞相嫡女她倒拔垂杨柳
 cxdrggjf	丞相大人乖乖就范
 cxds	超限斗神
 cxdsn	嘲笑的淑女

@@ -990,6 +990,7 @@ ldgmbdesbj	老大哥(美版) 第二十八季
 ldgrzgdbz	劳动光荣之工地霸主
 ldgs	楼道诡事
 ldgsdhjjqs	凛冬跟随囤货绝境求生
+ldgsdhwdljszsz	凛冬跟随囤货:我的邻居是重生者
 ldgsdhwgzzszmmm	凛冬跟随囤货我跟着重生者买买买
 ldgsdhzzswczydyj	凛冬跟随囤货之重生我抄作业第一季
 ldgsgh	凛冬跟随国货
@@ -1875,6 +1876,7 @@ lhdlglrycrc	轮回的拉格朗日 鸭川日常
 lhdnls	厉害的女老师
 lhdp	灵魂当铺
 lhdqz	猎户的妻子
+lhdrbqnzcsgm	离婚当日,悲情女主穿书改命
 lhdrhqfssccdh	离婚当日和前夫双双穿成帝后
 lhdrjmnzcqwqt	离婚当日，绝美女总裁求我娶她
 lhdrzzddlej	离婚当日崽崽带爹来二嫁
@@ -3708,6 +3710,7 @@ lmyc	罗马浴场2
 lmyjdyjs	罗马冤家[电影解说]
 lmykl	辣妹与恐龙
 lmyldyjs	拉美异灵[电影解说]
+lmyncqjq	罗摩衍那：传奇崛起
 lmynhtz	狸猫焉能换太子
 lmys	流氓医生
 lmys	浪漫一生
@@ -4969,6 +4972,7 @@ lstf	绿色屠夫
 lstg	临时特工
 lsth	乱世桃花
 lsthddk	老树桃花朵朵开
+lsthjswwkl	乱世逃荒,僵尸为我开路
 lsthl	崂山探花郎
 lsthzbwj	两世桃花终不误君
 lstj	临时同居

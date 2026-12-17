@@ -911,6 +911,7 @@ gfzqgy	功夫足球国语
 gfzqjalqcslk	公府真千金：高冷权臣失了控
 gfzqjalqcslkdej	公府真千金：高冷权臣失了控第二季
 gfzqjcdsfswjd	公府真千金，宠得首辅肆无忌惮
+gfzqjcdsfswjddej	公府真千金,宠得首辅肆无忌惮第二季
 gfzqjcdsfswjddyj	公府真千金，宠得首辅肆无忌惮第一季
 gfzqjcdsfswjdjfyl	公府真千金宠的首辅肆无忌惮：金风玉露
 gfzqjzsslc	公府真千金之珊珊来迟
@@ -1959,6 +1960,7 @@ gls	旮旯山
 gls	橄榄树
 gls	橄榄树2011
 glsbcd	格蕾丝不插电
+glsbhwbzl	攻略失败后我不装了
 glsbqlsfqyl	攻略失败清冷首辅求原谅
 glsbytyysq	格罗斯波因特园艺社群
 glsd	格蕾丝点

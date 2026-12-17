@@ -1453,6 +1453,7 @@ rszmd	人生走马灯
 rszml	人生真美丽
 rszml	人生真美丽2010
 rszmlgy	人生真美丽国语
+rszq	人生重启
 rszqtyzsm	人生重启，桃运找上门
 rszs	人生在世
 rszsb	人生战术本
@@ -1526,6 +1527,7 @@ rwcjmyrwyl	让我出家门又让我原谅
 rwdfj	睿巫的房间
 rwdkyzfyndzt	人王打卡，一枕风月逆对诸天
 rwdphzmwplmgz	让我当炮灰主母我偏另谋高枝
+rwdqlyswgfxljz	让我当妾!龙椅上我哥放下了橘子
 rwds	任务大师
 rwdx	任务待续
 rwdyjs	忍びの卍[电影解说]

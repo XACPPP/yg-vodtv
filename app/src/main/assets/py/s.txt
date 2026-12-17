@@ -721,6 +721,7 @@ scywszqj	山村阎王是真千金
 scyx	生存游戏
 scyxdjb	生存游戏 短剧版
 scyxdyjs	生存游戏[电影解说]
+scyxngdllsm	烧错阴香,女诡大佬赖上门
 scyxs	生存游戏社
 scyxxtqwbs	生存游戏：系统求我别死
 scyyy	山川映月圆
@@ -788,6 +789,7 @@ sd	宿敌2024
 sd	尸袋2023
 sd	思悼
 sd	扫毒
+sd	杀敌
 sd	深洞
 sd	湿地
 sd	盛夺
@@ -2553,6 +2555,7 @@ shbll	说好不流泪
 shblmjynbhr	闪婚八零,苗疆医女不好惹
 shblwdhcfrkbtqj	闪婚八零，我的会长夫人靠摆摊起家
 shbmdsdjmzyj	事后帮忙打扫的继母·真由酱
+shbmwywzxldxb	身怀八门外语,我只想六点下班
 shbs	四海本色
 shbsbygl	谁还不是白月光了
 shbxshn	守护半夏守护你
@@ -4791,6 +4794,7 @@ slbdej	鼠来宝第二季
 slbdsawdgjjcrbzwhdwcayj	说了不打算爱我的公爵继承人，不知为何对我宠爱有加
 slbdsj	鼠来宝第三季
 slbdspsjsxkrcfldej	石老板的食谱随机刷新,客人馋疯了第二季
+slbdspsjsxkrcfldsj	石老板的食谱随机刷新,客人馋疯了第三季
 slbdspsjsxkrcfldyjadj	石老板的食谱随机刷新,客人馋疯了第一季AI短剧
 slbdyj	鼠来宝第一季
 slbdyjs	鼠来宝3[电影解说]
@@ -11425,6 +11429,7 @@ ssdcfdyjs	死神的长发[电影解说]
 ssdcjxn	司少的错嫁新娘
 ssdcpp	兽世独宠泡泡
 ssdcppdej	兽世独宠泡泡第二季
+ssdcppdsj	兽世独宠泡泡第三季
 ssdd	生死搭档
 ssdd	绅士大盗
 ssddg	杀手的祷告
@@ -11842,6 +11847,7 @@ sskhajhwhwdhdzy	兽世开荒：傲娇狐王和我的海岛庄园
 sskhblsqjddyrc	深山开荒避乱世，全家顿顿有肉吃
 sskj	生死困境
 sskjnddzgjdl	随身空间，80年代带崽改嫁大佬
+sskjzqrxlc	社死开局之前任修罗场
 sskjzsjyfhzz	随身空间在手，200斤医妃横着走
 sskk	时时刻刻
 sskkdyjs	时时刻刻[电影解说]
@@ -12375,6 +12381,7 @@ sswawj	死侍2：我爱我家
 sswawjdyjs	死侍2：我爱我家[电影解说]
 sswb	史诗尾巴
 sswbamxxfgldtss	社死！我把暧昧消息发给了顶头上司
+sswbmnmsfpxzl	丧尸王被美男灭世反派相中了
 sswbsys	谁说我不是药神
 sswbzh	谁说我不在乎
 sswbzhdyjs	谁说我不在乎[电影解说]
@@ -13624,6 +13631,7 @@ swxjdyjs	死亡信件[电影解说]
 swxl	死亡血路
 swxl	神王序列
 swxldej	神王序列第二季
+swxldyj	神王序列第一季
 swxn	死亡修女
 swxndyjs	死亡修女[电影解说]
 swxqj	三娃寻亲记
@@ -14928,6 +14936,7 @@ syrdntdyl	谁又惹到那条癫鱼了
 syrdsj	伸冤人第三季
 syrdsj	伸冤人第四季
 syrdsj	赦夜人:第三季
+syrdsj	赦夜人:第四季
 syrdyj	伸冤人第一季
 syrdyj	赦夜人第一季
 syrdyjs	伸冤人2[电影解说]
@@ -15136,6 +15145,7 @@ syxjdyj	溯雨信笺第一季
 syxjflxzx	溯雨信笺:风铃巷之夏
 syxjqxs	神医小娇妻下山
 syxjsgqy	溯雨信笺,溯光晴雨
+syxjylfldyj	溯雨信笺雨落风铃第一季
 syxjzf	溯雨信笺重逢
 syxl	神医侠侣
 syxl	蛇妖显灵
