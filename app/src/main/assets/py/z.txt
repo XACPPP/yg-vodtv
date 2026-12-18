@@ -459,6 +459,7 @@ zbsygmsmt	这不是一个谋杀谜团
 zbsyswjydyjs	占卜实验2：死亡剧院[电影解说]
 zbsyx	这不是演习
 zbszbhr	镇北世子不好惹
+zbszbhrdej	镇北世子不好惹第二季
 zbszlzsfh	这不是葬礼，这是复活
 zbtcdxjbhr	资本团宠大小姐不好惹
 zbtcq	朱庇特传奇
@@ -1221,6 +1222,7 @@ zdssjs	指到谁谁就死
 zdst	猪灯书途
 zdstdbj	战地神探第八季
 zdszwq	直到树枝弯曲
+zdtdkcwgjq	证道天帝,开创万古禁区
 zdtdr	怎敌她动人
 zdtdr	怎敌她动人!
 zdtdrdej	怎敌她动人!第二季
@@ -1966,6 +1968,7 @@ zgfjjrymychtdwb	糟糕夫君今日又没有藏好他的尾巴
 zgfktwdl	这个房客太无敌了
 zgfme	再跪父母恩
 zgfmy	镇国驸马爷
+zgfmzgqc	镇国驸马之观棋传
 zgfmztgrw	中国发明之天工任务
 zgfpgywj	这个反派过于稳健
 zgfpszbdj	这个反派圣子不对劲
@@ -2711,6 +2714,7 @@ zhdswdl	最好的尚未到来
 zhdswdldyjs	最好的尚未到来[电影解说]
 zhdsy	最后的水源
 zhdsy	最好的岁月
+zhdsztlsn	纵横都市之屠龙少女
 zhdt	最后的99天
 zhdts	最后的跳水
 zhdttw	最后的踢踏舞
@@ -4545,6 +4549,7 @@ zlllgldej	真料理两锅论 第二季
 zllndqnysyl	找了六年的前女友失忆了
 zllntrbdxl	装了两年突然被读心了
 zllntrbdxldlcdlx	装了两年突然被读心了,大佬彻底沦陷
+zllntrbdxldlcdlxdej	装了两年突然被读心了,大佬彻底沦陷第二季
 zllt	左轮丽塔
 zllteg	周六聊Teen谷
 zllyhhy	紫罗兰永恒花园
@@ -6453,6 +6458,7 @@ zsbgzdwzjgllmgg	重生不搞宅斗？我直接攻略冷面国公
 zsbhh	转身别后悔
 zsbjjhrttkbz	重生不将就坏人统统靠边站
 zsbjkstbl	重生八九空手套白狼
+zsbjwaw	重生抱紧武安王
 zsbjzdjqzl	重生1988，败家子的崛起之路
 zsbkdsjwzz	战神不可敌，世界我主宰
 zsbl	宗师卜六
@@ -7468,6 +7474,7 @@ zsms	醉·生梦死
 zsmsdyjs	醉·生梦死[电影解说]
 zsmslhhwclmrbz	重生末世：离婚后我成了末日霸主
 zsmsqwqksk	重生末世前，我抢空神卡
+zsmswxlthqeadj	重生末世,我携良田护妻儿AI短剧
 zsmszwzzh	醉生梦死之湾仔之虎
 zsmszwzzhdyjs	醉生梦死之湾仔之虎[电影解说]
 zsmw	掌声满屋
@@ -8869,6 +8876,7 @@ zxesn	追凶二十年
 zxexjj	掌心饵，寻娇记
 zxexjjdsj	掌心饵，驯娇记第三季
 zxexjjdsjs	掌心饵，寻娇记第四季上
+zxexjjdyj	掌心饵,寻娇记第一季
 zxf	昭雪赋
 zxf	转向风
 zxfa	子孝父安
@@ -9801,6 +9809,7 @@ zywn	左右为难2004
 zywnhjjglsftzy	睁眼五年后竟嫁给了首富太子爷
 zywnxhn	只有我能喜欢你
 zywq	职业武器
+zywr	蛛予温柔
 zywrjt	灼玉：无人及她
 zyws	忠义无双2026
 zyws	真阳武神
@@ -10045,6 +10054,7 @@ zzcps	坐庄2：操盘手
 zzcq	执掌苍穹
 zzcq	珍珠传奇
 zzcsddmmsz	崽崽出手，爹地妈咪锁住
+zzcsdej	醉折春色第二季
 zzcsz	忠贞测试者
 zzcw	志在出位
 zzcwbmx	追踪长尾豹马修
@@ -10597,6 +10607,7 @@ zzyy	直至永远
 zzyy	自证疑云
 zzyydwsww	祖宗爷爷带我守文物
 zzyyl	战争与音乐
+zzyyrwxadj	灼灼烟烟入我心AI短剧
 zzyzfb	佐治亚州风暴
 zzz	中转站
 zzz	张治中

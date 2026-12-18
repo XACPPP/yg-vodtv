@@ -720,6 +720,7 @@ yclsafdnssdwl	英超联赛 埃弗顿VS阿斯顿维拉 20250116
 yclsafdnssdwl	英超联赛 埃弗顿VS阿斯顿维拉 20250913
 yclsafdnssn	英超联赛 埃弗顿VS阿森纳 20250405
 yclsbldnsfd	英超联赛 布莱顿VS埃弗顿 20250125
+yclsbldnsfd	英超联赛:布莱顿VS埃弗顿20261213
 yclsbldnsfd	英超联赛：布莱顿VS埃弗顿20260131
 yclsbldnssdwl	英超联赛 布莱顿VS阿斯顿维拉 20240505
 yclsbldnssdwl	英超联赛 布莱顿VS阿斯顿维拉 20250403
@@ -2685,6 +2686,8 @@ yhjh	盐湖计划
 yhjhdyjs	欲海惊魂[电影解说]
 yhjhdyjs	盐湖计划[电影解说]
 yhjj	硬汉狙击
+yhjkhddyrc	耘荒记:开荒顿顿有肉吃
+yhjkhddyrcdej	耘荒记:开荒顿顿有肉吃第二季
 yhjm	彝海结盟2016
 yhjm	扬花烬梦
 yhjn	已婚妓女
@@ -3738,6 +3741,7 @@ ykhd	一颗红豆
 ykhx	一颗红心
 ykj	月刊家
 ykjc	约克军曹
+ykjgldwclwlxsj	亚空间归来的我,成了外来邪神 173集
 ykjlndddej	叶卡捷琳娜大帝第二季
 ykjlndddsj	叶卡捷琳娜大帝第三季
 ykjlndddsj	叶卡捷琳娜大帝第四季
@@ -6726,6 +6730,7 @@ yswz	御兽王者
 yswzzcs	隐世武尊再出世
 ysxc	月上心辰
 ysxdbsq	一生兄弟，半世情
+ysxdxl	鼹鼠行动：血林
 ysxdyjs	雨树县[电影解说]
 ysxdywdyjs	榆树下的欲望[电影解说]
 ysxffys	夜市相逢赴余生
@@ -6940,6 +6945,7 @@ ysztyxf	永生之太元仙府
 yszw	一世战王
 yszw	野兽之尾
 yszwn	余生再无你
+yszwnrl	余生只为你热烈
 yszx	一世之雄
 yszx	野兽之心
 yszy	玉碎重圆
@@ -8030,6 +8036,7 @@ yxjzyzzs	英雄戟之影子战士
 yxjzzaj	云小姐专治傲娇
 yxkckqlwfxqzdmm	银行卡存款清零，我发现妻子的秘密
 yxkcxkfwfxysnndmm	银行卡持续扣费,我发现已逝奶奶的秘密
+yxkhnzy	游戏卡还能这样?
 yxkns	浴血困牛山
 yxks	321游戏开始
 yxks	游戏开始
@@ -8151,6 +8158,7 @@ yxrqqzgsdsj	游戏入侵：全职高手第三季
 yxrqqzgsdwj	游戏入侵:全职高手第五季
 yxrqwylsdzscd	游戏入侵:我一路杀到诸神颤抖
 yxrqwyywztf	游戏入侵，我有一万种天赋
+yxrqzgnwydd	游戏入侵:这个女巫有点毒
 yxrs	游戏人生
 yxrsgyb	游戏人生 国语版
 yxrshdjclzj	异乡人：上海的芥川龙之介
@@ -9024,6 +9032,7 @@ yyssl	云雨生死恋
 yyssr	阴阳守山人
 yyssw	一夜四十万
 yyst	阴阳神探
+yystxwfsan	遗愿首条,许我放肆爱你
 yyswdnhdyjs	永远是我的女孩[电影解说]
 yyswnhnsswy	以余生为诺，护你岁岁无忧
 yyswsdtcxsm	夜莺事务所的团宠小师妹
@@ -9157,6 +9166,7 @@ yyxy	越狱协议
 yyxy	阴影效应
 yyxyshlbcst	一夜幸孕，闪婚老伴宠上天
 yyxz	一叶小舟
+yyxz	遥遥相照
 yyxzxdsnywhjldgs	与游戏中心的少女异文化交流的故事
 yyya	以雅以南
 yyya	宴遇永安
@@ -9400,6 +9410,7 @@ yzcq	一斩苍穹
 yzcr	影子超人
 yzcs	越战创伤
 yzcsc	狱卒长生传
+yzcscdej	狱卒长生传第二季
 yzcsdjl	一座城市的距离
 yzcsm	一纸藏神明
 yzcssqn	一枕春深锁情浓
@@ -9578,6 +9589,7 @@ yzhzdej	赢在孩子第二季
 yzj	月子劫
 yzj	胭脂劫
 yzj	胭脂将
+yzjblfx	一纸剧本乱匪心
 yzjc	勇者警察
 yzjcz	遗嘱继承者
 yzjczgyx	亚洲警察之高压线

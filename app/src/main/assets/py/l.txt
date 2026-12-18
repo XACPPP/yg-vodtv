@@ -458,6 +458,7 @@ lblmdlmsdyj	老爸老妈的浪漫史第一季
 lblmhfbzhdyj	利伯拉梅号-风暴之后第一季
 lblmjsj	老爸老妈救世界
 lblmkwddyj	老爸老妈看我的第一季
+lblnhym	黎吧啦,你很有名
 lblsdyjs	吕布拉斯[电影解说]
 lbltslj	老爸老头上路记
 lblxddzbhlm	六宝来袭爹地准备好了吗
@@ -718,6 +719,7 @@ lbzz	兰博之子
 lbzztzyhhpf	撩不自知太子爷狠狠破防
 lbzzyzwlnybkx	老板嘴真硬真忘了你又不开心
 lc	两次
+lc	冷藏
 lc	旅程
 lc	旅程2004
 lc	来财2026
@@ -1495,6 +1497,7 @@ lgbwwfwltbndls	老公病危,我翻完了他八年的流水
 lgbxzjxfgxgzl	老公别凶,作精媳妇改邪归正了
 lgc	冷宫传
 lgc	鸾归传
+lgcdj	鸾归传第三季
 lgcdj	鸾归传第二季
 lgcghwfszhn	老公出轨后我反手做红娘
 lgclgxsnn	冷宫出来个闲散娘娘
@@ -1537,6 +1540,7 @@ lgdyjs	流感[电影解说]
 lgdyq	两杆大烟枪
 lgdyqdyjs	两杆大烟枪[电影解说]
 lgdyqxpdyjs	两杆大烟枪 续篇[电影解说]
+lgehaxc	雷·古恩：黑暗星城
 lgeszddycsf	捞个二世祖当爹养成首富
 lgezhwgj	两个儿子护我归家
 lgfbnlc	老公饭不能乱吃
@@ -1660,6 +1664,7 @@ lgqswkstyhz	冷宫求生:我靠神偷养皇子
 lgqzntwjdnhyq	老公确诊那天，我决定拿回一切
 lgqzz	老龚请自重
 lgr	两个人
+lgrcqftbjl	冷宫日常:弃妃她不卷了
 lgrdbl	两个人的芭蕾
 lgrdcz	两个人的车站
 lgrdczdyjs	两个人的车站[电影解说]
@@ -2975,6 +2980,7 @@ lkndyjs	裂口女[电影解说]
 lknhmyy	离开你后没有雨
 lknkddyjs	裂口女0：开端[电影解说]
 lkqc	浪客擎苍
+lkqjzttlwhsdtyqcyl	理科千金之天塌了,我和死对头一起穿越了
 lkqsxs	冷库求生72小时
 lkrqmcndyjgyb	洛克人：全面充能第一季 国语版
 lks	卢克索
@@ -3300,6 +3306,7 @@ lltx	玲珑糖心
 llw	兰陵王
 llw	兰陵王2013
 llw	猎龙王
+llwcdnqczl	六零:我吹的牛全成真了
 llwcx	梨落忘川雪
 llwjgmdwhskbfb	另类玩家：鬼妈带我横扫恐怖副本
 llwjrhcwsc	乱来！我居然会成为社长
@@ -3554,6 +3561,7 @@ lmlbdlmsdyj	老妈老爸的浪漫史第一季
 lmlbssc	冷面老板深深宠
 lmlgclbsxg	冷漠老公成了悲伤小狗
 lmlgtzbzl	冷漠老公他坐不住了
+lmlgzdyzhsbadj	冷漠老公撞大运重回十八AI短剧
 lmlhzxjkjztrzt	冷面猎户掌心娇，空间种田日子甜
 lmlm	辣妈辣妹2
 lmlmdyjs	笼民 籠民[电影解说]
@@ -3584,6 +3592,7 @@ lmnhjjdyjs	蕾蒙娜和姐姐[电影解说]
 lmnj	拉马努金
 lmnj	篮门女将
 lmnmz	浪漫匿名者
+lmnnjtymaz	懒萌牛妞,今天又没挨揍
 lmnnzqlnddtc	懒萌牛妞在七零年代当团宠
 lmnstb	来魔女食堂吧
 lmntzmsqs	猎魔女团之末世求生
@@ -3700,6 +3709,7 @@ lmxd	猎魔行动
 lmxd	黎明行动
 lmxgqaqkzwgl	冷漠小狗求爱全靠自我攻略
 lmxj	流氓刑警
+lmxm	黎明殉命
 lmxscswd	冷面小叔宠嫂无度
 lmxswqwz	龙马！新生网球王子
 lmxsysqdzj	冷面先生,余生请多指教
@@ -3780,12 +3790,14 @@ lndgycfs	两年当狗一朝翻身
 lndjsqjssjsf	老娘的金丝雀竟是世界首富
 lndjzyjhx	龙年大吉之衣锦还乡
 lndlaswzjyxn	落难大佬爱上我之京夜想你
+lndlaswzjyxn	落难大佬爱上我之京夜想你2
 lndmx	李诺的梦想
 lndshhz	罗纳德是坏孩子
 lndtz	灵能的挑战
 lndyjs	灵虐[电影解说]
 lne	拉尼尔
 lnedndbqt	罗纳尔迪尼奥：独步球坛
+lnfjyfc	落难逢君亦逢春
 lnfxadj	落难缚心AI短剧
 lnfxxdbtzgc	岭南赋：携仙邸伴太子归朝
 lnfxzwynzf	六年风雪，只为与你重逢
@@ -3939,6 +3951,7 @@ lpgzdyjs	驴皮公主[电影解说]
 lph	龙婆虎
 lphf	落魄皇妃
 lphspldx	老婆还是骗来的香
+lphtdljm	老婆和她的六姐妹
 lphwsnlhhtqbkl	老婆恨我三年，离婚后她却崩溃了
 lphwtyl	雷劈后我躺赢了
 lphz	落魄皇子
@@ -3981,6 +3994,7 @@ lpshdlmdeb	蓝皮鼠和大脸猫第二部
 lpsjhdej	蓝皮书计划第二季
 lpsjhdyj	蓝皮书计划第一季
 lpsjmwdsfqbpgl	老婆上节目，我的私房钱被曝光了
+lpslzwjlzqladj	老婆上恋综,我尽力装穷了AI短剧
 lpsndzgfpwddl	老婆是女帝这个反派我当定了
 lpsp	理判事判
 lpsschdsqmn	落魄书生成皇帝省亲蒙难
@@ -4906,6 +4920,7 @@ lsqy	林深栖月
 lsqy	蓝色契约
 lsqydyjs	乱世情缘[电影解说]
 lsqyezd	露水情缘恩泽殿
+lsqyqlsnc	灵兽契约契灵少年传
 lsr	林世荣（1979）
 lsr	蓝丝绒
 lsr	镭射人
@@ -5455,6 +5470,7 @@ lwthzj	利维坦号战记
 lwtjh	瞭望塔惊魂
 lwtqldx	力挽天倾六殿下
 lwtz	两位同志
+lwwjrxqndtcrsdej	聆万物见人心,弃女的团宠人生第二季
 lwwqjwjbadj	聆万物全季完结版Ai短剧
 lwwtwxshwcqjtc	聆万物：听物心声后我成全家团宠
 lwxbt	狼窝小白兔
@@ -5677,6 +5693,7 @@ lxjdccrl	凉小姐的璀璨热恋
 lxjdmh	陆小姐独美后
 lxjgdlzqgsdhl	陆小姐高调离职,全公司都慌了
 lxjh	冷血惊魂
+lxjh	猎心计划
 lxjhdyjs	冷血惊魂[电影解说]
 lxjjtfflm	陆小姐今天发疯了没
 lxjkcsbfzyzyl	林小姐快出手吧，傅总又作妖了
@@ -6448,6 +6465,7 @@ lyzydej	临渊追渔第二季
 lyzydej	灵印镇渊第二季
 lyzydyj	临渊追渔第一季
 lyzydyjs	乐园之夜[电影解说]
+lyzygc	良缘自有归处
 lyzzbqt	凌云壮志包青天
 lyzzfljx	令月昭昭，凤唳九霄
 lyzzr	恋与制作人
@@ -6866,6 +6884,7 @@ lzsdsg	劳资蜀道山共
 lzsenqdt	来自十二年前的她
 lzshdt	来自深海的他
 lzsl	龙在少林
+lzsldwyjzq	狼族首领对我一见钟情
 lzsldyjs	龙在少林[电影解说]
 lzsm	庐中圣魔
 lzsm	零之使魔
@@ -6982,6 +7001,7 @@ lzxdzyy	廉政行动组粤语
 lzxfnsxd	恋综相逢年少心动
 lzxfp	聊斋·席方平
 lzxfx	龙族小福星
+lzxgytcyadj	恋综星光,予她撑腰AI短剧
 lzxjdt	来自仙界的她
 lzxjxl	聊斋喜剧系列
 lzxjxss	凛子小姐想试试
@@ -7069,6 +7089,7 @@ lzyx	律政英雄2014
 lzyx	律政英雄2015
 lzyx	猎罪游戏
 lzyxehh	老子英雄儿好汉
+lzyxgxyldej	灵择亦许:蛊心亦灵第二季
 lzyxtbb	律政英雄特别版
 lzyy	令总有恙
 lzyy	冷战疑云

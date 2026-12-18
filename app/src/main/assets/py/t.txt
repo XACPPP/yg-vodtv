@@ -289,6 +289,7 @@ tcbhrse	她才不会认输呢
 tcbjmndrrbq	团宠病娇，魔女大人惹不起
 tcbjmsdxzzyxyl	团宠病娇，慕少的小祖宗又凶又撩
 tcbkt	偷尝半口甜
+tcbktzh	偷尝半口甜之后
 tcbl	她从彼岸来
 tcbmadeb	她从不谋爱第二部
 tcbmadsb	她从不谋爱第三部
@@ -468,6 +469,7 @@ tcjmz	逃出绝命镇
 tcjmzdyjs	逃出绝命镇[电影解说]
 tcjqbzl	天才娇妻不装了
 tcjqjjyqc	团宠假千金惊艳全城
+tcjqjjyqcadj	团宠假千金惊艳全城2AI短剧
 tcjyydl	天才姜余有点懒
 tcjzgjjd	她赤脚走过荆棘地
 tckaxcs	逃出苦难向春山
@@ -615,6 +617,7 @@ tcsd	太初神帝
 tcsdyjs	贪吃树[电影解说]
 tcsg	天才闪光
 tcsg	天池水怪
+tcsg	天策三国
 tcsgdyjs	天才闪光[电影解说]
 tcsgz	他才是高枝
 tcsgzbjmshshjbscs	天赐水怪:直播揭秘神话山海经不是传说
@@ -726,6 +729,7 @@ tcxmm	团宠小喵喵
 tcxmtbyl	团宠小妹她不演了
 tcxnbwsqhczjdz	团宠小奶包，我是全皇朝最靓的崽
 tcxs	天赐仙师
+tcxsgl	他从仙山归来
 tcxskjjxsfqj	天才相师，开局救下首富千金
 tcxsm	团宠小师妹
 tcxsmjsdl	团宠小师妹竟是大佬
@@ -829,6 +833,8 @@ tdc	她的错
 tdcbgzhdzspa	甜度超标，顾指挥的专属偏爱
 tdcc	她的璀璨
 tdcdjpnzsfx	头等舱的极品女 紫色芳香
+tdcewzwjkhd	天道宠儿:我在万界开黑店
+tdcezwzwjkhddej	天道宠儿之我在万界开黑店第二季
 tdcl	她的初恋
 tdcm	天地苍茫
 tdcm	她的沉默
@@ -924,6 +930,7 @@ tdjymyw	他的记忆没有我
 tdjz	她的抉择
 tdksgdal	他雕刻时光的爱恋
 tdlezzjwj	她带两儿子住进我家
+tdlffpmxlrmj	天道临凡,反派们心乱如麻105集
 tdlhfry	天道轮回疯人院
 tdlr	天地粮人
 tdlsxswkcycwwyhdej	听懂老鼠心声，我靠采药成为万元户第二季
@@ -978,6 +985,7 @@ tdpthjwdsq	他的偏袒耗尽我的深情
 tdqbjwdf	她的权柄即我刀锋
 tdqez	天道亲儿子
 tdqgnjfxxj	天道亲闺女,卷翻修仙界
+tdqgnjfxxjdej	天道亲闺女,卷翻修仙界第二季
 tdqgnzjqzmlan	天道亲闺女拯救全宗门恋爱脑
 tdqjbbwy	她的棋局步步为赢
 tdqlrxnyx	団地妻 隣人との性虐遊戯
@@ -993,6 +1001,7 @@ tdqtjxd	他的圈套叫心动
 tdqw	天地拳王
 tdqy	天地情缘
 tdrbpesj	铁道人：1984博帕尔事件
+tdrqlylc	她的柔情另有来处
 tdrqsd	她的燃情时代
 tdryy	她的日与夜
 tdrzhwkslfw	替弟入赘后，我靠实力封王
@@ -1609,6 +1618,7 @@ tgwfcqc	特工王妃楚乔传
 tgwfcyjelnwy	特工王妃，穿越捡个落难王爷
 tgwfcyjelnwydej	特工王妃,穿越捡个落难王爷第二季
 tgwfkzwyqlf	特工王妃扛着王爷去流放
+tgwfkzwyqlfdej	特工王妃扛着王爷去流放第二季
 tgwfzmsdjdl	特工王妃怎么说颠就癫了
 tgwl	特工威龙
 tgwlzfh	瞳光万里自芳华
@@ -1709,6 +1719,7 @@ thdtfmtblzwsdz	退婚当天，父母坦白来自无上帝族
 thdtjjnbzl	退婚当天娇娇女不装了
 thdtqglzwqlz	退婚当天，乞丐拉着我去领证
 thdttjyqc	退婚当天，她惊艳全场
+thdttsdzbqgwzqc	退婚当天,天神殿主霸气归位震全场
 thdtwbfgf	退婚当天，我被封贵妃
 thdtwblgszwhf	退婚当天我绑了个摄政王回府
 thdtwdrskgl	退婚当天,我的人生开挂了
@@ -2373,6 +2384,7 @@ tjmbddkjz	天降萌宝爹地快接招
 tjmbddyqbtb	天降萌宝爹地一起摆摊吧
 tjmbggddzmm	天降萌宝拐个爹地追妈咪
 tjmbgjsylsw	天降萌宝顾家少爷赖上我
+tjmbgzqhnfqadj	天降萌宝顾总请还奶粉钱AI短剧
 tjmbhsdtshh	天降萌宝：和死对头闪婚后
 tjmbjhr	天降萌宝监护人
 tjmblcy	天降萌宝来撑腰
@@ -2576,6 +2588,7 @@ tjwwssnqjgywpadej	听见万物碎碎念,全家给予我偏爱第二季
 tjwxshtwrlx	听见我心声后他温柔沦陷
 tjwy	同居物语
 tjwyzxc	替嫁王爷掌心宠
+tjwzxswlpjtqadj	听见蚊子心声,我连破惊天奇案AI短剧
 tjx	太极侠
 tjxb	铁甲小宝
 tjxbmmyacx	天降玄宝，妈咪遇难呈祥
@@ -2612,6 +2625,8 @@ tjxnlzddycq	替嫁新娘陆总的第一宠妻
 tjxnsck	替嫁新娘是刺客
 tjxnslz	替嫁新娘是老祖
 tjxnssdzxjsfl	替嫁新娘商少的掌心娇飒翻了
+tjxntqlszpfl	天降小奶团,清冷少主破防了
+tjxntqlszpfladj	天降小奶团,清冷少主破防了AI短剧
 tjxnydt	替嫁新娘有点甜
 tjxnywlgcst	替嫁新娘亿万老公宠上天
 tjxrjxjzdxs	天降祥瑞，觉醒郡主读心术
@@ -3594,6 +3609,7 @@ tnexslhpjqyl	听女儿心声离婚婆家求原谅
 tnghybt	童年过后一百天
 tngz	头脑共助
 tngzdyjs	头脑共助 두뇌공조[电影解说]
+tnhhtxcs	他溺悔海,她向春山
 tnjddsrf	头脑简单的杀人犯
 tnjs	童年旧事
 tnjssdyjs	铁男1：金属兽[电影解说]
@@ -4627,6 +4643,7 @@ tsxldyjs	天使陷落[电影解说]
 tsxljj	天上星，亮晶晶
 tsxlzcstbp	豚鼠系列之惨杀特别篇
 tsxrk	天食向日葵
+tsxscdxyadj	天师下山,尘道行医AI短剧
 tsxsdsm	天使先生的使命
 tsxshsyq	天师下山，横扫一切
 tsxskkjwd	天师下山，靠科技无敌
@@ -5052,6 +5069,7 @@ ttsz	藤田嗣治
 ttt	通天塔
 ttt	通天塔2006
 tttbzldej	太太她不装了第二季
+tttbzldejgzj	太太她不装了第二季(更至157集)
 tttbzldyj	太太她不装了第一季
 tttbzldyjjszzq	太太她不装了第一季:傲娇沈总追妻3
 tttbzldyjjszzq	太太她不装了第一季：傲娇沈总追妻2
@@ -5891,6 +5909,7 @@ ty	糖衣
 ty	贪欲
 ty	退役
 ty	铁雨
+tyaczfhdpa	甜意难藏重逢后的偏爱
 tyag	桃源暗鬼
 tyagrghyzlp	桃源暗鬼 ～日光・华严之泷篇
 tyagrghyzlp	桃源暗鬼 ～日光・华严之泷篇～
@@ -5901,6 +5920,7 @@ tybbdej	桃运保镖第二季
 tybbdyjs	天佑鲍比[电影解说]
 tybbglzxfy	退隐保镖归来，再掀风云
 tybdcqzl	他要被吊成翘嘴了
+tyblkbht	她一别两宽不回头
 tybm	太阳背面
 tybnddyjs	太阳不能动[电影解说]
 tybndrs	太阳不能动：日食
@@ -6526,6 +6546,7 @@ tzlm	甜崽临门
 tzlmdej	甜崽临门第二季
 tzlmqsq	他装冷漠却深情
 tzlmrmxb	甜崽临门软喵相伴
+tzlmwkmznnhzadj	甜崽临门:我靠猫崽拿捏霍总AI短剧
 tzlqgpwcy	太子率全宫陪我出演
 tzls	她在路上
 tzltx	同在蓝天下
@@ -6546,6 +6567,7 @@ tzmsgmdqwdl	天灾末世:闺蜜囤枪我囤粮
 tzmshzwlknksm	替竹马生孩子，我离开你哭什么
 tzmstdmwzhsxpm	天灾末世,她囤满物资后所向披靡!
 tzmstdmwzhsxpm	天灾末世，她囤满物资后所向披靡
+tzmstdmwzhsxpmdej	天灾末世,她囤满物资后所向披靡第二季
 tzmt	兔子谜题
 tzmy	瞳中魅影
 tzmztw	她在梦中跳舞
@@ -6619,6 +6641,7 @@ tztlyy	天子屠龙粤语
 tztm	她执天命
 tztmzgc	太子他明知故宠
 tztstsdtwcszcfr	她在太岁头上动土，我才是总裁夫人
+tztxrmwrxbadj	太子桃香入眠,温柔相伴AI短剧
 tztxzjx	特种突袭之觉醒
 tztxznz	特种突袭之逆战
 tzwcwstwyflrtpdmc	他占我车位三天，我用法律让他赔到卖车

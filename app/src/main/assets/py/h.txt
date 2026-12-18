@@ -641,6 +641,7 @@ hcmqzsmsp	寒蝉鸣泣之时：猫杀篇
 hcmqzsy	寒蝉鸣泣之时·业
 hcmqzsz	寒蝉鸣泣之时·卒
 hcmsadsj	豪船谋杀案 第三季
+hcmsadsj	豪船谋杀案 第四季
 hcndzlychasw	魂穿80年代之冷艳厂花爱上我
 hcntkjstxd	魂穿娘胎，开局收徒仙帝
 hcntkskyjcl	皇长女她开始狂野建城了
@@ -824,6 +825,7 @@ hdbz	皇帝保重-1
 hdbz	皇帝保重-2
 hdbzdby	皇帝不在的八月
 hdc	海盗城
+hdcdqssyhdadj	海岛垂钓求生,鲨鱼荒岛AI短剧
 hdcm	海的沉默
 hdcm	蝴蝶春梦
 hdcmdyjs	蝴蝶春梦[电影解说]
@@ -1101,6 +1103,7 @@ hdqsyjjxj	荒岛求生:依姐觉醒记
 hdqszjslx	荒岛求生之巨兽来袭
 hdqwbgdn	皇帝求我别关电脑
 hdqwl	荒岛情未了
+hdqxnhwclyjtpsadj	回到千禧年后我成了一级甜品师AI短剧
 hdqy	邯郸起义
 hdqz	魂断曲终
 hdrj	环岛日记
@@ -1586,6 +1589,7 @@ hfsn	护夫十年
 hfsnan	红发少女安妮
 hfsndgbsrzl	红发少女的古堡兽人之恋
 hfsndklqd	哈佛少女的快乐清单
+hfsnscsc	侯府庶女生存手册
 hfss	何方神圣
 hfssdzlrs	回复术士的重来人生
 hfst	海风食堂
@@ -3881,6 +3885,8 @@ hmdhy	后妈的谎言
 hmdhy	豪门的后裔
 hmdlr	黑名单恋人
 hmdmm	后妈的秘密
+hmdmzyshwzj	侯门夺谋:这一世换我做局
+hmdmzyshwzjdej	侯门夺谋:这一世换我做局第二季
 hmdnhhsc	侯门嫡女黑化手册
 hmdnlnc	侯门嫡女骆宁传
 hmdnyfj	侯门嫡女要反击
@@ -4048,6 +4054,7 @@ hmmdyjs	坏妈妈 나쁜 엄마[电影解说]
 hmmhhrs	和妈妈呼唤人生
 hmmhqhkbhzzxl	和妹妹换亲后康巴汉子真香了
 hmmhqhkbhzzxl	和妹妹换亲后，康巴汉子真香了
+hmmm	好妈妈们
 hmmqzs	海猫鸣泣之时
 hmmsdej	狐门秘事第二季
 hmmsdyj	狐门秘事第一季
@@ -4373,6 +4380,7 @@ hnnxfjhfjyf	荒年逆袭：分家后富甲一方
 hnnxfjhfjyfdej	荒年逆袭:分家后富甲一方第二季
 hnnxsscylmc	荒年逆袭：素手春野粮满仓
 hnnxsscylmcdej	荒年逆袭：素手春野粮满仓第二季
+hnnxsscylmcdlj	荒年逆袭:素手春野粮满仓第六季
 hnnxsscylmcdsj	荒年逆袭:素手春野粮满仓第三季
 hnnxsscylmcdwj	荒年逆袭:素手春野粮满仓第五季
 hnnxwdybqzzf	荒年逆袭，我带哑巴妻子致富
@@ -4661,6 +4669,7 @@ hqgl	黄泉归来
 hqgld	祸起高利贷
 hqgljjqjs	悍妻归来,将军请接生
 hqgljjqjz	悍妻归来2,将军请接招
+hqgljjqjz	悍妻归来3,将军请接招
 hqgljjqjzadj	悍妻归来2,将军请接招AI短剧
 hqgls	侯阙归来时
 hqglsc	花钱攻略手册
@@ -4671,6 +4680,7 @@ hqgy	豪情国语1987
 hqgyfpwyybb	祸起宫宴：疯批王爷要抱抱
 hqgzhhqs	婚前公证，婚后清算
 hqgzhhzl	花千谷之花魂之路
+hqgzjrsjabb	和亲公主竟然是金刚芭比
 hqhc	何去何从
 hqhcwfxsdxjc	换亲后，成为封先生的心尖宠
 hqhh	婚前婚后2013
@@ -4947,6 +4957,7 @@ hrzyhb	好人终有好报
 hrzyy	好日子粤语
 hs	7号室
 hs	HOUSE31
+hs	会涩
 hs	化身
 hs	华生
 hs	合十
@@ -5004,6 +5015,7 @@ hsbdlahsldyjs	花束般的恋爱 花束みたいな恋をした[电影解说]
 hsbdps	黑色布达佩斯
 hsbdstsacm	皇上表弟说他恕难从命
 hsbdstsacmdej	皇上表弟说他恕难从命第二季
+hsbdstsacmdsj	皇上表弟说他恕难从命第三季
 hsbdstsacmdyj	皇上表弟说他恕难从命第一季
 hsbdyj	黑死病第一季
 hsbdyjs	红死病[电影解说]
@@ -6260,6 +6272,7 @@ hxbslztwdl	鹤行：八岁老祖他无敌了
 hxbsy	狐仙不是妖
 hxbwxq	红袖伴我修清
 hxbwxqxdejj	红袖伴我修清玄第二季(127季)
+hxbwxqxdsj	红袖伴我修清玄第三季
 hxbwxqxdyj	红袖伴我,修清玄第一季
 hxc	回西藏
 hxc	欢喜城

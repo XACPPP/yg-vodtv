@@ -149,6 +149,7 @@ cayht	迟爱也很甜2
 cayht	迟爱也很甜3
 cayht	迟爱也很甜4
 cayqt	长安妖奇谈
+caysl	长安异事录
 cayt	错爱于她
 caywl	长安异闻录
 cayx	尘埃与星
@@ -566,6 +567,7 @@ ccjcnwkscbhdy	穿成奸臣女，我靠散财爆红大雍
 ccjd	唇彩间谍
 ccjdwkbwsfl	厂长家的纨绔被我收服了
 ccjh	朝朝尽欢
+ccjjcnyglwpwj	穿成绝境厨娘:一锅卤味破危局
 ccjjlywnxcfrs	处处结交良友，我逆袭财富人生
 ccjm	春尝旧梦
 ccjmdnbxjyntgm	穿成将门嫡女本小姐要逆天改命
@@ -606,6 +608,7 @@ cclc	朝朝来池
 cclchwzylfpsz	穿成灵宠后,我治愈了反派师尊
 ccldtzxs	橱窗里的兔子先生
 cclffwbhzzclssjnadj	穿成流放犯,我把荒洲种成了塞上江南AI短剧
+cclgfhqywdyj	穿成冷宫废后去养娃第一季
 cclgqfwzlfpjsz	穿成冷宫弃妃，我折了反派金手指
 cclhdrsj	初缠恋后的2人世界
 cclhjpqbredwxrdej	穿成猎户极品妻，别人饿肚我炫肉！第二季
@@ -671,6 +674,7 @@ ccnmhbjttwxscg	穿成奶猫后，暴君偷听我心声吃瓜
 ccnn	匆匆那年
 ccnndzztsft	穿成农女，带崽种田爽翻天
 ccnndzztsftdej	穿成农女,带崽种田爽翻天!第二季
+ccnndzztsftdqj	穿成农女,带崽种田爽翻天!第七季
 ccnndzztsftdsj	穿成农女,带崽种田爽翻天!第三季
 ccnndzztsftdsj	穿成农女,带崽种田爽翻天!第四季
 ccnndzztsftdwj	穿成农女,带崽种田爽翻天!第五季
@@ -1733,6 +1737,7 @@ cgztqbghc	长公主太强，爆改荒城
 cgztsjgywhqlbw	长公主天生犟骨养娃皇权两不误
 cgzwdfmbdj	长公主:我的驸马不对劲
 cgzx	春光乍泄
+cgzx	春光乍现
 cgzxcgzxdyjs	春光乍泄 春光乍洩[电影解说]
 cgzxcsq	厂公掌心藏飒妻
 cgzxdwtxmxcgs	从观众席到舞台,吓懵现场歌手!
@@ -2035,6 +2040,7 @@ cj	蹴鞠
 cj	错嫁
 cj	错嫁2010
 cj	错嫁2011
+cj	错觉
 cj	闯将
 cj	雏菊
 cj	雏菊2006
@@ -3693,6 +3699,7 @@ cpbddn	触碰不到的你
 cpbmdyjs	诚聘保姆[电影解说]
 cpbntbxbyg	长跑八年她奔向白月光
 cpcwwypjd	脆皮瓷娃娃一碰就倒
+cpcxxsmtbjwd	差评成仙:小师妹她不讲武德
 cpdej	彩排 第二季
 cpdej	彩排第二季
 cpds	潮牌大叔
@@ -3713,6 +3720,7 @@ cplddnw	穿普拉达的女王2
 cplddnwdyjs	穿普拉达的女王[电影解说]
 cplmqdha	冲破黎明前的黑暗
 cpmg	触碰玫瑰
+cpmlzxbtks	彩票没捞着先被他看上
 cpmmhdmghtyjbzxd	陈皮密码-回到民国和太爷结拜做兄弟
 cpmwysb	冲破迷雾(原声版)
 cprg	长平如歌
@@ -4321,6 +4329,7 @@ csclxgbdxjdlanbwzhl	穿书成了小跟班,大小姐的恋爱脑被我治好了
 cscnpwlhmszwbwdfl	穿书成女配：为了活命，摄政王被我逗疯了
 cscpdhh	穿奢侈品的皇后
 cscphfpywbb	穿书成炮灰：反派要我抱抱
+cscphtdbygjsw	穿书成炮灰,他的白月光竟是我
 cscphwdqjghfs	穿书成炮灰，我带全家赶海翻身
 cscq	财神传奇
 cscsddtm	超神宠兽店·动态漫
@@ -4328,6 +4337,7 @@ cscwlrj	穿书成为路人甲
 cscwywkglnzcwcb	穿书成王爷，我靠攻略女主称王称霸
 cscxxl	厨神从乡下来
 cscxxl	厨神从乡下来2
+cscybtjzyystz	厨神穿越,摆摊竟治愈厌食太子
 csd	财神到
 csd	长生渡
 csdar	沉睡的男人
@@ -4413,6 +4423,7 @@ csdzyzc	厨神大战预制菜
 csdzz	城市的主宰
 csednpbgyz	穿书:恶毒女配爆改原著
 csednplmssfkytt	穿书恶毒女配:冷面少帅疯狂要贴贴
+csewadj	厨神歌王AI短剧
 csex	船上恶熊
 csf	传送法
 csf	辞首辅
@@ -4503,6 +4514,7 @@ csgzzxbmbxxgllfhzz	穿书公主只想保命,不小心攻略了腹黑质子
 cshbcynbzstwnh	臣上欢$被穿越女霸占身体五年后
 cshbghf	穿书后爆改侯府
 cshbjttczwgf	穿书后暴君天天缠着我干饭
+cshclsmdltxydej	穿书后成了失眠大佬特效药第二季
 cshcwfpdbyg	穿书后成为反派的白月光
 cshcwlgcwrg	穿书后沉稳老公宠我入骨
 cshdlldyjs	参孙和达莉拉[电影解说]
@@ -4721,6 +4733,7 @@ cskny	超时空男友
 cskq	赤手空拳
 csksmwyljttwhs	超时空神明我用垃圾桶投喂皇上
 csksmwyljttwhsdej	超时空神明我用垃圾桶投喂皇上第二季
+cskstl	刺杀卡斯特罗
 csksz	超时空圣战
 csktj	超时空同居
 csktjdjb	超时空同居 短剧版
@@ -5171,6 +5184,7 @@ csmxzfqc	长岁谋行之赴前尘
 csmxzfqcdej	长岁谋行之赴前尘第二季
 csmy	春树慕云
 csmyzbbwdmx	厨手妙音之别逼我当明星
+csmyzbbwdmxdej	厨手妙音之别逼我当明星第二季
 csmz	沉睡魔咒
 csmz	沉睡魔咒2
 csmzdyjs	沉睡魔咒2[电影解说]
@@ -5253,6 +5267,8 @@ csqqywy	尘霜浅浅叶未央
 csqs	厕所骑士
 csqsndcgqzdzwxy	穿书七十年代吃瓜群众的自我修养
 csqsndcgqzdzwxydsj	穿书七十年代,吃瓜群众的自我修养第三季
+csqsndcgqzdzwxydsj	穿书七十年代,吃瓜群众的自我修养第四季
+csqsqczjwhzsh	穿书求生,权臣总将我护在身后
 csqwnwcbxzdcd	长生千万年，我才不想证道成帝
 csqxxjdcfl	厨神,全修仙界都馋疯了
 csqy	缞神契约
@@ -5413,6 +5429,7 @@ csxsj	刺杀小说家2
 csxsjdyjs	刺杀小说家[电影解说]
 csxswclqcdj	出师下山,我拆了全村赌局
 csxt	尘世笑谈
+csxtcwksxhd	厨神系统催我开沙县黑店
 csxtzycsd	超神系统之勇闯索道
 csxws	彩色响尾蛇
 csxxjnzetdwxs	穿书修仙界，男主能听到我心声
@@ -5589,6 +5606,7 @@ cszwzgdkfg	穿书之我在古代开饭馆
 cszxnfyjt	此生只向你_风月皆甜!
 cszxwyshydxxg	传说在下午,有时会遇到吸血鬼.
 cszyezxwc	穿书之异能者小婉传
+cszyezxwlflslyg	穿书之异能者小婉,流放路上零元购
 cszytt	此生只与他甜
 cszyzdcs	传说中勇者的传说
 cszz	垂死挣扎
@@ -6225,6 +6243,7 @@ cxrsdejadj	持械入宋:第二季AI短剧
 cxrsdlj	持械入宋：第六季
 cxrsdsj	持械入宋:第三季
 cxrsdsj	持械入宋:第四季
+cxrsdwj	持械入宋:第五季
 cxrsdyjadj	持械入宋第一季AI短剧
 cxrx	沉香如雪
 cxrxcxzh	沉香如屑·沉香重华
@@ -6844,6 +6863,7 @@ cymyygp	朝云暮雨[预告片]
 cynbylnxswtdj	穿越女别演了,你心声我听得见
 cync	初阳暖巢
 cync	春夜难缠
+cynd	春夜难渡
 cyndgdnw	从渔女到港岛女王
 cyndjxcsxt	穿越60年代，觉醒超市系统
 cyndwkdlflht	穿越90年代，我靠打脸返老还童
@@ -6931,6 +6951,7 @@ cyrmh	尘荫入魔怀
 cyrmy	春夜染明月
 cyrn	沉渊入念
 cyrre	春意入软耳
+cyrwh	春意入我怀
 cyrwy	财运入我眼
 cyrx	长夜燃星
 cyrzwclhzqd	春运让座，我成了孩子亲爹

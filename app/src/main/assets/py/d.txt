@@ -753,6 +753,7 @@ dczjgzq	调查者：仅供执勤
 dczjy	多彩庄家院
 dczjydej	多彩庄家院 第二季
 dczmjstyescjzs	钉刺者们：警视厅诱饵搜查检证室
+dcznt	顶层智囊团
 dczqdzh	当餐桌倾倒之后
 dczqr	底层掌权人
 dczshzqjssshbj	多次重生后真千金誓死守护病娇
@@ -994,6 +995,7 @@ ddntqtssjyjylg	等到你抬起头时,世界已经有了光
 ddntqtszshm	等到你抬起头时转身回眸
 ddntqtszshmdej	等到你抬起头时转身回眸(第二季)
 ddntqtszshmdsj	等到你抬起头时转身回眸(第三季)
+ddntqtszshmdsj	等到你抬起头时转身回眸(第四季)
 ddnznedyj	爹爹你在哪儿第一季
 ddp	电灯泡
 ddpayy	代代平安粤语
@@ -1663,6 +1665,7 @@ dgjfgdxtwkjxdfqj	打工救父感动系统，我靠尽孝带飞全家
 dgjfrjssgdrzbtp	督丨军夫人竟是赊丨刀人之补天篇
 dgjj	独孤九剑
 dgjjycj	东宫娇娇养成记
+dgjjzwslcdej	大国基建之万兽来朝第二季
 dgjl	德国玖零
 dgjq	大国崛起
 dgk	等锅开
@@ -3583,6 +3586,7 @@ dmgydyjs	夺命公寓[电影解说]
 dmgydyjs	夺命感应[电影解说]
 dmgz	刁蛮公主
 dmgz	刁蛮公主1953
+dmgzfpdlclnenadj	毒蘑菇之反派大佬成了女儿奴AI短剧
 dmhb	夺命航班
 dmhdx	大漠悍刀行
 dmhf	大漠皇妃
@@ -4002,6 +4006,8 @@ dnjhqyfjbhry	嫡女惊华：契约夫君不好惹呀
 dnjhteyzdqk	嫡女惊华，她能一掌定乾坤
 dnjq	斗牛街区
 dnjqwan	等你记起我爱你
+dnjsdej	嫡女锦杀第二季
+dnjsdyj	嫡女锦杀第一季
 dnjslmwyfyqqw	嫡女锦杀：冷面王爷非要强娶我
 dnjsszwlcy	嫡女锦杀：摄政王来撑腰
 dnjtdslm	爹，你今天读书了吗
@@ -4871,6 +4877,7 @@ dsdsdlw	丢失的圣诞礼物
 dsdsdyjs	赌神 賭神[电影解说]
 dsdsgnfk	大叔的四个女房客
 dsdsh	大山的守护
+dsdsj	大师 第四季
 dsdthgy	都市的童话国语
 dsdthyy	都市的童话粤语
 dsdts	都市大天师
@@ -5019,6 +5026,7 @@ dsjccnzdwpqny	第三季：穿成男主的王牌前女友
 dsjcdej	单身家长第二季
 dsjcdyj	单身家长第一季
 dsjckj	第十九层空间
+dsjclbtdcszdgkzwstj	第三季从路边摊到厨神之巅,顾客追我十条街
 dsjd	第四阶段
 dsjdttsk	帝师驾到，统统闪开
 dsjdtyy	第三间电台粤语
@@ -5326,6 +5334,7 @@ dstxg	大宋提刑官2
 dstxjcygyc	大神他心尖宠又乖又茶
 dstxxybcd	大神同学想要被吃掉
 dstzgxjydxxdztzh	第四天灾:给星际一点小小的种田震撼
+dstzwzxjzhlx	第四天灾:我在星际召唤老乡
 dstzyzzsdzsl	单身太子爷栽在书呆子手里
 dsw	大蛇王
 dsw	带上我
@@ -5964,6 +5973,7 @@ dwhjdyjs	带我回家[电影解说]
 dwhll	爹，我回来了
 dwhsh	东莞黑神话
 dwhwjss	断网后我就是神
+dwhwsfpnwzsgl	都误会我是反派,那我真上岗了
 dwhx	第五惑星
 dwhybczh	当我怀孕被裁之后
 dwj	丁文江
@@ -6472,6 +6482,7 @@ dxjwqywd	大小姐无情又无敌
 dxjwsmwdnmmzqw	大小姐，我算命无敌，你妹命中缺我
 dxjxfm	大小姐续费吗
 dxjxssss	大小姐下山,扇扇扇
+dxjxycgl	大小姐驯野成功了
 dxjyhgl	大小姐浴火归来
 dxjyhzs	大小姐浴火重生
 dxjyjssc	大小姐与绝世神厨
@@ -7049,6 +7060,7 @@ dyl	东游令
 dyl	但以理
 dyl	地狱乐
 dyl	独眼龙
+dylbxxlqggwdygjqyh	电影蜡笔小新 离奇古怪！我的妖怪假期 映画
 dylc	地狱旅程
 dylc	地狱里长
 dylcqdyjs	独眼龙传奇[电影解说]
@@ -7447,6 +7459,8 @@ dytlfsjdyjs	迪亚特洛夫事件[电影解说]
 dytlsmdgs	滇越铁路·生命的故事
 dytn	第一头牛
 dytq	第一甜妻
+dytqfce	登云天:却负春恩
+dytqfcedej	登云天:却负春恩第二季
 dytrsygcfzdgtmfsczlfmbqszq	队友太弱所以贯彻辅助的宫廷魔法师，惨遭流放目标却是最强
 dyts	地狱天使
 dyts	地狱天使1996
@@ -7560,6 +7574,7 @@ dyzj	地狱之家
 dyzj	渡鸦之间
 dyzjddg	大洋之间的灯光
 dyzjgl	鼎爷做节攻略
+dyzjjrbrr	道义在肩,家人不容辱
 dyzl	地狱之旅
 dyzldej	地狱之轮第二季
 dyzldej	电影之旅第二季
@@ -7968,6 +7983,8 @@ dztxtjsfwzgdmzfdsj	带种田系统嫁首辅我在古代忙致富第四季
 dztxtjsfwzgdmzfdyj	带种田系统嫁首辅我在古代忙致富第一季
 dztxtzgddlb	带种田系统在古代当老板
 dztzqckybxxjlzsssd	带着太子去吃苦，一不小心建了座盛世商都
+dzwdxmlqsdejj	带着我的小毛驴求生第二季91集
+dzwdxmlqsj	带着我的小毛驴求生67集
 dzwdyx	独占我的英雄
 dzwdz	动植物大战
 dzwftxzl	顶罪王妃她掀桌了

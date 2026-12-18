@@ -611,6 +611,7 @@ fczy	复仇之焰
 fczy	父承子业
 fczydyjs	复仇之影[电影解说]
 fczyjgdadj	方寸宅院见公道Ai短剧
+fczysmfzz	废柴杂役是魔法祖宗
 fczzs	复仇者之死
 fd	奋斗
 fd	奋斗1978
@@ -963,6 +964,7 @@ fgdgmzm	法国大革命之谜
 fgdj	风光大嫁
 fgdllh	富贵的流浪汉
 fgdmpjtly	凤归嫡门：破局替良缘
+fgdnpylwyshf	反骨嫡女,偏要撩王爷肃侯府
 fgdqd	富贵的球队
 fgdr	法官大人
 fgdr	法官大人2022
@@ -1065,6 +1067,7 @@ fgtgjwkcyzf	饭馆通古今我靠穿越致富
 fgtgjxklzfl	饭馆通古今，小可怜赚翻了
 fgtgjywypmchlqr	饭馆通古今:一碗油泼面吃嗨老秦人
 fgtgjywypmchlqradj	饭馆通古今:一碗油泼面吃嗨老秦人AI短剧
+fgtgjywypmchlqrdejadj	饭馆通古今:一碗油泼面吃嗨老秦人第二季AI短剧
 fgwdp	凡骨：问道篇
 fgws	法国万岁
 fgwsdyjs	法国万岁[电影解说]
@@ -1490,6 +1493,7 @@ fjc	副警长
 fjcclqbckjdwtxwd	废剑藏春：冷妻背刺开局的我天下无敌
 fjcjwjfy	夫君宠鲛,我截风月
 fjcjwjfydej	夫君宠鲛,我截风月第二季
+fjcnkcqbdz	夫君常年咳宠妻不打折
 fjcq	坊间传奇
 fjct	凤卷朝堂
 fjczhm	封家村之荒墓
@@ -1995,6 +1999,7 @@ flhc	飞来横财2024
 flhcdyjs	飞来横财[电影解说]
 flhd	飞离航道
 flhddyjs	凤楼魂断[电影解说]
+flhj	飞来横箭
 flhsdyjs	风林火山[电影解说]
 flhspthb	风林火山（普通话版）
 flhsyyb	风林火山（粤语版）
@@ -2037,6 +2042,7 @@ flkyp	弗兰克影片
 fll	法拉利
 fllbwcjzwmzcs	弗兰·勒博维茨：假装我们在城市
 fllbxdjs	法拉利：不朽的竞速
+fllbywwzxzt	疯了!老板以为我真想追他
 flldaz	佛罗里达男子
 flldfd	佛罗里达饭店
 flldly	佛罗里达乐园
@@ -2085,6 +2091,7 @@ flshsdmfdyjs	弗洛斯河上的磨房[电影解说]
 flsj	弗里斯基
 flsjdyjs	风流世家[电影解说]
 flsjzhdzzr	封灵手记：最后的扎纸人
+flskzw	弗里斯科之王
 flsl	芳龄十六
 flsldyjs	芳龄十六[电影解说]
 flsmymfl	弗莱斯曼有麻烦了
@@ -3792,6 +3799,7 @@ ftwdyx	法庭外的游戏
 ftwg	飞天蜈蚣
 ftwj	福团旺家
 ftwjdej	福团旺家第二季
+ftwjdsj	福团旺家第三季
 ftwmyxcxsdqsks	废土文明游戏:从下水道求生开始!
 ftwnc	飞天万能床
 ftwszjjbyz	奉天往事之解救白胭脂
@@ -4082,6 +4090,7 @@ fxqldhxhhwszyhxsfcldfdbldyjs	飞行器里的好小伙，或我是怎样花25小�
 fxrfdzz	符仙人:符道之祖
 fxrfdzzdej	符仙人:符道之祖第二季
 fxrfdzzdlj	符仙人:符道之祖第六季
+fxrfdzzdqj	符仙人:符道之祖第七季
 fxrfdzzdsj	符仙人:符道之祖第三季
 fxrfdzzdsj	符仙人:符道之祖第四季
 fxrfdzzdwj	符仙人:符道之祖第五季
@@ -4527,6 +4536,7 @@ fyzdyjs	父与子[电影解说]
 fyzdyjs	风语者[电影解说]
 fyzg	废渊战鬼
 fyzgx	风雨中国心
+fyzhldej	飞鱼镇红楼第二季
 fyzhsn	风雨之后是你
 fyzl	飞跃之旅
 fyzm	焚羽重鸣

@@ -1235,6 +1235,7 @@ jdxx	绝代枭雄
 jdxxbhtzqrs	拒当吸血包后她重启人生
 jdxxjwdxdsfcbzl	搅动修仙界，我的仙帝身份藏不住了
 jdxy	焦点悬疑
+jdxy	绝鼎仙缘
 jdxyh	几度夕阳红
 jdxyhdjj	几度夕阳红大结局
 jdxz	极道仙尊
@@ -1614,6 +1615,7 @@ jfmndsdgy	降伏魔女的手段国语
 jfmygp	加菲猫[预告片]
 jfnsrsjsm	金福南杀人事件始末
 jfnsrsjsmdyjs	金福南杀人事件始末[电影解说]
+jfnwqbbjjdwspm	甲方虐我千百遍,将军等我送泡面
 jfnxbbdzhw	娇妃逆袭步步登至后位
 jfnxflh	剿匪女侠樊梨花
 jfny	娇夫难养
@@ -2173,6 +2175,7 @@ jhmszhwbh	九号秘事之黑帷背后
 jhmszyxtwkbthblzzcsadj	激活美食治愈系统,我靠摆摊火遍了整座城市AI短剧
 jhmwhsyysxx	捡回萌娃后盛爷以身相许
 jhmxbrkxwjh	截胡魔修:别人苦修我截胡
+jhmy	惊魂迷影
 jhmyzt	讲话没有在听
 jhmzbsschl	姐和萌崽被盛世宠婚啦
 jhna	京华念安
@@ -2189,6 +2192,7 @@ jhnjs	结婚那件事
 jhnjsfjlxqcwf	饥荒年嫁首辅，锦鲤贤妻超旺夫
 jhnjwksbfjzf	饥荒年间我靠三宝发家致富
 jhnjz	江湖女记者
+jhnl	京婚难离
 jhnnqclzthy	饥荒年娘亲藏了座桃花源
 jhnnxwkcqfjzf	饥荒年逆袭，我靠宠妻发家致富
 jhnqff	交换年轻夫妇
@@ -3098,6 +3102,7 @@ jjtslzqsb	将军她始乱终弃失败
 jjtt	几近天堂
 jjtt	荆棘天堂
 jjtw	监禁逃亡
+jjtwjwkwtjjyqc	姐姐替我嫁纨绔,我替姐姐诱权臣
 jjtws	姐姐，听我说
 jjtx	金鸡啼晓
 jjtydslq	姐姐她有的是力气
@@ -3255,6 +3260,7 @@ jjzdsj	烬九州第四季
 jjzdsj	烬九州：第十季
 jjzdsj	烬九州：第四季
 jjzdsjj	烬九州:第十九季
+jjzdslj	烬九州第十六季
 jjzdssj	烬九州第十三季
 jjzdssj	烬九州第十四季
 jjzdswj	烬九州第十五季
@@ -3268,6 +3274,7 @@ jjzg	寂静之光
 jjzggmfb	姜记者给个名分吧
 jjzgqnfr	君君装乖全能夫人
 jjzgxrcy	君君装乖:星染辰影
+jjzh	寂静之后
 jjzh	寂静之海
 jjzh	荆棘之花
 jjzh	荆棘绽花
@@ -4307,6 +4314,7 @@ jmsgnzjqjwtsjlhm	姐们谁管你真假千金,我天生锦鲤好命
 jmsgnzjqjwtsjlhmdej	姐们谁管你真假千金,我天生锦鲤好命第二季
 jmsgnzjqjwtsjlhmdsj	姐们谁管你真假千金,我天生锦鲤好命第三季
 jmsgnzjqjwtsjlhmdsj	姐们谁管你真假千金,我天生锦鲤好命第四季
+jmsgnzjqjwtsjlhmdwj	姐们谁管你真假千金,我天生锦鲤好命第五季
 jmshlgjswjs	救命闪婚老公竟是我教授
 jmshmwcsgjjtc	继母是豪门：我成四个姐姐团宠
 jmshtl	旧梦随海棠落
@@ -4883,6 +4891,7 @@ jqfddyjs	激情沸点[电影解说]
 jqfj	旧情焚尽
 jqfjh	剑起覆京华
 jqfljx	娇妻芳龄几许
+jqfywdzldjgzdj	惊雀扶摇:我带着老爹嫁公主AI短剧
 jqfzftbk	京圈佛子非她不可
 jqfzwtk	京圈佛子为她狂
 jqgcs	军情观察室
@@ -6975,6 +6984,7 @@ jwhtkx	今晚80后脱口秀2012
 jwhtkx	今晚80后脱口秀2013
 jwhtkx	今晚80后脱口秀2014
 jwhtkx	今晚80后脱口秀2017
+jwhwzqmbtwcy	郡王护我周全,萌宝替我撑腰
 jwhx	绝望海峡
 jwhyxh	九尾狐与仙鹤
 jwhzjsj	卷王后宅晋升记
@@ -7254,6 +7264,7 @@ jxfjh	京雪逢旧欢
 jxfljbqzwfsxzq	建新房邻居不签字，我反手修猪圈
 jxfltx	觉醒凤临天下
 jxflxtzjbbda	觉醒返利系统这剧本不对啊
+jxflxtzjbbdadej	觉醒返利系统这剧本不对啊第二季
 jxfm	锦绣凤鸣
 jxfpxtwcwdd	觉醒反派系统，我成为大帝
 jxfs	仅限粉丝
@@ -7290,6 +7301,7 @@ jxhdhmlzjnzqk	觉醒后的豪门路：斩奸佞掌乾坤
 jxhdxjysym	觉醒后，大小姐又飒又美
 jxhgzgzxtwdl	金仙回归：这个赘婿太无敌了
 jxhjqjabkp	觉醒后，假千金高不可攀
+jxhjtwyydqk	觉醒黄金瞳,我一眼定乾坤
 jxhjyhwylkg	觉醒黄金眼后我一路开挂
 jxhjywntgm	觉醒黄金眼，我逆天改命
 jxhjzthsqk	觉醒后，家主她横扫乾坤
@@ -7761,6 +7773,7 @@ jy	将夜2
 jy	巨鱼
 jy	烬夜
 jy	精英
+jy	缉影
 jy	脚印
 jy	茧蛹
 jy	见野
@@ -7833,6 +7846,7 @@ jycs	剑勇传说
 jycs	家有长嫂
 jycs	旧焰成霜
 jycsj	季鸯穿书记
+jycsjdej	季鸯穿书记第二季
 jycx	锦月藏心
 jycyxfbsqd	借一场演戏,赴半生情动
 jycz	京夜沉醉
@@ -8301,6 +8315,8 @@ jyxddyjs	剑鱼行动[电影解说]
 jyxdyjs	假阳性[电影解说]
 jyxdyjs	饥饿游戏[电影解说]
 jyxf	家有喜妇
+jyxfblmfjqytc	家有小福宝,冷面傅家全员团宠
+jyxfblmfjqytcadj	家有小福宝,冷面傅家全员团宠AI短剧
 jyxff	加油小肥肥
 jyxgcl	今夜星光灿烂
 jyxgcl	今夜星光灿烂1988
@@ -8694,6 +8710,7 @@ jzjc	兼职警察
 jzjdwdmjdbzl	郡主嫁到我的马甲兜不住了
 jzjgc	决战机关城
 jzjh	家族计划
+jzjhdej	家族计划 第二季
 jzjhzlzyw	决战江湖之烂仔鸭王
 jzjjdyjs	禁止尖叫[电影解说]
 jzjl	军中禁恋
@@ -8746,6 +8763,7 @@ jzlangxjsfl	拒做恋爱脑顾小姐飒翻了
 jzlaybt	假装恋爱一百天
 jzlc	决战洛城
 jzldt	镜子里的他
+jzldwz	家宅里的伪装
 jzldxxzj	戒指落定，先选自己
 jzlfsh	机智牢房生活
 jzlfshgy	机智牢房生活国语
@@ -8999,6 +9017,7 @@ jztss	九州瞳术师
 jztsz	金字塔守则
 jztt	疾走天堂
 jzttdyjs	疾走天堂[电影解说]
+jztttysrzbll	烬总!太太她又双叒叕变脸了
 jzttydxjljczl	金总，太太又带小姐离家出走了
 jztx	家在铁西
 jztx	金枝探雪

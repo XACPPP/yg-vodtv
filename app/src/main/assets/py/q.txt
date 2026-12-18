@@ -380,6 +380,7 @@ qcckwy	拳铳残酷物语
 qcckwy	青春残酷物语
 qccmd	青春草莓蛋
 qccqrkwwbpfbjk	全村拆迁绕开我，我把破房变金库
+qccqxfesgxjl	权臣宠妻媳妇儿是个小锦鲤
 qccsj	青春创世纪
 qcctgtxkxq	汽车闯天关.拖线狂想曲
 qccxwyywqclstdw	全村嘲笑我养鸭，我却成了生态大王
@@ -470,6 +471,7 @@ qcjdntmz	前尘尽断，逆徒莫追
 qcjds	全村皆大神
 qcjdyjs	青春祭[电影解说]
 qcjf	权宠娇妃
+qcjfcsjc	前尘皆负,此生皆宠
 qcjgq	青春×机关枪
 qcjh	七次机会
 qcjh	倾城佳话
@@ -915,6 +917,7 @@ qenblzc	切尔诺贝利之春
 qeqwlgy	亲恩情未了国语
 qeqwlyy	亲恩情未了粤语
 qerdyjs	妻二人[电影解说]
+qessmhjztbzljztxzwfj	亲哥殺上门后剑尊他不装了剑尊他想做我夫君
 qetg	骑呢特工
 qexhdljszzgj	切尔西·韩德勒：就是这种感觉
 qexztdej	切尔西侦探第二季
@@ -2143,6 +2146,7 @@ qlgx	潜龙贵婿
 qlgxndmsyh	丘陵谷仙女的密室诱惑
 qlgxzbf	潜龙归乡镇八方
 qlgydjl	潜龙归渊待惊雷
+qlgyxyywssa	七零归雁:小院予我岁岁安
 qlgzccjhfs	囚笼公主,沉船劫后逢生
 qlgzjd	麒麟公主驾到
 qlhgaefdmgzldyj	全力挥杆：高尔夫大满贯之路第一季
@@ -2267,6 +2271,7 @@ qlscz	囚牢生存战
 qlsdsxx	麒麟肾：都市修仙
 qlsdyjs	ひばり・チエミのおしどり千両傘[电影解说]
 qlsef	青楼十二房
+qlsezznjn	七零:三个崽崽暖旧年
 qlsfhm	秦律师复合吗
 qlshsyfh	七零闪婚岁月逢花
 qlshwksywfqj	七零闪婚:我靠手艺旺疯全家
@@ -2853,6 +2858,7 @@ qnfsthddcwst	弃女翻身：屠户爹爹宠我上天
 qngcxsmdej	全能鬼才小师妹(第二季)
 qngcxsmdsj	全能鬼才小师妹第三季
 qngcxsmdyj	全能鬼才小师妹第一季
+qngcxsmtjxmadj	全能鬼才小师妹:天降仙门AI短剧
 qnglcdqjdzq	弃女归来，踹掉全家当自强
 qnglqcjj	弃女归来，全城警戒
 qnglyyzd	弃女归来：以医证道
@@ -2866,6 +2872,7 @@ qnhdyjs	千年湖[电影解说]
 qnhdyjs	千年狐[电影解说]
 qnhhdb	枪、女孩和赌博
 qnhjk	青年黑杰克
+qnhk	乔南花开
 qnhmbgqj	全能后妈，爆改全家
 qnhmdfqj	全能后妈,带飞全家
 qnhsd	青年华盛顿
@@ -4943,6 +4950,7 @@ qydhjs	青鱼渡,狐烬书
 qydhl	奇异的河流
 qydhp	奇异的婚配
 qydl	全员单恋
+qydlfzczys	全员大佬:非正常捉妖师
 qydlj	权欲第六季
 qydlms	奇异的罗曼史
 qydnl	埼玉的牛郎
@@ -5102,6 +5110,7 @@ qylhtm	恰与梨花同梦
 qylkrfc	青云来客入凡尘
 qyllwzbsdla	全员老六,我真不是大佬啊
 qylm	企业流氓
+qylpccmjsyjjbbtladj	契约老婆层层马甲,失忆将军步步套路AI短剧
 qylq	情缘廊桥
 qylrqzb	契约恋人请止步
 qylrwdlydxlx	契约恋人:我的联姻对象沦陷
@@ -5155,6 +5164,7 @@ qynzsnfl	庆余年之少年风流
 qyphlgsmyjjcs	全员炮灰,灵龟师妹一剑祭长生4
 qyphlgsmyjjcs	全员炮灰,灵龟师妹一剑祭长生5
 qyphlgsmyjjcs	全员炮灰，灵龟师妹一剑祭长生
+qyphlgsmyjjcsdbj	全员炮灰,灵龟师妹一剑祭长生第八季
 qyphlgsmyjjcsdej	全员炮灰，灵龟师妹一剑祭长生第二季
 qyphlgsmyjjcsdqj	全员炮灰,灵龟师妹一剑祭长生第七季
 qyphlgsmyjjcsdsj	全员炮灰，灵龟师妹一剑祭长生第三季
@@ -5445,6 +5455,7 @@ qzdxcs	强者的新传说
 qzdxs	妻子的心事
 qzdxsj	妻子的新世界
 qzdxy	妻子的新药
+qzdxyq	祁总的协议妻
 qzdxz	妻子的选择
 qzdy	青州谍影
 qzdyh	妻子的诱惑

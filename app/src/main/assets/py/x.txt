@@ -1345,6 +1345,7 @@ xdts	雪地天使
 xdtsxb	仙帝他是学霸
 xdtt	兄弟同体
 xdwc	心动误差
+xdwd	馫的味道
 xdwj	兄弟无间
 xdwksnbqjwfnz	现代纨绔，手拿把掐教王妃虐渣
 xdwm	心动未眠
@@ -1377,6 +1378,7 @@ xdxsx	新喋血双雄
 xdxsz	新：大夏神主
 xdxx	心动相许
 xdxxqcs	心动讯息请查收
+xdxxqcsdej	心动讯息请查收第二季
 xdxxwdwzlssj	现代修仙，我打蚊子连升十级
 xdxy	夏岛悬疑
 xdxylhs	幸得相遇离婚时
@@ -1802,6 +1804,7 @@ xfqjkzfckmcww	相府千金靠做饭馋哭满朝文武
 xfqkl	幸福巧克力
 xfqlx	寻访千利休
 xfqlxdyjs	寻访千利休[电影解说]
+xfqmjymwse	幸福敲门:家有萌娃三个
 xfqnddw	幸福请你等等我
 xfqnjsxxdlmz	萧府弃女，竟是玄学顶流门主
 xfqsd	小夫妻时代
@@ -2385,6 +2388,7 @@ xhbqwscwwwadj	携狐伴雀,万兽称我为王AI短剧
 xhbs	新婚半熟
 xhbsc	星河办事处
 xhbsd	蟹火,半生渡
+xhbtwfjsdj	新婚半糖:晚风渐熟AI短剧
 xhbwbmcswcppgl	校花帮我报名车赛，我超跑曝光了
 xhbzgy	鲜花宝座国语
 xhc	杏花村
@@ -2826,6 +2830,7 @@ xhymc	新：婚姻迷城
 xhymxczddjsqsdyj	玄幻：一脉相承，主打的就是强势第一季
 xhynpas	星河予你偏爱时
 xhynwr	星河予你温柔
+xhynwr	星海予你温柔
 xhyqxhxj	贤惠幼妻仙狐小姐
 xhyqzyhbygdf	新婚夜，妻子要和白月光洞房
 xhys	雪海银山
@@ -2938,6 +2943,7 @@ xjbcs	小姐不藏私
 xjbcw	星际飚车王
 xjbczsshq	雪嫁边尘之岁岁和亲
 xjbh	行迹变幻
+xjbhllsymdhlj	小姐不好了,灵蔬又卖断货了70集
 xjblwy	仙君别来无恙
 xjbq	湘江北去
 xjbqe	谢君不娶恩
@@ -3301,8 +3307,10 @@ xjpzmg	新九品芝麻官2024
 xjpzmgygp	新九品芝麻官[预告片]
 xjq	小娇妻
 xjqcadj	喜嫁权臣AI短剧
+xjqjfqdtj	许家千金,凤起殿堂(46集
 xjqjr	乡间俏佳人
 xjql	戏精情侣
+xjqlbfgbsdhy	湘江千里奔赴:戈壁上的婚约
 xjqnykjcwss	戏精前男友空降成我上司
 xjqsmrr	星际全是毛茸茸
 xjqtxlybcbzl	小娇妻太凶，陆爷把持不住了
@@ -4311,6 +4319,7 @@ xmdlhjygskmcww	玄门大佬回京：一卦算哭满朝文武3
 xmdlhjygskmcww	玄门大佬回京：一卦算哭满朝文武4
 xmdlzswkxxhsjc	玄门大佬重生我靠玄学横扫京城
 xmdlzyjh	玄门大佬！镇驭京华
+xmdlzylqbh	玄门大佬在娱乐圈爆红
 xmdnmdhc	玄门嫡女：名动皇城
 xmdpa	蓄谋的偏爱
 xmdrg	熄灭的日光
@@ -4358,6 +4367,7 @@ xmgsctj	小玫瑰是朝天椒
 xmgt	寻谜蛊图
 xmgy	戏梦光影
 xmgy	戏梦公园
+xmgzszz	心迷宫之三重罪
 xmhbldwxdlbl	仙魔：黑白两道我兄弟俩包了
 xmhd	小曼哈顿
 xmhddyjs	小曼哈顿[电影解说]
@@ -5552,6 +5562,7 @@ xs	喜丧
 xs	心术
 xs	心碎
 xs	心蚀
+xs	心诉
 xs	悬赏
 xs	戏杀
 xs	新生
@@ -6105,6 +6116,7 @@ xsmwxzdpyjxhd	小师妹无心争道，偏一剑星河渡
 xsmx	熊山冒险
 xsmxl	小市民系列
 xsmxldej	小市民系列第二季
+xsmxpxlmtsfgdqrj	小师妹嬉皮笑脸,满天神佛跪地求饶75集
 xsmxsgzzbxql	小师妹下山，顾总装不下去了
 xsmy	虾上蚂蚁
 xsmykj	小师妹有空间
@@ -6220,6 +6232,7 @@ xsssx	72小时生死线
 xsstzxdl	小丧尸她只想囤粮
 xsstzxdldej	小丧尸她只想囤粮第二季
 xsstzxdldyj	小丧尸她只想囤粮第一季
+xsstzxdlzsbqwdl	小丧尸她只想囤粮,战神别抢我的粮
 xssw	新收数王
 xsswhj	橡树，十万火急
 xssx	香水蚀心
@@ -6793,6 +6806,7 @@ xtt	小亭台
 xtt	血图腾
 xttbasn	心跳同步爱上你
 xttdtcdyj	谢太太的退场第一季
+xttdtcdyj	谢太太的退场第一季2
 xttgpxcyl	乡土团购:婆媳创业路
 xttjdqjhybp	小饕餮驾到全家好运爆棚
 xttljydlsglmngz	系统通两界，一袋零食攻略美女公主
@@ -6866,6 +6880,7 @@ xtzwcwwrm	系统助我成为万人迷
 xtzwfh	谢他曾误芳华
 xtzwmjsfkzzbf	系统赠我满级身份卡：专治不服
 xtzwwzan	系统之外我只爱你
+xtzyyyjwadj	系统之演员已就位AI短剧
 xtzzgjhszqydb	小太子助攻记：皇叔追妻有点笨
 xtzzgsxdx	小团子助攻双向动心
 xw	响舞
@@ -8333,6 +8348,7 @@ xyjys	心遇假缘生
 xyjyt	学园救援团
 xyjyy	西游记粤语1996
 xyjz	咸鱼剑主
+xyjz	逍遥剑尊
 xyjzdatg	西游记之大闹天宫
 xyjzdsgl	西游记之大圣归来
 xyjzdsgldyjs	西游记之大圣归来[电影解说]
@@ -8695,6 +8711,7 @@ xyxldwj	心妍修罗第五季
 xyxlk	幸运星卢克
 xyxm	西域响马
 xyxmb	仙缘小卖部
+xyxmqjd	乡野小萌妻嫁到
 xyxnwsfy	血与性：400年王室风云
 xyxq	血缘寻亲
 xyxqedyjs	相约星期二[电影解说]
@@ -8849,6 +8866,7 @@ xyzf	夏夜追风
 xyzf	蓄意逐风
 xyzfdddh	蓄意逐风,都癫点好
 xyzfdddhdej	蓄意逐风,都癫点好第二季
+xyzffycnsxs	乡院重逢,赴一场年少心事
 xyzfwzlzcwcb	蓄意逐风:我在恋综称王称爸
 xyzfzaysf	蓄意逐风之爱意随疯
 xyzfzlzqy	蓄意逐风之恋综奇缘
