@@ -280,6 +280,7 @@ jbsjwmzmdsj	剧本世界：无免之门第三季
 jbsnsptrlxbxdyj	姐,别说你是普通人了行不行第一季
 jbssetzoyqtyydb	九百三十二条择偶要求，他样样达标
 jbssqnmrsfl	惊爆兽世！全能美人飒疯了
+jbssqnmrsfldej	惊爆兽世!全能美人飒疯了第二季
 jbsst	惊爆十三天
 jbsstdyjs	惊爆十三天[电影解说]
 jbst	鉴宝神瞳
@@ -2256,6 +2257,7 @@ jhqx	江湖奇侠
 jhqxc	江湖奇侠传
 jhqxcgy	江湖奇侠传国语
 jhqxcyy	江湖奇侠传粤语
+jhqxdej	京婚情陷第二季
 jhqxdyj	京婚情陷第一季
 jhqy	惊魂七夜
 jhqy	结婚前夜
@@ -2821,6 +2823,7 @@ jjjb	绝酒惊变
 jjjbfqdjml	卷卷卷,把福气都卷没了
 jjjbwstyrs	嫁将军卑微时躺赢人生
 jjjbwstyrsdsj	嫁将军卑微时躺赢人生第三季
+jjjbwstyrsdsj	嫁将军卑微时躺赢人生第四季
 jjjc	将计就宠
 jjjdcdzs	姐姐家的产地直送
 jjjdcdzs	姐姐家的产地直送2
@@ -3709,6 +3712,7 @@ jllsdyjs	精灵旅社2[电影解说]
 jllsdyjs	精灵旅社[电影解说]
 jllsfkjq	精灵旅社3：疯狂假期
 jllsfkjqdyjs	精灵旅社3：疯狂假期[电影解说]
+jllycxsdnxrc	九零良缘:迟先生的暖心日常
 jllzx	绝狼：龙之血
 jlmbdadjf	锦鲤萌宝大闹督军府
 jlmbnjd	锦鲤萌宝闹京都
@@ -6162,6 +6166,7 @@ jstx	锦瑟天下
 jstyswscda	警视厅遗失物搜查档案
 jstywn	僵尸脱衣舞娘
 jstywndyjs	僵尸脱衣舞娘[电影解说]
+jstyzyq	江少他又争又抢
 jsw	金斯湾
 jswc	决杀危城
 jswd	锦瑟无端
@@ -6597,6 +6602,7 @@ jthw	惊天核网2002
 jthwdyjs	惊天核网[电影解说]
 jthwzsdldmjl	江滩号外，重生大佬掉马甲了
 jthy	家庭合影
+jthzmftlm	今天和竹马发糖了吗
 jtjdjdn	敬天敬地敬爹娘
 jtjh	家庭计划2
 jtjh	镜头惊魂
@@ -7239,6 +7245,7 @@ jxdtzqjymys	觉醒当天真千金又美又飒
 jxdxgy	金宵大厦2国语
 jxdxgy	金宵大厦国语
 jxdxshgllpyxbl	觉醒读心术后高冷老婆原形毕露
+jxdxshgllpyxbldej	觉醒读心术后高冷老婆原形毕露:第二季
 jxdxshwclthzjl	觉醒读心术后我成了童话镇锦鲤
 jxdxyy	金宵大厦2粤语
 jxdxyy	金宵大厦粤语
@@ -7517,6 +7524,7 @@ jxscjyg	将心事藏进月光
 jxsd	极限送达
 jxsd	极限速递
 jxsdylwjshsgx	觉醒十殿阎罗吾即是红伞鬼仙
+jxsdylwjshsgxdbj	觉醒十殿阎罗吾即是红伞鬼仙第八季
 jxsdylwjshsgxdej	觉醒十殿阎罗吾即是红伞鬼仙第二季
 jxsdylwjshsgxdsj	觉醒十殿阎罗吾即是红伞鬼仙第三季
 jxsdylwjshsgxdsj	觉醒十殿阎罗吾即是红伞鬼仙第四季
@@ -8438,6 +8446,7 @@ jyzerssn	加油站6个瑞士少女
 jyzfccnnhwkmsfjl	江月致富:穿成农女后我靠美食发家了
 jyzfccnnhwkmsfjldej	江月致富:穿成农女后我靠美食发家了第二季
 jyzfccnnhwkmsfjldsj	江月致富:穿成农女后我靠美食发家了第三季
+jyzfccnnhwkmsfjldsj	江月致富:穿成农女后我靠美食发家了第四季
 jyzfgys	旧遇重逢共余生
 jyzfx	江月照福心
 jyzfxtcbhn	江月照福心，团宠白虎妞

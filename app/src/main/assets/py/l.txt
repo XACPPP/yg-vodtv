@@ -29,6 +29,7 @@ labkcszq	恋爱不可承受之轻
 labkkl	恋爱不可抗力
 labl	拉纳巴利
 labs	恋爱博士
+labsjb	恋爱不算加班
 labsmjdej	恋爱吧，食梦君！第二季
 labsy	恋爱吧，少爷
 labsyzzl	恋爱巴士：亚洲之旅
@@ -809,6 +810,9 @@ lcnrcksdyjs	李朝女人残酷史[电影解说]
 lcq	临床13区
 lcqddtdej	李承乾定大唐第二季
 lcqdyjs	临床13区 13 клиническая[电影解说]
+lcqswywscsfwkj	列车求生,我有无数彩色符文科技
+lcqswywscsfwkjdej	列车求生,我有无数彩色符文科技 第二季
+lcqswywscsfwkjdsj	列车求生,我有无数彩色符文科技 第三季
 lcqy	LUCA：起源
 lcqyj	六朝清羽记
 lcrmwjstz	灵穿软妹，我即是天灾
@@ -1734,6 +1738,7 @@ lgx	骊歌行
 lgxar	六个小矮人
 lgxbtfpqjwlj	老公先别跳!反派全家我来救
 lgxbtfpqjwljdej	老公先别跳!反派全家我来救第二季
+lgxbtwdzfpqjllwjbadj	老公先别跳,我带着反派全家来啦完结版AI短剧
 lgxlt	两个小洛特
 lgxqdzkbgs	乐高星球大战：恐怖故事
 lgxqdzmdlr	乐高星球大战：曼达洛人
@@ -2015,6 +2020,7 @@ lhhhhnncbzc	灵魂互换后奶奶称霸职场
 lhhhhqnyzxl	灵魂互换后前男友真香了
 lhhhhszmtdlw	灵魂互换后沈总每天都撩我
 lhhhhszwtmys	灵魂互换后摄政王他美又飒
+lhhhhszwtmys	灵魂互换后摄政王他美又飒2
 lhhhhszwtmys	灵魂互换后，摄政王他美又飒
 lhhhhzyzbytaw	灵魂互换后之叶总不要太爱我
 lhhhmqfcdslk	离婚后豪门前夫彻底失了控
@@ -2421,6 +2427,7 @@ lhxd	猎黑行动
 lhxdbclxh	零号小队:北辰揽星河
 lhxdbclxhdej	零号小队:北辰揽星河第二季
 lhxdbclxhdsj	零号小队:北辰揽星河第三季
+lhxdbclxhdsj	零号小队北辰揽星河第四季
 lhxf	厉害媳妇
 lhxf	龙虎戏凤
 lhxfgy	烈火雄风1992国语
@@ -2456,6 +2463,7 @@ lhy	狼和羊
 lhy	莲花雨
 lhy	领航员
 lhych	鹿晗演唱会
+lhyd	灵禾有道
 lhyd	灵魂约定
 lhydd	浪花一朵朵
 lhydyjs	领航员[电影解说]
@@ -2625,6 +2633,7 @@ ljdyjs	老井[电影解说]
 ljdyjs	邻居[电影解说]
 ljdyjs	鹿角[电影解说]
 ljdywktscws	两届倒爷我靠吞噬成武圣
+ljdywnwfnd	两界倒爷:我能往返年代
 ljdzdyjs	邻居大战[电影解说]
 ljdzjmhjq	邻居大战2：姐妹会崛起
 ljdzjmhjqdyjs	邻居大战2：姐妹会崛起[电影解说]
@@ -2763,6 +2772,7 @@ ljrjcblsp	链锯人 剧场版：蕾塞篇
 ljrjcblspdyjs	链锯人 剧场版：蕾塞篇[电影解说]
 ljrmd	拦截人魔岛
 ljrmddyjs	拦截人魔岛[电影解说]
+ljrs	两境人生
 ljrxlnzsjxbw	历经人心冷暖，终守匠心本味
 ljryyb	绿巨人(英语版)
 ljs	龙江颂
@@ -3404,6 +3414,7 @@ lmbj	龙门镖局
 lmbjb	龙门镖局1.5版
 lmbjzwgl	龙门镖局之为2归来
 lmbl	浪漫暴力
+lmbpwsx	老妈别怕,我是仙
 lmbsfdcsdyjs	罗马，不设防的城市[电影解说]
 lmbsftexcy	老妈爆身份替儿媳撑腰
 lmbtz	李茂扮太子
@@ -3944,6 +3955,7 @@ lpe	老炮儿
 lpedhqxd	老炮儿2打虎亲兄弟
 lpedyjs	老炮儿[电影解说]
 lpezszfzb	老炮儿之上阵父子兵
+lpfljyx	老婆粉了解一下
 lpgsd	老炮敢死队
 lpgsdyb	来拍怪兽电影吧！
 lpgz	驴皮公主
@@ -5472,6 +5484,7 @@ lwtqldx	力挽天倾六殿下
 lwtz	两位同志
 lwwjrxqndtcrsdej	聆万物见人心,弃女的团宠人生第二季
 lwwqjwjbadj	聆万物全季完结版Ai短剧
+lwwtctetwwadj	聆万物:团宠她能听万物AI短剧
 lwwtwxshwcqjtc	聆万物：听物心声后我成全家团宠
 lwxbt	狼窝小白兔
 lwxldlxk	伦文叙老点柳先开
@@ -5570,6 +5583,7 @@ lxdj	辣媳当家
 lxdjb	沦陷短剧版
 lxdjy	兰心大剧院
 lxdjydyjs	兰心大剧院[电影解说]
+lxdlldyjadj	临夏的陆凛第一季AI短剧
 lxdn	龙曦帝女
 lxdnrhlsdar	楼下的女人和楼上的男人
 lxdqjs	流血的拳击手
@@ -6466,6 +6480,7 @@ lyzydej	灵印镇渊第二季
 lyzydyj	临渊追渔第一季
 lyzydyjs	乐园之夜[电影解说]
 lyzygc	良缘自有归处
+lyzywqxwses	良缘之约,吾妻小我十二岁
 lyzzbqt	凌云壮志包青天
 lyzzfljx	令月昭昭，凤唳九霄
 lyzzr	恋与制作人
@@ -6569,6 +6584,7 @@ lzdhdnr	来自大海的女人
 lzdjbzmgxfrtqbbz	陆总滴酒不沾，没关系夫人她千杯不醉
 lzdjgw	理智点！嫁给我
 lzdlanjzxt	陆总的恋爱脑纠正系统
+lzdlffdyhrc	恋综:顶流夫妇的隐婚日常
 lzdlzq	历总的笼中雀
 lzdm	龙珠DAIMA
 lzdm	龙珠大魔

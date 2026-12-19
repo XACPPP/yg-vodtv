@@ -745,6 +745,7 @@ fdyxq	风，带有香气
 fdyz	翻叮一族
 fdyzgy	翻叮一族国语
 fdyzyy	翻叮一族粤语
+fdzbj	酆都直播间
 fdzd	贩毒之地
 fdzdx	反斗智多星
 fdzdzzz	妇道之夺子战争
@@ -2534,6 +2535,7 @@ fpbybljbrdej	废品布衣八零捡宝人第二季
 fpbybljbrdjj	废品布衣八零捡宝人第九季
 fpbybljbrdlj	废品布衣八零捡宝人第六季
 fpbybljbrdqj	废品布衣八零捡宝人第七季
+fpbybljbrdsej	废品布衣八零捡宝人第十二季
 fpbybljbrdsj	废品布衣八零捡宝人第三季
 fpbybljbrdsj	废品布衣八零捡宝人第十季
 fpbybljbrdsj	废品布衣八零捡宝人第四季
@@ -4388,6 +4390,7 @@ fymc	飞越迷城
 fymd	法医密档
 fymfbbrh	福运满府,步步荣华
 fymfbbrhdsj	福运满府,步步荣华第三季
+fymfbbrhdsj	福运满府,步步荣华第四季
 fymm	法医密码
 fymmtcxhg	福运绵绵团宠小皇姑
 fymq	飞越谜情
@@ -4555,6 +4558,7 @@ fyzx	法医追凶
 fyzx	父影之下
 fyzxdyjs	法医追凶[电影解说]
 fyzxg	风月总相关
+fyzy	法医罪影
 fz	11分钟
 fz	13分钟
 fz	88分钟

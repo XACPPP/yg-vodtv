@@ -943,6 +943,7 @@ alhx	暗恋回响
 alhxsddbn	暗恋贺先生的第八年
 alhxsdtjswhf	暗恋回响，死对头竟是未婚夫
 alhxsdtttalwdyj	暗恋回响_死对头偷偷暗恋我第一季
+alhxssjca	暗恋回响:岁岁皆长安
 alhzfdzz	阿罗汉掌风大作战
 alhzfdzzdyjs	阿罗汉掌风大作战[电影解说]
 aljc	安澜进城
@@ -2259,6 +2260,7 @@ aybf	爱已冰封
 aybgssbf	爱意不归，山水不逢
 aybh	阿夜：彼岸花
 aybjl	爱与冰激凌
+aybjxyfc	爱有边界,孝有分寸
 aybqyx	哎呦，棒球一夏
 aybsmbys	暗夜博士：莫比亚斯
 aybsmbysdyjs	暗夜博士：莫比亚斯[电影解说]
@@ -2553,6 +2555,7 @@ ayzx	爱意灼心
 ayzxdeb	爱意灼心第二部
 ayzxqxcczk	爱意灼心：群星璀璨之空
 ayzxyjqjbhr	爱意灼心:叶家千金不好惹
+ayzxyjqjbhrdej	爱意灼心:叶家千金不好惹第二季
 ayzybfh	爱已走远不复回
 ayzydqs	奥运之一代球神
 ayzyja	奥运之渔家傲

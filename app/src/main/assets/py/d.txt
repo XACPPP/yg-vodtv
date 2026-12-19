@@ -173,6 +173,7 @@ dbczaqzgync	东北纯真爱情之国营农场1955
 dbd	独臂刀
 dbdcnjdttsk	东北嫡长女驾到,统统闪开
 dbdda	等不到的爱
+dbdddqn	等不到的第七年
 dbddht	等不到的回头
 dbddlm	等不到的黎明
 dbddn	等不到的你
@@ -1034,6 +1035,7 @@ ddsjddr	对的时间，对的人
 ddsjddrdej	对的时间，对的人第二季
 ddsjmnzjjh	颠倒世界:美男拯救计划
 ddsjmnzjjhdyj	颠倒世界:美男拯救计划第一季
+ddsjmnzjjhjxz	颠倒世界:美男拯救计划进行中
 ddslayt	等到胜利那一天
 ddslcchwfdl	得到神龙传承后我发达了
 ddslkjch	当大神来开家长会
@@ -3879,6 +3881,7 @@ dmzcscj	大明职场生存记
 dmzd	地面之洞
 dmzddyjs	地面之洞[电影解说]
 dmzdm	戴帽子的猫
+dmzdm	戴帽子的猫2026
 dmzdyjs	盗马贼[电影解说]
 dmzfgy	夺命真夫国语
 dmzfyy	夺命真夫粤语
@@ -5048,6 +5051,7 @@ dsjhzqstt	都市江湖之权势滔天
 dsjj	都市惧集
 dsjjdyjs	都市惧集[电影解说]
 dsjjx	都市急救线
+dsjjzs	当世界静止时
 dsjlb	毒蛇俱乐部
 dsjlbmsa	读书俱乐部谋杀案
 dsjls	第三将来时
@@ -5357,6 +5361,7 @@ dswmxz	赌圣3：无名小子
 dswnwcww	都市：我能望穿万物
 dswnyzwl	都市我能预知未来
 dswqqyq	道是无情却有晴
+dsws	大商无算
 dsws	大圣无双
 dswsdej	单身万岁第二季
 dswsdsj	单身万岁第三季
@@ -5375,6 +5380,7 @@ dsx	大四喜
 dsx	大师兄
 dsx	大私枭
 dsxbx	单身行不行
+dsxcnzktjwbby	都说校草难追,可他叫我宝宝耶!
 dsxcnzktjwbby	都说校草难追,可他叫我宝贝耶
 dsxcqcxqks	都市新传奇：从相亲开始
 dsxd	都是兄弟
@@ -6263,6 +6269,7 @@ dxdj	大夏帝君
 dxdjwdsqyjtzygdyj	嫡媳当家,我带受气一家挺直腰杆第一季
 dxdljay	大胸的邻居阿姨
 dxdlpcdd	爹系大佬偏宠到底
+dxdlpcdddej	爹系大佬偏宠到底第二季
 dxdlwjprndztl	读心大佬我家仆人脑洞炸天了
 dxdlyhly	爹系大佬,欲壑燎原
 dxdm	喋血丹盟
@@ -7713,6 +7720,7 @@ dzdywfzcrdzdlj	大周第一武夫之初入大周第六季
 dzdywfzcrdzdqj	大周第一武夫之初入大周第七季
 dzdywfzcrdzdwj	大周第一武夫之初入大周第五季
 dzdyx	大周第一婿
+dzdyxhswc	大周第一凶悍是文臣?
 dzdzmqss	碟中谍7：致命清算（上）
 dzdzmqssdyjs	碟中谍7：致命清算（上）[电影解说]
 dzdzzqs	碟中谍8：最终清算
@@ -7913,6 +7921,7 @@ dzslzfedwbzldbj	都重生了，这富二代我不装了第八季
 dzslzfedwbzldej	都重生了，这富二代我不装了第二季
 dzslzfedwbzldlj	都重生了，这富二代我不装了第六季
 dzslzfedwbzldqj	都重生了，这富二代我不装了第七季
+dzslzfedwbzldsbj	都重生了,这富二代我不装了第十八季
 dzslzfedwbzldsej	都重生了,这富二代我不装了第十二季
 dzslzfedwbzldsj	都重生了,这富二代我不装了第十季
 dzslzfedwbzldsj	都重生了，这富二代我不装了第三季

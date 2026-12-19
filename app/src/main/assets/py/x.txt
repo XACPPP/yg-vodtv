@@ -524,6 +524,7 @@ xbzaztj	雪豹之暗战天机
 xbzc	新兵正传2
 xbzc	新兵正传4
 xbzcwrc	新兵正传3：蛙人传
+xbzdgfxs	下班醉打古风小生?
 xbzdx	寻宝智多星
 xbzfz	西部执法者
 xbzg	小兵张嘎
@@ -2821,6 +2822,7 @@ xhyhlxd	性、谎言和录像带
 xhyhzla	想好以后再恋爱
 xhyjtzgm	小花妖今天在干嘛
 xhyjtzgmdej	小花妖今天在干嘛第二季
+xhyjtzgmdsj	小花妖今天在干嘛第三季
 xhylbfsswr	星河引路，奔赴岁岁温柔
 xhylgtndsesxfdqll	新婚夜，老公体内的三个死刑犯打起来了
 xhylhs	新婚夜，离婚时
@@ -3058,6 +3060,7 @@ xjfy	穴界风云
 xjg	窨井盖
 xjgbse	小酒馆Basue
 xjgdj	肖劲光大将
+xjgdqc	小酒馆的青春
 xjgdwmdsxtdsl	虚假宫斗，我们都是系统的饲料
 xjgdyjs	#窨井盖[电影解说]
 xjghf	新济公活佛
@@ -3095,6 +3098,7 @@ xjhw	相见恨晚
 xjhwjxwhzs	下井后，我觉醒武魂真身
 xjhwmdjc	卸甲后我名动京城
 xjhywlmlgxzfj	卸甲后 一万两买了个戏子夫君
+xjhywlmlgxzfjdejadj	卸甲后一万两买了个戏子夫君第二季AI短剧
 xjhyy	袭击33号医院
 xjhyy	香江花月夜
 xjhyydyb	香江花月夜电影版
@@ -3275,6 +3279,7 @@ xjmyyfdyjs	像鸡毛一样飞[电影解说]
 xjmznjnp	香蕉喵10周年纪念篇
 xjn	想见你
 xjn	想见你2019
+xjnapybzl	学姐,你男朋友不装了
 xjndjb	想见你 短剧版
 xjndyb	想见你电影版
 xjndyjs	想见你[电影解说]
@@ -3553,6 +3558,7 @@ xjzs	星际追杀
 xjzs	行监坐守
 xjzsdyjs	行监坐守[电影解说]
 xjzsh	雪尽枝上蘅
+xjzshdej	雪尽枝上蘅第二季
 xjzsjlzzjjtylcfl	星际种神级灵植，主将今天又来蹭饭了
 xjzszzgzbf	仙君转世专治各种不服
 xjztwh	学姐，这题我会
@@ -6539,6 +6545,7 @@ xtax	小偷阿星
 xtaxdyjs	小偷阿星[电影解说]
 xtbccedywbfqlsjz	系统绑错穿二代,一吻逼疯清冷世家子!
 xtbclwmzdndadj	系统别催了,我忙着当女帝AI短剧
+xtbcrwclwjtc	系统绑错人,我成了万界团宠
 xtbdfxr	仙途不渡负心人
 xtbjygxasn	心跳比记忆更先爱上你
 xtbqrxshw	系统变前任小叔护我
@@ -7595,6 +7602,8 @@ xxldmlcs	西西里的美丽传说2000
 xxldmlcsdyjs	西西里的美丽传说[电影解说]
 xxldwyzqssfxdj	乡下来的乌鸦嘴，其实是福星第二季
 xxldxzyjszsy	乡下来的小职员竟是真少爷
+xxldzsmz	乡下来的掌上明珠
+xxldzsmzdyj	乡下来的掌上明珠第一季
 xxledsdgdyjs	吸血莱恩3：第三帝国[电影解说]
 xxledyjs	吸血莱恩[电影解说]
 xxlejt	吸血莱恩2：解脱
@@ -7862,6 +7871,7 @@ xxxdhdyjs	血腥兄弟会[电影解说]
 xxxdmr	小行星大末日
 xxxfwbhmzfl	修仙下凡：我把豪门治服了
 xxxhf	修仙小悍匪
+xxxhwfgdjlyqj	乡下小伙,往返古代捡漏养全家
 xxxj	小心“陷阱”
 xxxjc	小小小警察
 xxxjswx	休息下就是万幸
@@ -8059,6 +8069,7 @@ xybjl	许愿吧，精灵
 xybl	形影不离
 xybl	形影不离2016
 xybldyjs	形影不离[电影解说]
+xybmmdj	新哑巴萌萌第二季
 xybmmdyj	新哑巴萌萌第一季
 xybphypsdag	心渊背叛婚姻破碎的哀歌
 xyc	仙缘传
@@ -8140,6 +8151,7 @@ xydsj	仙眼第四季
 xydsysgl	逍遥都市，医圣归来
 xydts	校园大逃杀
 xydtsghxd	校园大逃杀2：篝火行动
+xydwj	仙眼第五季
 xydwm	幸运的我们
 xydwx	夏夜的微笑
 xydx	幸运的星
@@ -8481,6 +8493,7 @@ xyqjrs	享用千金人生
 xyqmywtt	夏有乔木 雅望天堂
 xyqmywtt	夏有乔木 雅望天堂2024
 xyqs	夏夜骑士
+xyqs	寻遇清时
 xyqs	逍遥骑士
 xyqsdgmrc	咸鱼妾室的苟命日常
 xyqxqbz	心悦卿兮卿不知
@@ -9019,6 +9032,7 @@ xzbn	小主别闹
 xzbns	嘘这不能说
 xzbppwsdjc	仙尊别跑,陪我生蛋交差
 xzbscgdwt	现在不是出轨的问题
+xzbschzpdsh	现在不是吃厚猪排的时候！！
 xzbshzxjjs	仙子不说话,只想嫁僵尸
 xzbt	西装暴徒
 xzbtlnlztzsmadj	携崽摆摊六年,陆总他追上门AI短剧

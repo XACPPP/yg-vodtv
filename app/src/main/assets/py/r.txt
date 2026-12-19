@@ -1562,6 +1562,7 @@ rwlc	让我来唱
 rwlgnss	让我来给你收尸
 rwlgnssdyjs	让我来给你收尸[电影解说]
 rwljrqf	扔完垃圾扔前夫
+rwlljlrwhld	肉丸来了九零肉丸欢乐多
 rwlqhhwq	若我离去，后会无期
 rwltadgs	让我聆听爱的歌声
 rwlznsb	让我留在你身边
@@ -1578,6 +1579,7 @@ rwqx	入伍前夕
 rwqznxs	容我栖在你心上
 rws	让我死
 rwsdyjs	让我死[电影解说]
+rwsntdgbl	惹我算你踢到钢板了
 rwtbjjhwktthsyq	入莞投奔姐姐后，我靠贴贴横扫一切
 rwtdndyy	让我听懂你的语言
 rwtjngmfl	让我替嫁，你该谋反了

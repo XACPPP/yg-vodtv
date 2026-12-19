@@ -1705,6 +1705,7 @@ nlw	奴隶屋
 nlwg	逆旅微光
 nlwpssrh	逆鳞为聘神嗣入怀
 nlwwr	奴隶未亡人
+nlwyj	牛郎万叶集
 nlwzm	你令我着迷
 nlx	女领袖
 nlxdhj	你留下的痕迹
@@ -2126,6 +2127,7 @@ nnxyd	念念向云端
 nnxyq	袅袅夕阳情
 nnxywfc	那年夏夜晚风吹
 nnyc	念念有词
+nnyclbtjzcqjz	念念有词,喇叭天降总裁请接招
 nnycqksbwzdyjs	纳尼亚传奇2：凯斯宾王子[电影解说]
 nnycqlmtlh	纳尼亚传奇3：黎明踏浪号
 nnycqsznwhmyc	纳尼亚传奇1：狮子、女巫和魔衣橱
@@ -2190,6 +2192,7 @@ npdztgjwzndptx	牛皮袋子通古今：我助女帝平天下
 npg	女判官
 npgdz	你旁观的罪
 npglqjqhl	涅槃归来，七姐全慌了
+npgxzhly	女配改写之红鸾引
 nphaph	那片花那片海
 npjcl	女怕嫁错郎
 npjcn	男怕嫁错娘
@@ -3681,6 +3684,7 @@ nygwwd	你又估我唔到
 nygy	逆缘国语
 nygzs	那一个转身
 nyhb	纽约黑帮
+nyhczxzrqj	男友回村,总想找人求救
 nyhjtwbjblnhsm	你有黄金瞳，我不鉴宝了你慌什么
 nyhsdzx	难以忽视的真相
 nyhsdzx	难以忽视的真相2
@@ -4167,6 +4171,7 @@ nzwg	你追我赶
 nzwlzjjjy	逆转未来之紧急救援
 nzwmtskmwj	你砸我摩托时可没问价
 nzwp	逆转王牌
+nzwrcjdj	泥沼误惹春娇第二季
 nzwss	逆转五十岁
 nzwwdej	女子无畏第二季
 nzwwdsj	女子无畏第三季

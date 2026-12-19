@@ -87,6 +87,7 @@ sb	神捕1999
 sb	神鞭
 sb	神鞭2001
 sb	私奔
+sbaysjcr	是保安,也是继承人
 sbbjdfgzlxl	沈保镖驾到，傅雇主沦陷了
 sbbl	圣巴巴拉
 sbblphwbqycst	手办变老婆后我被全员宠上天
@@ -756,6 +757,7 @@ sczlcq	丝绸之路传奇
 sczldyjs	丝绸之路[电影解说]
 sczlj	杀出侏罗纪
 sczmgdyjs	生存之民工[电影解说]
+sczms	三川镇秘事
 sczndgmtxdej	擅长捉弄的高木同学第二季
 sczndgmtxdsj	擅长捉弄的高木同学第三季
 sczndgmtxdyj	擅长捉弄的高木同学第一季
@@ -767,6 +769,7 @@ sczndgmtxzrdy	擅长捉弄的高木同学真人电影
 sczsczx	沙场壮士赤子心
 scztdej	书虫侦探 第二季
 scztdyj	书虫侦探第一季
+scztmyzg	书虫侦探：命运之冠
 scztpyrzwbj	少城主他偏要入赘我镖局
 sczxfsz	上城之下：犯上者
 sczy	神赐之眼
@@ -807,6 +810,7 @@ sdar	鼠胆高人
 sdawdnsjzhmz	谁懂啊！我爹娘是剑尊和魔尊
 sdawdwdgkdscyz	谁懂啊，我的网店顾客都是穿越者
 sdawdxsqsnbkm	谁懂啊，我的下属全是脑补狂魔
+sdawlzfsbt	谁懂啊网恋撞翻双胞胎
 sdb	沙袋坝
 sdbcjjm	三代不出舅家门
 sdbdxfrs	傻大宝的幸福人生
@@ -2913,6 +2917,7 @@ shhwjcljqdxj	闪婚后我竟成了京圈大小姐
 shhwjzqygj	山货换万金,挣起一个家
 shhwjzqygjdej	山货换万金,挣起一个家第二季
 shhwxyes	散伙后我向阳而生
+shhwyqygfpadj	闪婚后我一拳一个反派AI短剧
 shhwzfjhsmy	闪婚后我在夫家浑水摸鱼
 shhx	山河回响
 shhxjfqdmm	闪婚后戏精夫妻掉马忙
@@ -5172,6 +5177,7 @@ slpxslm	十里飘雪十里梦
 slq	三狼奇案
 slqa	深林抢案
 slqbdmx	圣龙奇兵大冒险
+slqcwbslbjdtadj	死了七次,我抱上了暴君大腿AI短剧
 slqfhwdmzjqc	甩了前夫后，我掉马震惊全场
 slqfhwgmwz	甩了前夫后，我光芒万丈
 slqh	上林青禾
@@ -5907,6 +5913,7 @@ smsbsmsnswzz	什么十八岁美少女是我祖宗
 smsbx	丧门神鲍旭
 smsbxtfxsjzbs	苏秘书别想逃，傅先生紧追不舍
 smscdlms	三秒时差的罗曼史
+smsdlzysdhtysj	师妹沙雕路子野,谁都喊她一声姐
 smsdnx	算命师的逆袭
 smsdyj	丧命山第一季
 smsffdyj	史密斯夫妇第一季
@@ -6378,6 +6385,7 @@ sngmscqmsl	少女革命：思春期默示录
 sngs	师奶股神
 sngsgy	师奶股神国语
 sngsjtw	少女怪兽焦糖味
+sngtdqjfp	神女归田带全家翻盘
 sngtdyjs	少女怪谈[电影解说]
 sngwsxhwdwj	神女归位：上仙护我渡万劫
 sngystsh	十年供养，十天收回
@@ -10486,6 +10494,7 @@ spjszzsdja	四平警事之钻石大劫案
 spkjz	视频恐惧症
 spl	杀破狼
 spl	杀破狼2
+splm	三聘临门
 splpghwssdp	视频里曝光后我手撕颠婆
 splspldyjs	杀破狼 殺破狼[电影解说]
 splspldyjs	杀破狼2 殺破狼2[电影解说]
@@ -11861,6 +11870,7 @@ sskeqrdznwwtcy	三十块恩情：人到中年我为他撑腰
 sskfg	湿沙咖啡馆
 sskhajhwhwdhdzy	兽世开荒：傲娇狐王和我的海岛庄园
 sskhblsqjddyrc	深山开荒避乱世，全家顿顿有肉吃
+sskhwdxjygyh	兽世开荒:我的小家越过越好
 sskj	生死困境
 sskjnddzgjdl	随身空间，80年代带崽改嫁大佬
 sskjzqrxlc	社死开局之前任修罗场
@@ -11981,6 +11991,7 @@ sslyl	谁杀了雅拉
 sslysl	水上乐园杀戮
 sslysldyjs	水上乐园杀戮[电影解说]
 sslyxjdys	谁杀了银行家的遗孀？
+sslzjdjyblan	神算老祖驾到,九爷变恋爱脑
 sslznpfp	兽世恋综女配翻盘
 sslzxfzzjzry	十岁老祖下凡,重整家族荣耀
 sslzzmmtx	神算老祖宗名满天下
@@ -12027,6 +12038,7 @@ ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第27季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第29季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第30季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第32季
+ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的之无灵证道第33季
 ssmlgbnxxdzwlzddjj	谁说没灵根不能修仙的？之无灵证道第九季
 ssmlgbnxxdzwlzddlj	谁说没灵根不能修仙的？之无灵证道第六季
 ssmlgbnxxdzwlzddsbj	谁说没灵根不能修仙的?之无灵证道第十八季
@@ -13123,6 +13135,7 @@ stsdyl	沙滩上的月亮
 stsf	双腿生风
 stsf	斯图神父
 stsfdzscntwjlzzjxc	食堂师傅带走剩菜那天，我救了整座机械厂
+stsjhhqnwm	神瞳守迹:护好千年文脉
 stslayrw	神探莎拉：暗影任务
 stslayrwdyjs	神探莎拉：暗影任务[电影解说]
 stslxdyjs	双头鲨来袭[电影解说]
@@ -13470,6 +13483,7 @@ swjsk	生为爵士狂
 swjt	商务囧途
 swjt	诗无尽头
 swjtdyjs	商务囧途[电影解说]
+swjy	世外劫余
 swjy	死亡监狱
 swjz	死亡将至（2024）
 swjz	死亡竞走
@@ -14120,6 +14134,7 @@ sxqhb	神寻求回报
 sxqj	桑下情劫
 sxqjmhlzttdzdmj	上相亲节目后陆总天天都在掉马甲
 sxqlbwsbpd	少侠请留步,我是被迫的
+sxqpg	盛夏青苹果
 sxqpgajsydzwgl	盛夏青苹果:傲娇少爷的自我攻略
 sxqpgcmssysn	盛夏青苹果蝉鸣岁岁遇少年
 sxqpgdej	盛夏青苹果第二季
@@ -14515,6 +14530,7 @@ sycsdj	苏忆穿书第5季
 sycsdj	苏忆穿书第6季
 sycsdj	苏忆穿书第7季
 sycsdj	苏忆穿书第8季
+sycsdj	苏忆穿书第9季
 sycsdlj	苏忆穿书第六季
 sycsdqjwjp	苏忆穿书第七季完结篇
 sycsdqjwjpgzj	苏忆穿书第七季完结篇(更至177集)
@@ -14941,6 +14957,7 @@ syqrclwdfj	山野奇人成了我的夫君
 syqsj	山野栖三君
 syqsyll	四爷，妾身有礼了
 syqtm	深夜清汤面
+syqtsdtdphjh	失忆圈套:死对头的骗婚计划
 syqxgdyj	兽语启星光第一季
 syqxj	神医七小姐
 syqxjdej	神医七小姐第二季
@@ -15397,6 +15414,7 @@ szbzcl	师尊别装菜了
 szbzlncad	师尊别装了，你超爱的
 szbzlndgdsxhw	少主别装了，你的蛊都说喜欢我
 szbzlndgdsxhwdej	少主别装了,你的蛊都说喜欢我第二季
+szbzlnxbdgfwmqlcl	师尊别装了,你瞎编的功法我们全练成了
 szbzlnywd	师尊别装了，你已无敌
 szbzltsnfr	盛总别追了，她是你夫人
 szbzlzq	深宅不做笼中雀
@@ -15666,6 +15684,7 @@ szndzjlpysd	沈总，你的作精老婆已送达
 szndzzychl	师尊，您的祖宗又闯祸了
 sznegc	谁在那儿歌唱？
 sznejsjx	傻子女儿竟是剑仙
+szngnyzdwltcgl	沈总,您闺女又找动物聊天吃瓜啦
 sznh	失踪女孩
 sznh	树中男孩
 sznhdyjs	失踪女孩[电影解说]
