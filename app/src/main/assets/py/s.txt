@@ -1666,6 +1666,7 @@ sesxcq	十二生肖传奇
 sesxcsyx	十二生肖城市英雄
 sesxdyjs	十二生肖[电影解说]
 sesxsjmrdjx	十二生肖：世界末日的迹象
+sesxwlsqydlqmt	十二生肖我来收,全员大佬求摸头
 sesxzj	十二生肖战纪
 sesxzwfwc	十二生肖之五福外传
 sesz	十二使者
@@ -2972,6 +2973,7 @@ shjl	蜀汉酒楼
 shjldhg	深海巨灵大海龟
 shjldhmwkchbhl	闪婚九零当后妈我靠才华爆红了
 shjlgcqk	闪婚捡了个宠妻狂
+shjlgfhdswzfl	闪婚捡了个腹黑大叔,我赚翻了
 shjlnxhmjcr	闪婚捡漏年下豪门继承人
 shjm	深海巨蟒
 shjmm	山海经密码
@@ -4725,6 +4727,7 @@ skwjdyjs	失控玩家[电影解说]
 skwlsnzkghfj	时空乌龙：穗娘子靠国货发家
 skwrj	失控无人机
 skwxjsdylpdbg	水库无限加速钓鱼老排队爆杆
+skxcmdscxtz	社恐小财迷的散财小童子
 skxcsmx	三颗星彩色冒险
 skxdz	上课小动作
 skxg	失控星光
@@ -10884,6 +10887,7 @@ sqywndyjs	史前一万年[电影解说]
 sqyy	死囚越狱
 sqyy	沙丘：预言
 sqyy	深情诱引
+sqyydej	深情诱引第二季
 sqyydyj	沙丘：预言第一季
 sqyydyjs	死囚越狱[电影解说]
 sqyyjhzr	深情诱引,旧婚重燃
@@ -11522,6 +11526,7 @@ ssdtw	生死大逃亡
 ssdtz	杀手的童贞
 ssdwldej	时尚的未来第二季
 ssdwldyj	时尚的未来第一季
+ssdwxysjzyfsl	三世渡我咸鱼师姐终于翻身了!
 ssdwzxc	双色帝王掌心宠
 ssdx	受伤的心
 ssdxg	闪烁的西瓜
@@ -12039,6 +12044,7 @@ ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第29季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第30季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第32季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的之无灵证道第33季
+ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的之无灵证道第34季
 ssmlgbnxxdzwlzddjj	谁说没灵根不能修仙的？之无灵证道第九季
 ssmlgbnxxdzwlzddlj	谁说没灵根不能修仙的？之无灵证道第六季
 ssmlgbnxxdzwlzddsbj	谁说没灵根不能修仙的?之无灵证道第十八季
@@ -13820,6 +13826,7 @@ sxaxfmyzl	桑心暗许:赴芒衍之恋
 sxaxfmyzldej	桑心暗许:赴芒衍之恋第二季
 sxayxyhfrmqnyl	叔系男友心野后！夫人秒切女阎罗
 sxbcl	师兄别宠了
+sxbcl	盛夏别迟恋
 sxbcwxphj	宋小宝春晚小品合集
 sxbfcyadql	双向奔赴才有爱的权利
 sxbfw	上新吧福味
@@ -13844,6 +13851,7 @@ sxbzxd	盛夏不止心动
 sxccyyednp	社畜穿成乙游恶毒女配
 sxcg	上校村官
 sxcgdhgl	盛夏长歌 ：帝后归来
+sxcgnjqsbwzpfl	社畜穿宫女,九千岁被我整破防了
 sxcj	双雄出击
 sxcjyrzyydej	身陷尘籍：隐入捉妖衙第二季
 sxcjyrzyydyj	身陷尘籍：隐入捉妖衙第一季
@@ -13987,6 +13995,7 @@ sxjbzl	四小姐不装了
 sxjcjpbjcyhbzr	实习教出金牌班,家长要换班主任
 sxjcjpbjcyhbzrdej	实习教出金牌班,家长要换班主任第二季
 sxjcz	首席继承者
+sxjdm	苏小姐独美
 sxjdmjydl	司小姐的马甲又掉了
 sxjdnlhhjl	桑小姐，等你离婚很久了
 sxjdthrj	宋小姐的甜婚日记
@@ -14005,6 +14014,7 @@ sxjjgh	苏小姐，劫个婚
 sxjjhqqz	舒小姐，结婚请签字
 sxjjlrdyjs	伤心街角恋人[电影解说]
 sxjjslscxt	苏小姐解锁了散财系统
+sxjjtybg	时小姐今天也不乖
 sxjnbdamsdl	苏小姐你包的男模是大佬
 sxjndlgsyd	沈小姐你的老公是影帝
 sxjndmjtdl	苏小姐，你的马甲太多了
@@ -14417,6 +14427,7 @@ sy	尸妖
 sy	山羊
 sy	山野
 sy	山鹰2023
+sy	拾遗
 sy	撒野
 sy	撕夜
 sy	树妖
@@ -14657,6 +14668,7 @@ syfqdblbn	上瘾夫妻的不伦本能
 syfrjtybfh	少爷夫人今天也不复婚
 syfrlhdm	神医夫人离婚独美
 syfrmys	神医夫人美又飒
+syfrtmjmtf	四爷,夫人她马甲满天飞
 syfrydy	神医夫人有点野
 syfryskl	少爷夫人又刷卡了
 syfs	守语浮生

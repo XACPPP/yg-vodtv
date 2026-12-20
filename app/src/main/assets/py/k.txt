@@ -359,6 +359,7 @@ kcly	空巢姥爷
 kcmhe	卡策马赫尔
 kcnebp	快穿男二别跑
 kcnpwnbjjqbjbadj	快穿:女配稳拿拜金娇气包剧本AI短剧
+kcnpwnbjjqbjbdej	快穿:女配稳拿拜金娇气包剧本第二季
 kcnpygl	快穿，女配又跪了
 kcnz	窥窗男子
 kcqlmqatx	快藏起来！玛琪娜同学!!
@@ -1212,6 +1213,7 @@ kjztxnnbqjtcl	空间种田，小农女被全家团宠了
 kjzwxhxmm	开局掌握校花小秘密
 kjzx	馗降：粽邪2
 kjzxdyjs	馗降：粽邪2[电影解说]
+kjzxgxtpysdyj	开局只想苟系统偏要送第一季
 kjzxxtnzjxzlb	开局赘婿，系统你自己卸载了吧
 kjzy	恐惧之眼
 kjzybnsmnxzsh	开局只有八年寿命你选择梭哈
@@ -1856,6 +1858,7 @@ krmjzq	抗日名将左权
 krpal	狂人皮埃罗
 krpaldyjs	狂人皮埃罗[电影解说]
 krqxzwgd	抗日奇侠之武功队
+krrj	狂人日记
 krsymsdhz	狂热深渊-迷失的孩子
 krxddn	刻入心底的你
 krxs	狂热先生

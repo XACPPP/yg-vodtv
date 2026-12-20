@@ -376,6 +376,7 @@ nddy	你的倒影
 nddysszlh	女帝的御兽是知了猴
 nddyydd	你的岛屿已抵达
 nddzqdej	女大当自强第二季
+nddzqdxsm	女帝毒尊,缺德小师妹
 nddzqdyj	女大当自强第一季
 nddzxsmwxqdkczmdj	女帝毒尊：小师妹五行缺德恐成宗门大劫
 nddzxsmwxqdkczmdj	女帝毒尊：小师妹五行缺德恐成宗门大劫2
@@ -792,6 +793,7 @@ nfwy	女服务员
 nfxa	南方悬案
 nfxl	南风向黎
 nfxsbdydqwzj	女匪下山壁咚影帝全网震惊
+nfxtdljdbdrjyh	南方小土豆落进东北的人间烟火
 nfxy	女飞行员
 nfybf	南方与北方2004
 nfygnsqmekldzsgs	那份缘，给你送去-梅尔卡利的真实故事-
@@ -1792,6 +1794,8 @@ nmhnwdlyjbxkdyj	农门悍女:我打猎养家奔小康第一季
 nmhqwksztyl	农门悍妻纨绔世子甜又撩
 nmhqxgbwchl	农门悍妻：相公把我宠坏了
 nmhqxgbwchldej	农门悍妻:相公把我宠坏了第二季
+nmhqxmsfjzfdej	农门悍妻携猛兽发家致富第二季
+nmhqxmsfjzfdyj	农门悍妻携猛兽发家致富第一季
 nmhxdej	纳米核心第二季
 nmhxdsj	纳米核心第三季
 nmhxdyj	纳米核心第一季

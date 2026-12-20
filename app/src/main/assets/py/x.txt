@@ -17,6 +17,7 @@ xacf	向爱出发
 xach	血爱成河
 xachdyjs	血爱成河[电影解说]
 xacsbzgfhj	心肝颤:双宝助攻复婚记
+xacsbzgfhjdej	心肝颤:双宝助攻复婚记第二季
 xacslqn	相爱穿梭两千年
 xacsqnygxdjh	相爱穿梭千年2：月光下的交换
 xada	想爱都难
@@ -1643,6 +1644,7 @@ xfdmhsd	媳妇的美好时代
 xfdmt	幸福的面条
 xfdmx	小飞的梦想
 xfdmy	幸福的模样
+xfdnbdldzkjqztdyj	相府嫡女不当了,带着空间去种田第一季
 xfdnh	想飞的女孩
 xfdnhw	相反的你和我
 xfdnhwdej	相反的你和我 第二季
@@ -2138,6 +2140,7 @@ xgmmxsj	仙姑妹妹下山记3
 xgmmxsjzjqj	仙姑妹妹下山记:真假千金4
 xgmmxsjzjqj	仙姑妹妹下山记:真假千金5
 xgmmxsjzjqj	仙姑妹妹下山记：真假千金
+xgmmxsjzjqjdyb	仙姑妹妹下山记真假千金第一部
 xgmsytj	香港美食一条街
 xgmx	小鬼魔鞋
 xgn	小公女
@@ -2685,6 +2688,7 @@ xhrdymstnbqc	小黄人大眼萌：神偷奶爸前传
 xhrdymstnbqcdyjs	小黄人大眼萌：神偷奶爸前传[电影解说]
 xhrhadj	星河入怀AI短剧
 xhrhwjxhlcjl	小狐入怀:我家小狐狸成精了
+xhrhwjxhlcjldej	小狐入怀:我家小狐狸成精了第二季
 xhrjm	星河入君眸
 xhrm	星河入梦
 xhrml	星河入梦来
@@ -4263,6 +4267,7 @@ xm	邪魔
 xm	醒木
 xm	雪盲
 xma	小棉袄
+xmacy	小猫爱吃鱼
 xmadxs	小棉袄的心事
 xmamstesqzr	西蒙·阿姆斯特尔：顺其自然
 xmasbqa	性梦爱三部曲：爱
@@ -4534,6 +4539,7 @@ xmszwhcwzshj	小秘书坐我婚车,我转身换嫁
 xmszyys	戏命师之阴阳师
 xmt	小迷兔
 xmtbll	小魔头暴露啦！
+xmtcwyddsss	血脉提纯我养的都是神兽
 xmts	小煤炭商
 xmtt	响马太太
 xmtt	熊猫淘淘
@@ -6447,7 +6453,7 @@ xszgsgtt	心事只敢说给他听
 xszh	凶兽追痕
 xszh	雪山之火
 xszhczsmydq	下山之后，才知师门有多强
-xszhwdmzjkqsm	仙姝重回：我带魔尊卷哭全师门
+xszhwdmzjkqsm	仙姝重回:我带魔尊卷哭全师门
 xszhwhmzdzzmsdfdsj	仙|姝重回:我和魔尊带着宗|门上大分第三季
 xszhyqk	心死之后遇晴空
 xszhyt	24小时：再活一天
@@ -6599,6 +6605,7 @@ xtdwcssjtsjthc	系统带我穿兽世，金瞳蛇君太会宠
 xtdwd	夏天的味道
 xtdxd	夏天的小岛
 xtdxfsh	小天的幸福生活
+xtdxh	心跳的信号
 xtdyjs	信条[电影解说]
 xtdyjs	小偷[电影解说]
 xtdyjs	戏台[电影解说]
@@ -7205,6 +7212,8 @@ xxbzddqs	醒醒吧之道德骑士
 xxbzds	醒醒吧之大师
 xxbzgfz	醒醒吧之跟风者
 xxcblddgldyjs	血腥城堡里的德古拉[电影解说]
+xxcbysnks	修仙从扮演少女开始
+xxcbysnksdyj	修仙从扮演少女开始第一季
 xxccmkfdej	谐星乘车买咖啡第二季
 xxccmkfdlj	谐星乘车买咖啡第六季
 xxccmkfdsj	谐星乘车买咖啡第三季

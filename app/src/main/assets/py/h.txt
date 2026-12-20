@@ -1753,6 +1753,7 @@ hgmcchmfpmnh	和闺蜜穿成豪门反派母女后
 hgmcgdlsjlyzc	和闺蜜穿古代，联手建了一座城
 hgmcjlhppdzdy	和闺蜜穿九零:和婆婆斗智斗勇
 hgmcjlhppdzdy	和闺蜜穿九零：和婆婆斗智斗勇
+hgmcjlhppdzdydyj	和闺蜜穿九零:和婆婆斗智斗勇第一季
 hgmcqldzppyql	和闺蜜穿七零，带着婆婆一起离
 hgmcqldzppyqlh	和闺蜜穿七零,带着婆婆一起离婚
 hgmcsdphmtwsqdtdyj	和闺蜜穿书当炮灰,魔头为啥全倒贴第一季
@@ -3988,6 +3989,7 @@ hmjczfczxdyjs	黑猫警长之翡翠之星[电影解说]
 hmjd	灰马酒店
 hmjdbcqjtc	后妈嫁到，变成全家团宠
 hmjdbgqgdez	虎妈驾到,爆改七个癫儿子
+hmjdjzmzl	后妈驾到,继子没招了
 hmjdqjfgzgglz	虎妈驾到，全家反骨仔乖乖立正
 hmjdzzggzh	后妈驾到，崽崽乖乖站好
 hmjgclfdbz	荒漠建国：从流犯到霸主
@@ -4184,6 +4186,7 @@ hmy	黑蚂蚁
 hmyc	航母伊吹
 hmycq	鸿门宴传奇
 hmycqdyjs	鸿门宴传奇[电影解说]
+hmyfcwhwdtdmdej	花眠又逢春,我和我的徒弟们第二季
 hmyfk	后妈也疯狂
 hmyhdbyg	黑面丫鬟的白月光
 hmyhfydttdxgx	豪门隐婚：傅影帝天天都想官宣
@@ -4786,6 +4789,7 @@ hqqlntgdfqj	换亲七零女特工带飞全家
 hqqn	婚起情浓
 hqqs	黄泉骑手
 hqqsdyjs	坏蛆骑士[电影解说]
+hqqz	鹤栖乔枝
 hqqzl	红气球之旅
 hqqzldyjs	红气球之旅[电影解说]
 hqrddecla	和前任的第二次恋爱
@@ -6661,7 +6665,7 @@ hxyjrzjzrn	欢喜一家人之机智如你
 hxyjrzjzry	欢喜一家人之家族荣耀
 hxyjrzklmw	欢喜一家人之快乐满屋
 hxyjrzwjyx	欢喜一家人之我家有喜
-hxyjwlzaj	欢喜冤家：乌龙追爱记
+hxyjwlzaj	欢喜冤家:乌龙追爱记
 hxyjxhha	欢喜冤家先婚后爱
 hxyjzpqy	欢喜冤家，主仆契约
 hxyldyjs	火星幽灵[电影解说]

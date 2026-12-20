@@ -1892,6 +1892,7 @@ mhjl	梦回九零
 mhjlb	棉花俱乐部
 mhjq	梦幻佳期
 mhjqjzzbl	蛮荒假千金:执掌部落
+mhjqjzzbldej	蛮荒假千金:执掌部落(第二季)
 mhjsc	梦回金沙城
 mhjy	美好家园
 mhjyzsm	漫画家与助手们
@@ -4320,6 +4321,7 @@ mrbz	明日不再
 mrbzms	马柔本宅秘事
 mrbzmsdyjs	马柔本宅秘事[电影解说]
 mrcaw	名人初乃玩
+mrcdxlcfdej	末日车队,序列超凡第二季
 mrcdyjs	美人草[电影解说]
 mrcgx	梦入朝歌行
 mrchwftszsd	墨染春华：王妃她是重生的
@@ -4355,6 +4357,7 @@ mrdzdf	末日多子多福
 mrdzfrh	冒任督主夫人后
 mrdzx	美容的真相
 mreqyxx	美人恩情英雄血
+mrfcz	末日复仇者
 mrfgjjs	墨染凤冠烬江山
 mrfgzqmzmrbq	美人疯骨之权谋主母惹不起
 mrfgzyfdd	美人疯骨之一疯到底
@@ -4508,6 +4511,7 @@ mrsl	末日杀戮
 mrsljxkdyjs	没人杀了杰西卡[电影解说]
 mrss	末日杀神
 mrssdyjs	末日杀手[电影解说]
+mrssqscsggksbq	末日宿舍求生从刷广告开始变强2
 mrstsfw	美容室：特殊服务
 mrstsfw	美容室：特殊服务2
 mrstsfw	美容室：特殊服务5

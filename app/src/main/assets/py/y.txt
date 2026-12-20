@@ -193,6 +193,7 @@ ybggyslbmm	哑巴哥哥遇上喇叭妹妹2
 ybghy	一百个谎言2024
 ybgkchwshbyzc	一杯改口茶后，我收回百亿资产
 ybgm	一把挂面
+ybgq	云边孤桥
 ybgqmdyjs	夜半鬼敲门[电影解说]
 ybgx	拥抱故乡
 ybgytddy	一部关于糖的电影
@@ -918,6 +919,7 @@ ycxy	御车侠影
 ycxyl	异常吸引力
 ycxys	渔村小医神
 ycxzdppe	烟囱小镇的普佩尔
+ycxzdppeyddzl	烟囱小镇的普佩尔 ～约定的钟楼～
 ycxzwwtx	燕赤霞之五尾天蝎
 ycyaqg	异次元爱情故
 ycyawdtxgzcxd	又菜又爱玩：大唐小公主穿现代
@@ -1184,6 +1186,7 @@ ydlsjh	意大利式结婚
 ydlslh	意大利式离婚
 ydlszz	意大利式战争
 ydlwc	与安德烈晚餐
+ydlxbrcwrnbtxetswb	影帝沦陷别人朝我扔泥巴 躺下讹他三万八
 ydlxzpsh	一点灵心，照破山河
 ydlyyx	越堕落越英雄
 ydlzl	意大利之旅
@@ -1841,6 +1844,7 @@ ygdklsh	杨光的快乐生活6
 ygdklshzhhxs	杨光的快乐生活之好好先生
 ygdklshzlaxs	杨光的快乐生活之恋爱先生
 ygdklshzsspe	杨光的快乐生活之绅士品格
+ygdlddgr	妖怪堆里的打工人
 ygdmdywkrlxj	勇敢的马队：伊沃克人历险记
 ygdmlydbhdzy	忧国的莫里亚蒂：百合的追忆
 ygdmlyddej	忧国的莫里亚蒂第二季
@@ -2460,6 +2464,8 @@ yhbkb	遗憾不可补
 yhbkfm	要喝杯咖啡吗？
 yhbl	愈合伴侣
 yhbmsfgpsy	硬核保姆收服孤僻少爷
+yhbrnzzpjd	妖皇不认女,崽崽偏叫爹
+yhbrnzzpjddej	妖皇不认女,崽崽偏叫爹第二季
 yhbs	壹号别墅
 yhbs	阴魂不散
 yhbxb	银河补习班
@@ -2818,7 +2824,10 @@ yhs	雁回时
 yhsacntdwr	隐婚试爱，沉溺他的温柔
 yhsbj	野火烧不尽
 yhsc	欲海升沉
+yhscjh	异海生存进化
 yhscjhcswhmks	异海生存进化：从生物航母开始
+yhscjhcswhmksdej	异海生存进化:从生物航母开始第二季
+yhscjhdyj	异海生存进化第一季
 yhscylr	烟火深处遇良人
 yhsdj	妖狐苏妲己
 yhsh	永恒生活
@@ -3303,6 +3312,7 @@ yjkjdyjs	一级恐惧[电影解说]
 yjkpa	遇见卡帕纳
 yjksxn	已经开始想你
 yjksxndyjs	已经开始想你[电影解说]
+yjktg	云间窥天光
 yjktm	一剑开天门
 yjktp	一剑开太平
 yjktwyfqzwz	一剑开天，我以凡躯镇万族
@@ -3664,6 +3674,7 @@ yjzeggj	一家子儿咕咕叫
 yjzfcjs	与君重逢初见时
 yjzfs	与君重逢时
 yjzgsnrswd	一剑斩古神，那人是我爹
+yjzh	余烬之后
 yjzh	异界招魂
 yjzhkqsyxpz	缘尽之后，开启事业新篇章
 yjzj	遇见自己
@@ -5451,6 +5462,7 @@ ypkcexqyclfjzm	应聘客串儿媳，却演成了傅家主母
 ypkl	一品狂龙
 ypklsda	伊普克雷斯档案
 ypkxfdl	一片苦心付东流
+ypl	诱裴郎
 yplc	一品良臣
 yplzs	一品猎罪师
 ypmbpypmty	一匹马奔跑，一匹马跳跃
@@ -6080,6 +6092,7 @@ ysb	1917(原声版)
 ysb	云曙碧
 ysbas	遗世避难所
 ysbcd	遇事别冲动
+ysbczwzjeh	余生不长,只为自己而活
 ysbdrqj	余生不渡柔情烬
 ysbdwlf	余生不待晚来风
 ysbdygzstc	御膳不打烊，公主是团宠
@@ -6149,6 +6162,7 @@ yscsdyjs	验收测试[电影解说]
 yscsm	月是初时明
 yscthkswd	御兽：从退婚开始无敌
 yscthkswddsj	御兽:从退婚开始无敌第三季
+yscthkswddwj	御兽:从退婚开始无敌第五季
 yscxrrl	韫色藏香惹人怜
 yscxxhxhc	援手成嫌隙好心何处安
 yscy	月上朝颜
@@ -6187,6 +6201,7 @@ ysdkswm	愿上帝宽恕我们
 ysdl	伊莎朵拉
 ysdlblhbszcdz	隐世大佬被离婚，冰山总裁倒追
 ysdlm	野兽的黎明
+ysdlqdc	异世大佬轻点冲
 ysdlryh	与圣诞老人约会
 ysdlwdmgsssdyj	御兽大陆:我的猫狗是神兽第一季
 ysdmz	隐身的名字
@@ -7700,6 +7715,7 @@ ywyn	音为有你
 ywyqw	夜雾与枪吻
 ywysdqx	愿我余生多清醒
 ywysdrhwyydxs	拥吻御史大人后我拥有读心术
+ywyw	亦吾亦舞
 ywyw	耀武扬威
 ywywsh	夜晚游玩生活
 ywywt	一万元舞台
@@ -7754,6 +7770,7 @@ ywzy	与温作野
 ywzy	欲望之翼
 ywzy	言外之易
 ywzz	一屋之主
+ywzz	遗忘种子
 ywzzdej	遗忘种子—第二季
 ywzzgs	意外制造公司
 ywzzgsdyjs	意外制造公司[电影解说]
@@ -8218,6 +8235,7 @@ yxsqwswyjdp	月薪四千，我手握亿级底牌
 yxsqzwdfsj	月薪三千只为打发时间
 yxss	夜行书生
 yxssn	浴血十四年
+yxssssxbbldej	檐下双姝,岁岁相伴不离第二季
 yxstxjql	云先生他陷进去了
 yxswnwdybz	眼瞎十五年，无敌一辈子
 yxsxdhc	一袭水袖断红尘

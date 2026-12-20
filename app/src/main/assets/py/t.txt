@@ -751,6 +751,8 @@ tcybcdyjs	天才与白痴[电影解说]
 tcycx	偷藏一春星
 tcyd	他超野的
 tcydl	他从云端来
+tcydwy	天创亿动物园
+tcydwydej	天创亿动物园第二季
 tcyjg	天才眼镜狗
 tcyjgdyjs	天才眼镜狗[电影解说]
 tcyk	同床异客
@@ -1841,6 +1843,7 @@ thkhl	桃花开好了
 thkqwdqzxxjy	退婚开启我的七重修仙机缘
 thkrymdyj	逃荒开任意门第一季
 thksyjj	桃花开时又见君
+thksyjndyj	桃花开时遇见你第一季
 thl	听好了
 thl	太坏了
 thl	桃花落
@@ -2197,6 +2200,7 @@ tjfl	特警飞龙
 tjfq	天降福妻
 tjfqwqj	天降福犬旺全家
 tjfrlzqs	替嫁夫人厉总情深
+tjfrxstyjjtwlxl	替嫁夫人心声太野将军听完沦陷了
 tjfsd	天降富三代
 tjfsjsmzjd	天降凤髓,九岁萌主驾到
 tjfsjsmzjd	天降凤髓九岁萌主驾到
@@ -2211,6 +2215,7 @@ tjfxzxcmwadj	天降福星之乡村萌娃AI短剧
 tjfxzxcmwdej	天降福星之乡村萌娃第二季
 tjfxzxcmwdejadj	天降福星之乡村萌娃第二季AI短剧
 tjfxzxcmwdlj	天降福星之乡村萌娃第六季
+tjfxzxcmwdqj	天降福星之乡村萌娃第七季
 tjfxzxcmwdsj	天降福星之乡村萌娃第三季
 tjfxzxcmwdsj	天降福星之乡村萌娃第四季
 tjfxzxcmwdsjadj	天降福星之乡村萌娃第三季AI短剧
@@ -2446,6 +2451,7 @@ tjpd	偷家派对
 tjpg	特警判官
 tjpgdyjs	特警判官[电影解说]
 tjphwdkjyqj	替嫁炮灰:我带空间养全家
+tjphwdkjyqj	替嫁炮灰:我带空间养全家2
 tjq	太极拳
 tjqb	天降奇兵
 tjqbdyjs	天降奇兵[电影解说]
@@ -2665,6 +2671,7 @@ tjxymbzg	天降仙缘萌宝助攻
 tjxyq	天降小哑妻
 tjxyqfytamc	天降小孕妻，傅爷他拿命宠
 tjxyx	替嫁小医仙
+tjxyz	吞金小幼崽
 tjxz	天际行者
 tjxzdyjs	天际行者 Время первых[电影解说]
 tjxzzwsb	天降小祖宗五岁半
@@ -3947,6 +3954,7 @@ tqwdyqq	铁拳无敌杨芊芊
 tqwfbwsqjcst	甜妻王妃被王室全家宠上天
 tqwfhswzzsgtdgs	他求我复婚时,我正在收购他的公司
 tqwl	铁拳威龙
+tqwldej	天穹亡灵第二季
 tqwshjs	他弃我时祸近身
 tqwzwdrswzk	褪去伪装，我的人生我掌控
 tqwzxhwjltz	他求我做贤后，我嫁了太子
@@ -5858,6 +5866,7 @@ txzdyjs	天行者[电影解说]
 txzhwcw	退休之后我称王
 txzj	太行之脊
 txzkwqdtfscc	他嚣张狂妄，却对她俯首称臣
+txzl	堂下折柳
 txzl	天醒之路
 txzl	铁血战狼
 txzpcxdfttygqjlgjl	脱下战袍穿现代，封太太又给全家立规矩了
@@ -6694,6 +6703,7 @@ tzxl	天子寻龙
 tzxlcffzk	她在修罗场反复重开
 tzxlgy	天子寻龙国语
 tzxqt	挑战星期天
+tzxsx	太子心上喜
 tzxy	她自向阳
 tzxzlyss	唐砖下之灵域双生
 tzycc	太子爷出差

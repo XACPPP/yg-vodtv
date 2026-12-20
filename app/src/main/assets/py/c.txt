@@ -622,6 +622,8 @@ cclpszydednzdej	穿成落魄世子爷的恶毒娘子第二季
 cclpxgwyjwgkx	穿成落魄县官，网友教我搞科学
 cclrjkjnzbydlwbf	穿成路人甲，靠捡女主不要的礼物暴富
 cclrjkjnzbydlwbfdej	穿成路人甲，靠捡女主不要的礼物暴富第二季
+cclrjljxstyhyqjdej	穿成路人甲:陆记小食摊,烟火养全家第二季
+cclrjwkmsyqj	穿成路人甲,我靠美食养全家
 cclryxtmtysw	穿成柳如烟系统每天要杀我
 cclsntzkjth	穿成六岁奶团子开局天胡
 cclsszmyzscdnj	穿成六十岁掌门，爷正是闯的年纪
@@ -935,6 +937,7 @@ ccyddtmhdej	宠宠欲动 动态漫画第二季
 ccyddtmhdyj	宠宠欲动 动态漫画第一季
 ccydj	超次元对决
 ccyh	从此以后
+ccyhmsndyj	迟迟野火漫少年第一季
 ccyhx	朝朝有欢喜
 ccyld	冲出月亮岛
 ccymx	冲出亚马逊
@@ -2866,6 +2869,8 @@ clfb	初恋风暴1978
 clfbwdbnyqj	彩礼翻倍我逮捕女友全家
 clffbdtwkglfcsf	厂里分房被顶替，我靠锅炉房成首富
 clfjxmdzymwyq	创立反卷仙门，弟子越猛我越强
+clfjxmdzymwyqdj	创立反卷仙门,弟子越猛我越强:第二季
+clfjxmdzymwyqdyj	创立反卷仙门,弟子越猛我越强第一季
 clfpwywzxpl	错撩反派王爷，我只想跑路
 clfq	春离凤阙
 clfq	蔡李佛拳
@@ -3031,6 +3036,8 @@ clsnzzq	丛林少女之重启
 clspdej	错乱审判第二季
 clsqbdyf	迟来深情，不抵远风
 clsqbsbfpl	迟来深情本少不奉陪了
+clsqjsr	迟来深情皆是刃
+clsqjsr	迟来深情皆是刃2
 clsqjwr	迟来深情皆枉然
 clsqsch	迟来深情烧成灰
 clsqschdej	迟来深情烧成灰第二季
@@ -5212,7 +5219,6 @@ csnpjtyznlxb	穿书女配今天也在努力洗白
 csnplal	穿书女配恋爱了
 csnpllqcxx	穿书女配,乱了权臣心弦
 csnpndllbgqwfh	穿书女频：女帝率领百官求我复合
-csnpnzpaw	穿书女配,男主偏爱我
 csnpnzpaw	穿书女配男主偏爱我
 csnpnzpawadj	穿书女配,男主偏爱我AI短剧
 csnpnzpawdejadj	穿书女配,男主偏爱我第二季AI短剧
@@ -5301,6 +5307,7 @@ csrlwmdhl	橙色热恋:我们的后来
 csrlzaycwdl	橙色热恋之爱意从未断联
 csrmgtcdxqcwzz	吹哨人：美国体操队性侵丑闻追踪
 csrmgtcdxqcwzzdyjs	吹哨人：美国体操队性侵丑闻追踪[电影解说]
+csrsfpbjwpbdl	穿书惹上疯批暴君,我跑不掉了
 csrwhwbfjtgxgcyz	穿书任务后，我把夫君推给下个穿越者
 csrzc	城市如战场
 csrzzclpqfg	财神入赘，总裁老婆求放过
@@ -6476,6 +6483,7 @@ cycdjxw	裁员裁到吉祥物
 cycdjzfr	裁员裁到金主夫人
 cycdnxs	裁员裁到脑血栓
 cycednphbszdsl	穿越成恶毒女配后被师尊盯上了
+cycednphwhfphl	穿越成恶毒女配后我和反派HE了
 cycfchzwzyxbbw	穿越成废材皇子，我坐拥雄兵百万
 cycfpcjbjz	穿越成反派超级败家子
 cycfpdxjbjzddg	穿越成反派大小姐被叫正道的光
@@ -7127,6 +7135,7 @@ cywxlan	穿越汪星来爱你
 cywxlfz	超越无限两分钟
 cywxlfzdyjs	超越无限两分钟[电影解说]
 cywy	长烨无月
+cywyazrb	长烨无月AI真人版
 cywykjbcch	穿越60：我有空间不愁吃喝
 cywykjbcchadj	穿越60我有空间不愁吃喝AI短剧
 cywyxxbz	尘缘晚遇，修心不止
