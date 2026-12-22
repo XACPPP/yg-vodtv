@@ -2142,6 +2142,8 @@ xgmmxsjzjqj	仙姑妹妹下山记:真假千金4
 xgmmxsjzjqj	仙姑妹妹下山记:真假千金5
 xgmmxsjzjqj	仙姑妹妹下山记：真假千金
 xgmmxsjzjqjdyb	仙姑妹妹下山记真假千金第一部
+xgmmxsjzjqjdyj	仙姑妹妹下山记:真假千金第一季
+xgmmxsjzjqjmdyj	仙姑妹妹下山记:真假千金谜第一季
 xgmsytj	香港美食一条街
 xgmx	小鬼魔鞋
 xgn	小公女
@@ -2694,6 +2696,7 @@ xhrhwjxhlcjldej	小狐入怀:我家小狐狸成精了第二季
 xhrjm	星河入君眸
 xhrm	星河入梦
 xhrml	星河入梦来
+xhrwh	星河入我怀
 xhrydgs	小黄人与大怪兽
 xhryglrj	小黄人与格鲁日记
 xhs	猩红山
@@ -2985,6 +2988,7 @@ xjcgdsjygp	熊家餐馆 第四季[预告片]
 xjcgdwj	熊家餐馆 第五季
 xjcgdyj	熊家餐馆第一季
 xjcggy	学警出更国语
+xjcgj	星际超管局
 xjcgs	新警察故事
 xjcgsdyjs	新警察故事[电影解说]
 xjcgswjrmmm	星际长官是我家软萌猫猫
@@ -3447,6 +3451,7 @@ xjxd	刑警兄弟
 xjxdqssc	星际向导求生手册
 xjxdyy	戏剧性的一夜
 xjxf	学警旋风
+xjxjdzslw	心机小姐的专属猎物
 xjxjxxj	陷阱，陷阱，小陷阱
 xjxlwngldwjswd	仙界修炼万年，归来的我举世无敌
 xjxly	戏剧训练营
@@ -3618,6 +3623,7 @@ xkfy	笑看风云
 xkfydjb	笑看风云 短剧版
 xkfygy	笑看风云国语
 xkfyyy	笑看风云粤语
+xkghddbh	小苦瓜回到东北后
 xkgycdbjbcctxb	小苦瓜勇闯东北，竟被宠成糖心宝
 xkgzqjhddbh	小苦瓜真千金回到东北后
 xkhhx	巷口槐花香
@@ -4463,6 +4469,7 @@ xmm	新妈妈2019
 xmmblsb	玄门萌宝六岁半
 xmmdmd	新妈妈的目的
 xmmdpy	新妈妈的朋友
+xmmdt	寻梦牡丹亭
 xmmhd	晓梦迷蝴蝶
 xmmwdqyzdej	新妹魔王的契约者第二季
 xmmwdqyzdyj	新妹魔王的契约者第一季
@@ -5030,6 +5037,7 @@ xqbkq	贤妻不可欺
 xqbp	西区帮派
 xqbr	喜气逼人
 xqbxd	相亲吧兄弟
+xqbzy	夏浅不知野
 xqc	8090向前冲
 xqc	虾球传
 xqccly	相亲吃出良缘
@@ -6590,6 +6598,7 @@ xtcwhcwdczgsj	系统赐我合成我打穿整个世界
 xtcwwqsfhjsbqc	系统赐我万千身份，回家飒爆全场
 xtdakfhxhzzsqs	系统：大脑开发后，校花追着送情书
 xtdbbhbbqygs	像她的芭比：黑芭比起源故事
+xtddqccl	心跳的第七次颤栗
 xtddrm	夏天的大人们
 xtdf	夏天的风
 xtdgf	夏天的共犯
@@ -6828,6 +6837,7 @@ xtt	血图腾
 xttbasn	心跳同步爱上你
 xttdtcdyj	谢太太的退场第一季
 xttdtcdyj	谢太太的退场第一季2
+xttdtcdyjadj	谢太太的退场第一季4AI短剧
 xttgpxcyl	乡土团购:婆媳创业路
 xttjdqjhybp	小饕餮驾到全家好运爆棚
 xttljydlsglmngz	系统通两界，一袋零食攻略美女公主
@@ -7802,6 +7812,7 @@ xxssdqk	小小圣手定乾坤
 xxstbhr	小小神探不好惹
 xxswndsnxl	修仙三万年：都市逆袭路
 xxswnnrwdwrxnp	修仙三万年，你让我当万人嫌女配
+xxswnnrwdwrxnpdej	修仙三万年,你让我当万人嫌女配第二季
 xxswnnrwdwrxnpj	修仙三万年,你让我当万人嫌女配角
 xxswq	先下手为强
 xxswy	血腥死亡营
@@ -8040,6 +8051,7 @@ xy	寻野
 xy	小鱼
 xy	巡演
 xy	心远
+xy	心野
 xy	悬崖
 xy	悬崖1958
 xy	悬崖2012

@@ -519,6 +519,7 @@ bbxl	步步陷落
 bbxly	宝贝训练营
 bbxnh	爸爸新年好
 bbxq	宝贝星球
+bbxq	百变小七
 bbxqgy	宝贝星球国语
 bbxqr	宝贝小情人
 bbxqrdyjs	宝贝小情人[电影解说]
@@ -2303,6 +2304,7 @@ bjmsywxr	Ben 10：歼灭所有外星人
 bjmw	边境迷雾
 bjmxy	本杰明学院
 bjmzdthwclwwzw	抱紧魔主大腿后，我成了万蚊之王
+bjmzs	本杰明之死
 bjn	不羁女
 bjn	北郊1936年
 bjndtt	比基尼断头台
@@ -3739,6 +3741,7 @@ bmsfcbzwshmzqj	保姆身份藏不住，我是豪门真千金
 bmsgl	宝妈时光里
 bmsmtdxcz	白秘书每天都想辞职
 bmsn	白猫少女
+bmsndej	白猫少女第二季
 bmss	把门锁上
 bmssxe	辩魔士塞西尔
 bmsw	不灭神王
@@ -4316,6 +4319,7 @@ bqwysrj	白蔷薇以身入局
 bqwzsgba	抱歉，我只是个保安
 bqxkwqj	悲情侠客，无情剑
 bqxnclszwf	被弃新娘，成了摄政王妃
+bqxneg	北去,向暖而归
 bqxnsts	八千湘女上天山
 bqxz	冰球小子
 bqxzdsj	冰球小子第三季
@@ -5208,6 +5212,7 @@ bsxwxj	百善孝为先60集
 bsxwxzxnys	百善孝为先之血浓于水
 bsxxcjxtlgks	百岁修仙：从觉醒天灵根开始
 bsxxlzzzzbf	八岁修仙老祖宗，专治不服
+bsxxzcdlzqadj	本是戏谑,总裁动了真情AI短剧
 bsxyx	八岁小医仙
 bsxz	变身西装
 bsxz	白首相知
@@ -5378,6 +5383,7 @@ btdmy	不同的命运
 btdsf	不痛的死法
 btdw	摆摊大王
 btdwdej	摆摊大王第二季
+btdwdsj	摆摊大王第三季
 btdwsjsgsdej	摆摊的我是绝世高手第二季
 btdwsjsgsdlj	摆摊的我是绝世高手第六季
 btdwsjsgsdsj	摆摊的我是绝世高手第三季

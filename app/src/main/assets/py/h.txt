@@ -725,6 +725,7 @@ hcxx	红绸偕行
 hcxy	黑车玄疑
 hcxzx	何处寻真相
 hcxzxdyjs	何处寻真相[电影解说]
+hcy	还巢引
 hcyjy	寒川遇骄阳
 hcyl	荒村怨灵
 hcynmmbwdwl	魂穿妖女，魔门被我带歪了
@@ -1104,6 +1105,7 @@ hdqsbhsj	荒岛求生2背后杀机
 hdqsqdej	海盗旗升起第二季
 hdqsqdyj	海盗旗升起第一季
 hdqsyjjxj	荒岛求生:依姐觉醒记
+hdqsyjjxjdej	荒岛求生:依姐觉醒记第二季
 hdqszjslx	荒岛求生之巨兽来袭
 hdqwbgdn	皇帝求我别关电脑
 hdqwl	荒岛情未了
@@ -7902,6 +7904,7 @@ hzjmrzxdsj	化妆界明日之星第三季
 hzjmrzxdsj	化妆界明日之星第四季
 hzjmrzxdwj	化妆界明日之星第五季
 hzjmrzxdyj	化妆界明日之星第一季
+hzjrfhzsdsj	红妆祭刃,风华重生第三季
 hzjrjmfh	红妆祭刃,锦墨风华
 hzjrjmfhdej	红妆祭刃,锦墨风华第二季
 hzjtxygt	红妆尽头，幸有归途

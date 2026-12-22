@@ -417,6 +417,7 @@ jc	继承2020
 jc	警察
 jc	警察2020
 jc	进藏
+jc	金潮
 jc	骄宠
 jcajhqc	借车闹剧毁前程
 jcaqgsamgy	机场爱情故事（暧昧公寓）
@@ -1476,6 +1477,7 @@ jewydlg	捡个王爷当老公
 jewyhjy	捡个王爷回家养
 jexfbjnttzwxs	捡个小福包,竟能偷听植物心声
 jexfbjnttzwxs	捡个小福包竟能偷听植物心声
+jexfbjnttzwxsoadj	捡个小福包,竟能偷听植物心声哦AI短剧
 jexgdhd	捡个相公当皇帝
 jexgshy	捡个相公是侯爷
 jexsmzmjql	捡个小师妹宗门崛起了
@@ -1943,6 +1945,7 @@ jgzyxgw	济公之英雄归位
 jgzz	嫁给杂种
 jgzzbfs	紧箍咒之不法山
 jh	577计划
+jh	借火
 jh	净化2022
 jh	匠魂
 jh	家后
@@ -2761,6 +2764,7 @@ jjgmrm	将军骨美人谋
 jjgnbbwh	娇娇宫女步步为后
 jjgqyzcwb	姐姐乖，请一直宠我吧
 jjgs	节节高声
+jjgsx	劫尽骨生香
 jjgt	绝境归途
 jjgt	近畿怪谈
 jjgx	禁忌关系
@@ -3690,6 +3694,7 @@ jlkj	极乐空间
 jlkjdyjs	极乐空间[电影解说]
 jllanhwzzgq	捐了恋爱脑后，我在90只搞钱
 jllbfsj	锦鲤老爸翻身记
+jlld	槿落凛冬
 jlldyg	角落里的阳光
 jllfc	鲛泪落凡尘
 jllgbjny	井里捞个暴君男友
@@ -3899,6 +3904,7 @@ jlyxwsjxsjkqdgjj	降临异星我上交新世界开启大国基建
 jlyy	巨轮2粤语
 jlyy	巨轮粤语
 jlyysjly	加利亚遇上加利亚
+jlyystcszwxtxl	锦鲤月月是团宠:摄政王想退休啦
 jlyz	绝岭遗志
 jlyzgct	寄了一整个春天
 jlyzxhx	家里有只小狐仙
@@ -3920,6 +3926,7 @@ jlzzacj	锦鲤崽崽爱拆家
 jm	九门
 jm	借命
 jm	假面
+jm	吉米
 jm	囧妈
 jm	姐妹
 jm	巨蟒1
@@ -4758,6 +4765,7 @@ jpqyzsnzx	金坪奇缘之圣女赘婿
 jprwnzdwsyha	家破人亡：你真当我是丫鬟啊
 jpsfcbtkswdadj	绝品商贩,从摆摊开始无敌Ai短剧
 jpsfzzzcljs	绝品商贩之转职成了奸商
+jpsgz	极品四公子
 jpsj	金牌师姐
 jpslysjznsss	解剖室灵异事件之男生宿舍
 jpslysjznsssdyjs	解剖室灵异事件之男生宿舍[电影解说]
@@ -6949,6 +6957,7 @@ jwczgsjc	剑王朝之孤山剑藏
 jwczjjcs	剑王朝之九境长生
 jwczzjfy	精武陈真：租界风云
 jwdbyghll	蛟王的白月光回来了
+jwdcnncc	郡王独宠:念念春潮
 jwdcxcyq	旧屋灯残,新炊烟起
 jwddfclhzqdkxx	九王夺嫡，废柴六皇子却打卡修仙
 jwdgqzmrml	拒为东宫妾之美人谋略
@@ -7009,6 +7018,7 @@ jwhyxh	九尾狐与仙鹤
 jwhzjsj	卷王后宅晋升记
 jwj	九尾烬
 jwj	鸡尾酒
+jwjcjzy	金屋娇藏京枝叶
 jwjlfbesl	惊！我家来福变恶少了
 jwjt	精武家庭
 jwjxclzhwbjl	九万九下车礼，这婚我不结了
@@ -7592,6 +7602,7 @@ jxsxcswzgdylszfnd	觉醒双向穿梭：我在古代用粮食征服女帝
 jxsxh	锦绣守星河
 jxsy	匠心闪耀
 jxsy	锦心似玉
+jxsyhqdd	靳先生,隐婚请低调
 jxsyhwkcyq	觉醒神眼后，我看穿一切
 jxsyhwztgfjzf	觉醒神眼后，我在泰国发家致富
 jxsyhwzxrsdf	觉醒神眼后，我走向人生巅峰
@@ -7687,6 +7698,7 @@ jxxsnzywwshy	金仙下山，你真以为我是护院
 jxxthgnhjsft	觉醒系统后，过年回家爽翻天
 jxxthwkjljcsf	觉醒系统后，我靠捡垃圾成首富
 jxxtwytszy	觉醒系统我有透视之眼
+jxxxscxtwzzjswnglwjb	觉醒心想事成系统我张嘴就是万年功力完结版
 jxxxwfxq	君向潇湘我赴西秦
 jxxxwxq	君向潇湘我向秦
 jxxynlqqzzth	觉醒许愿能力，亲戚追着讨好
@@ -8009,6 +8021,7 @@ jygsdsj	救援高手第四季
 jygsdyj	救援高手第一季
 jygsyjhx	家有乖孙，衣锦还乡
 jygw	京夜归雾
+jygz	京夜归稚
 jygz	解忧公主
 jygzdzqh	禁欲顾总带崽抢婚
 jyh	解语花

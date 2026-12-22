@@ -399,6 +399,7 @@ qcdctjsn	权臣独宠替嫁庶女
 qcdcz	青春的长征
 qcdda	青春的答案
 qcddadj	弃尘登巅Ai短剧
+qcdddzxj	权臣爹爹的掌心娇
 qcdf	权宠刁妃
 qcdfw	青春大富翁
 qcdgdbwbl	全城的瓜都被我爆了
@@ -1031,6 +1032,7 @@ qflxs	恰逢陆先生
 qfly	拳风恋影
 qflyhzk	清风朗月花正开
 qflyjse	秋风落叶见师恩
+qflzbwzxgqadj	前夫来沾边,我只想搞钱AI短剧
 qflzddhha	去父留子，爹地狠狠爱
 qflzhdltffjhy	去父留子后大佬他发疯急红眼
 qflzhhsyfpzg	去父留子后，皇上要父凭子贵
@@ -1707,6 +1709,7 @@ qjgy	强剑国语
 qjgy	秋瑾国语
 qjgz	穷街公主
 qjh	恰见欢
+qjhdmxdnxxddbtcdw	全家护短!魔修的娘邪修的爹被团宠的我
 qjhgtbqsjpzsdej	千金回归,她被全世界捧在手第二季
 qjhjxxmywczhs	请假回家修仙，没有我村子会输
 qjhk	七九河开
@@ -2245,6 +2248,7 @@ qlndwkbzgm	七零年代我靠巴掌改命
 qlndyhff	七零年代硬核夫妇
 qlndzqxfdwzf	七零年代知青媳妇带我致富
 qlnhkyfxcbt	七零暖婚，科研夫婿宠不停
+qlnmwqj	七零暖萌旺全家
 qlnnmgky	七零那年,玫瑰开野
 qlnpchyjn	七零涅槃刺槐与锦年
 qlnpjpwhxmcxhl	七零：娘跑家贫，我和小妹吃香喝辣
@@ -2957,6 +2961,7 @@ qnwj	情暖万家
 qnwlddej	青年维兰德第二季
 qnwlddyj	青年维兰德第一季
 qnwlf	青年乌兰夫
+qnwyssa	清宁无宴岁岁安
 qnxbwdqcxrzf	弃女洗白：我带全村炫肉致富
 qnxczcqqcyy	青年心城之撑起青春粤语
 qnxg	祈你星光
@@ -4707,6 +4712,7 @@ qxltycty	七旬老太勇闯天涯
 qxmb	千禧曼波
 qxmbdyjs	千禧曼波[电影解说]
 qxmdqztl	全仙门都去种田了
+qxmg	千禧玫瑰
 qxmgddt	秋雪漫过的冬天
 qxmj	情陷苗疆
 qxmlmbzglsh	七夕蜜恋萌宝助攻来闪婚

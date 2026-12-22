@@ -5079,6 +5079,7 @@ sljm	少林降魔
 sljq	杀戮禁区
 sljqdyjs	杀戮禁区[电影解说]
 sljqjwmjzqc	撕了假千金，我马甲炸全场
+sljqzyyjwdqj	杀戮崛起之永夜君王第七季
 sljqzyyjwdwj	杀戮崛起之永夜君王第五季
 sljs	十里剑神
 sljs	少林僵尸
@@ -10099,6 +10100,7 @@ snnp	少年女仆
 snnpkl	少年男仆库洛
 snntxcyh	少奶奶她心藏野火
 snntysjdll	少奶奶她又时间倒流啦
+snntyyjt	少奶奶她样样精通
 snnxycfdzs	山女逆袭，以财富渡众生
 snnz	少女哪吒
 snnzdyjs	少女哪吒[电影解说]
@@ -14154,6 +14156,7 @@ sxqpgajsydzwgl	盛夏青苹果:傲娇少爷的自我攻略
 sxqpgcmssysn	盛夏青苹果蝉鸣岁岁遇少年
 sxqpgdej	盛夏青苹果第二季
 sxqpgdsj	盛夏青苹果第三季
+sxqpgdyj	盛夏青苹果第一季
 sxqpgssttdyj	盛夏青苹果:酸酸甜甜第一季
 sxqqr	盛夏七千日
 sxqr	蛇蝎情人
@@ -14852,6 +14855,7 @@ syldxg	深渊里的星光
 sylgbwhsnn	失忆老公被我花式拿捏
 sylgclwdjsq	失忆老公成了我的金丝雀
 sylgfrbll	失忆老公：夫人别乱来
+sylggfnr	失忆老公过分黏人
 sylgmtdzhsf	失忆老公每天都在换身份
 sylgzfqh	畲韵流光之凤求凰
 sylh	十一罗汉
@@ -14997,6 +15001,7 @@ syrdsj	伸冤人第三季
 syrdsj	伸冤人第四季
 syrdsj	赦夜人:第三季
 syrdsj	赦夜人:第四季
+syrdxglwdqmzm	所有人都想攻略我的青梅竹马!
 syrdyj	伸冤人第一季
 syrdyj	赦夜人第一季
 syrdyjs	伸冤人2[电影解说]
@@ -15019,6 +15024,7 @@ syrsmsdfy	神医入世，妙手定风云
 syrsyy	三一如三粤语
 syrszynhl	肆意人生之一念化龙
 syrtl	谁又惹她了
+syrtladj	谁又惹她了!AI短剧
 syryqja	三亿日元抢劫案
 syryqzsnddyj	守夜人,迎娶重生女帝!第一季
 syrzlxyd	守夜人之龙啸云端
@@ -15411,6 +15417,7 @@ szbbdyjs	失踪宝贝[电影解说]
 szbclfrkjnyxhl	邵总别藏了！夫人看见你有新欢了
 szbf	双珠不负
 szbfysslj	孙子兵法与三十六计
+szbh	师尊别慌
 szbhjjlcy	少主不慌，姐姐来撑腰
 szbhrmmjsjsqcadj	师尊不好惹,满门皆是惊世奇才AI短剧
 szbkwzssy	嫂子别哭，我真是神医
@@ -15855,6 +15862,7 @@ sztpyc	沈总他偏要宠
 sztpycz	师尊他偏要藏拙
 sztqsstdqgn	少主她其实是天道亲闺女
 szttwxs	谁在偷听我心声
+szttwxsfpqhl	师尊偷听我心声,反派全慌了
 sztwhx	谁在替我呼吸
 sztyjgrldg	山庄通异界古人来打工
 sztyjtysdyjs	死者田园祭 田園に死す[电影解说]

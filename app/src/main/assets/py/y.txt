@@ -1339,6 +1339,7 @@ ydxxzszq	一代枭雄之三支旗
 ydxy	伊甸星原
 ydxydej	伊甸星原第二季
 ydxz	医道仙尊
+ydxz	夜店小子
 ydy	伊甸园
 ydy	伊甸园2025
 ydycwyqfsqwbdl	演的越惨我越强，粉丝求我别刀了
@@ -1569,6 +1570,7 @@ yfgx	隐富归乡
 yfgy	阴风诡影
 yfgydyjs	阴风鬼影[电影解说]
 yfhc	引凤还巢
+yfhct	银发合唱团
 yfhll	医妃火辣辣
 yfhrr	妖夫好柔弱
 yfj	妖妃劫
@@ -2865,6 +2867,9 @@ yhszfsl	御魂师之封神令
 yhszz	妖幻三重奏
 yht	玉海棠
 yhtbscbsycs	丫鬟她不是草包，少爷才是
+yhtc	异化团宠
+yhtcdejtyrlwl	异化团宠第二季她与人类为邻
+yhtcdsjtyrlwl	异化团宠第三季她与人类为邻
 yhtdzf	银河铁道之父
 yhtdzy	银河铁道之夜
 yhtdzydyjs	银河铁道之夜[电影解说]
@@ -7007,6 +7012,7 @@ ytbbdhanrxwy	要听爸爸的话男女8人夏物语
 ytbcyy	予她半城烟雨
 ytbmnryzywnzxdjy	鱼塘边美女如云，只有我能专心钓巨鱼
 ytbrht	与他半日婚甜
+ytbsfxxgxwpsdys	一趟北上风雪行,改写我破碎的一生
 ytbshwwnqx	一套别墅，换我五年清醒
 ytc	玉堂春
 ytc	玉堂春1964
@@ -7276,6 +7282,7 @@ ytz	夜天子
 ytzd	樱桃炸弹2024
 ytzd	猿啼之地
 ytzdch	与他再度晨昏
+ytzgszcbbl	云途重归,师尊寸步不离
 ytzh	樱桃正红
 ytzk	于她掌控
 ytzlshs	瑶台斩落圣狐身
@@ -8939,6 +8946,7 @@ yymrg	阴阳美人棺
 yymsdyj	悠悠满岁第一季
 yymsfdjjnlbn	一元秒杀福袋，巨奖拿来吧你
 yymstjfdnlbn	一元秒杀，天降福袋拿来吧你
+yymt	衍有萌兔
 yymx	月雅明心
 yymz	预言魔咒
 yyn	又一年
@@ -9770,6 +9778,7 @@ yzqx	异种侵袭
 yzqyfbf	一纸契缘缚白发
 yzqyfbfdej	一纸契缘缚白发第二季
 yzqyfbfdsj	一纸契缘缚白发第三季
+yzqyfbfhxqjsss	一纸契缘缚白发,红线千结锁杀神
 yzqysflgdwbblx	一纸契约,首富老公对我步步沦陷
 yzqyysxd	一纸契约,一生心动
 yzqzlh	喻之：七罪轮回

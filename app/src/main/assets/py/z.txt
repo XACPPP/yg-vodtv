@@ -735,6 +735,7 @@ zchwxht	这次换我先回头
 zchwzxn	这次换我走向你
 zchx	再次呼吸
 zchxj	总裁回乡记
+zchytxdlx	这场合约他先动了心
 zchzt	斩·赤红之瞳
 zcj	1998之闯将
 zcj	侦察记
@@ -1474,6 +1475,7 @@ zfc	再逢春
 zfc	炤妃传
 zfcbcwzks	致富从变成蚊子开始
 zfcbjw	主妇从不绝望
+zfcdtsstxmyj	重逢成顶头上司,他蓄谋已久
 zfcfjks	重返1981，从分家开始
 zfcg	追分成功
 zfcghfzwdshd	造反成功后，方知我爹是皇帝
@@ -2987,6 +2989,7 @@ zhqldsljynxdsf	重回七零断舍离，惊艳逆袭当首富
 zhqldyjs	追虎擒龙[电影解说]
 zhqljxfc	重回七六见雪逢春
 zhqllcf	重回七零揽春风
+zhqllqzzbf	重回七零,辣妻专治不服
 zhqlnelzcxg	重回七零：男儿立志出乡关
 zhqlqfnzdblzb	重回七零前夫你真的别来沾边
 zhqlsylqzzgzbf	重回七零：神医辣妻，专治各种不服
@@ -6469,6 +6472,7 @@ zsbhh	转身别后悔
 zsbjjhrttkbz	重生不将就坏人统统靠边站
 zsbjkstbl	重生八九空手套白狼
 zsbjwaw	重生抱紧武安王
+zsbjwawqqlsdej	重生抱紧武安王:情牵两世第二季
 zsbjzdjqzl	重生1988，败家子的崛起之路
 zsbkdsjwzz	战神不可敌，世界我主宰
 zsbl	宗师卜六
@@ -6674,6 +6678,7 @@ zsdbywztjxdtgms	重生囤百亿物资，突击小队通关末世
 zsdbywztjxdtgmsdej	重生囤百亿物资,突击小队通关末世第二季
 zsdbywztjxdtgmsdsj	重生囤百亿物资,突击小队通关末世第三季
 zsdbywztjxdtgmsdsj	重生囤百亿物资,突击小队通关末世第四季
+zsdbywztjxdtgmsdwj	重生囤百亿物资,突击小队通关末世第五季
 zsdbyy	中四丁班粤语
 zsdbzxrwjpzm	重生东北之想让我接盘？做梦
 zsdccdqctpzf	重生当村长，带全村脱贫致富
@@ -10193,6 +10198,7 @@ zzgjwtmmtgsf	重整顾家,我替妈妈讨个说法
 zzglczwrx	质子归来惨遭万人嫌
 zzglj	稚子观澜记
 zzglqwwf	质子归来,囚我为妃
+zzglqwwfdej	质子归来,囚我为妃第二季
 zzglzxy	至尊归来在校园
 zzgm	自主公民
 zzgs	战争公司
@@ -10227,6 +10233,7 @@ zzhwm	栀子花未眠
 zzhxgzlbjcb	最终幻想14：光之老爸 剧场版
 zzhxgzlbjcb	最终幻想14：光之老爸剧场版
 zzhxj	站住！花小姐
+zzhxj	铮铮欢喜记
 zzhxlhsc	最终幻想：灵魂深处
 zzhxlhscdyjs	最终幻想：灵魂深处[电影解说]
 zzhxnh	最终幻想女孩
@@ -10341,6 +10348,7 @@ zzmt	再战明天
 zzmt	灼灼漫途
 zzmtwbftmzj	至尊魔体：我逼疯天命主角
 zzmw	战争迷雾
+zzmwzsnmqma	崽崽们,我真是你们亲妈啊
 zzmygy	佐佐木与宫野
 zzmyrjh	昭昭明月入君怀
 zzmytjx	昭昭明月探君心
@@ -10679,6 +10687,7 @@ zzzxagy	孖仔孖心肝国语
 zzzxayy	孖仔孖心肝粤语
 zzzxxq	重紫之雪仙情
 zzzy	最终正义
+zzzy	枝枝照夜
 zzzybl	追踪章鱼保罗
 zzzyc	再再醉一次
 zzzyzswjl	真正正义之死亡降临

@@ -190,6 +190,7 @@ tbssblgmkdltcw	糖宝三岁半:六个妹控大佬团宠我
 tbssblgmkggtcwdej	糖宝三岁半:六个妹控哥哥团宠我第二季
 tbssblgmkggtcwdyj	糖宝三岁半：六个妹控哥哥团宠我第一季
 tbssbmkggmpdc	糖宝三岁半:妹控哥哥们排队宠
+tbssbmkggmpdcadj	糖宝三岁半:妹控哥哥们排队宠AI短剧
 tbssfr	她不是少夫人
 tbsw	他不是我
 tbswmm	她不是我妈妈
@@ -395,6 +396,7 @@ tcfxfxdzssj	天赐福汐,废仙帝重塑三界
 tcfxtjtrzsxjl	天赐福星天降天然钻石小锦鲤
 tcfxzzl	他从废墟中走来
 tcfzbdmn	天才父子笨蛋母女
+tcfzjljzjd	团宠福崽:锦鲤郡主驾到
 tcg	探春光
 tcgazyyl	唐朝诡案之妖异录
 tcgbfy	她穿过暴风雨
@@ -760,6 +762,7 @@ tcyjgdyjs	天才眼镜狗[电影解说]
 tcyk	同床异客
 tcykl	逃出亚卡拉
 tcykldyjs	逃出亚卡拉[电影解说]
+tcykxxt	偷藏一颗星星糖
 tcyl	偷藏月亮
 tcyl	同车异路
 tcym	同床异梦
@@ -971,6 +974,7 @@ tdmyhwcqjtc	听懂猫语后我成全家团宠
 tdmyytdzj	他的盲夜与她的指尖
 tdnbcswgqsmwzxxm	天帝奶爸长生万古，千岁萌娃在线寻妈
 tdndb	糖豆闹东北
+tdndh	铁达妮的号
 tdne	天地男儿
 tdnegy	天地男儿国语
 tdneyy	天地男儿粤语
@@ -1127,6 +1131,7 @@ tdxsdylj	铁蛋消失的养老金
 tdxshhnwhqqb	徒弟，下山祸害你未婚妻去吧
 tdxshppxhn	听到心声后偏偏喜欢你
 tdxsthrs	她的心声太会惹事
+tdxsttstl	她的心声,他听上头了
 tdxszeyl	他的心声震耳欲聋
 tdxth	他的小桃花
 tdxwldtc	他的醒悟来得太迟
@@ -1189,6 +1194,7 @@ tdywhy	他的亿万谎言
 tdywq	她的夜舞曲
 tdywwqca	徒弟予我万千宠爱
 tdyx	天地英雄
+tdyx	天道银行
 tdyx	铁道英雄
 tdyxdyjs	天地英雄[电影解说]
 tdyxdyjs	铁道英雄[电影解说]
@@ -5874,6 +5880,7 @@ txzkwqdtfscc	他嚣张狂妄，却对她俯首称臣
 txzl	堂下折柳
 txzl	天醒之路
 txzl	铁血战狼
+txzmswlc	天选者们：三王来朝
 txzpcxdfttygqjlgjl	脱下战袍穿现代，封太太又给全家立规矩了
 txzqlcs	兔侠之青黎传说
 txzqwdxtngm	铁血知青，我的系统能改命

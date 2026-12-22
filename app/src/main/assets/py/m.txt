@@ -2113,6 +2113,7 @@ mhzw	幕后之王
 mhzw	米花之味
 mhzwdyjs	米花之味[电影解说]
 mhzx	梦回追凶
+mhzy	幕后之眼
 mhzy	魔幻之音
 mhzycyj	盲盒之遗产疑局
 mhzyjj	毛孩子养家记
@@ -2165,6 +2166,7 @@ mjcqcboz	满级传球，称霸欧洲
 mjcqcbozdyj	满级传球，称霸欧洲第一季
 mjcqzjynyy	民间传奇之金玉奴粤语
 mjcswbyssywpl	满级厨神：我把厌食少爷喂胖了
+mjcystmsswsblh	满级茶艺师,替妹手撕伪善白莲花
 mjczrdej	目击超自然第二季
 mjczrdsj	目击超自然第三季
 mjczrdyj	目击超自然第一季
@@ -4644,6 +4646,7 @@ mrzs	末日重始
 mrzs	美人装傻
 mrzscwcjlz	末日：重生成为超级领主
 mrzsdyjs	末日战士[电影解说]
+mrzsfkdhzsks	末日重生:疯狂囤货正式开始
 mrzslmjy	末日重生：黎明纪元
 mrzswdltlwxjh	末日重生，我的老头乐无限进化
 mrztsnnl	魔人侦探食脑奈罗
@@ -4851,6 +4854,7 @@ msfedzydyjs	曼斯菲尔德庄园[电影解说]
 msfmjysjmfdzzff	魔术发明家~异世界魔法的制作方法~
 msfrtsqndl	墨少，夫人她是全能大佬
 msfry	迷失疯人院
+msfssfpaxwbf	满身风霜,三份偏爱向我奔赴
 msfx	迷失方向
 msfxdyjs	迷失方向[电影解说]
 msgcldngzsmzss	美食广场里的女高中生们在说啥
@@ -5156,6 +5160,7 @@ msss	茅山叔叔
 msssdyjs	茅山叔叔[电影解说]
 msssjbqs	末世宿舍:羁绊求生
 msssnh	谋杀似水年华
+mssswtyrlwl	末世丧尸王,她与人类为邻
 msst	妙手神偷
 msstdbj	牧师神探第八季
 msstdjj	牧师神探第九季
@@ -5754,6 +5759,7 @@ mwsjsqk	迷雾散尽是晴空
 mwslsbn	迷雾森林十八年
 mwsmtydfr	魔丸师妹，她以德服人？
 mwss	漫威丧尸
+mwsymjdwyttbh	萌娃兽语满级,动物园天天爆红
 mwsz	迷雾山庄
 mwt	棉尾兔
 mwt	没问题
@@ -5872,12 +5878,16 @@ mxdnxxddbtcdw	魔修的娘,邪修的爹,被团宠的我!
 mxdnxxddbtcdw	魔修的娘邪修的爹，被团宠的我
 mxdnxxddbtcdw	魔修的娘，邪修的爹被团宠的我
 mxdnxxddbtcdw	魔修的娘，邪修的爹，被团宠的我
+mxdnxxddbtcdwdej	魔修的娘,邪修的爹,被团宠的我!第二季
 mxdnxxddbtcdwdej	魔修的娘,邪修的爹,被团宠的我第二季
 mxdnxxddbtcdwdsj	魔修的娘,邪修的爹,被团宠的我第三季
 mxdnxxddbtcdwdyj	魔修的娘，邪修的爹，被团宠的我第一季
+mxdnxxddbtcdwsfl	魔修的娘邪修的爹被团宠的我爽翻了
+mxdnxxddbtcdwtfk	魔修的娘,邪修的爹,被团宠的我太疯狂
 mxdnxxddbtcdwy	魔修的娘邪修的爹被团宠的我哟
 mxdnxxddbtcdwydej	魔修的娘邪修的爹被团宠的我哟第二季
 mxdnxxddbtcdwyyhd	魔修的娘，邪修的爹，被团宠的我：杳杳护短
+mxdnxxddbtcdwzzt	魔修的娘,邪修的爹,被团宠的我在种田
 mxdsjbcqjq	梅西的世界杯：传奇崛起
 mxdsw	渺小的死亡
 mxdsydej	梦想的声音第二季
