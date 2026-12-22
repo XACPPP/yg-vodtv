@@ -302,6 +302,7 @@ xbhjtcwjjks	寻宝黄金瞳，从挖掘机开始
 xbhlm	新版红楼梦
 xbhrj	小白花日记
 xbhsz	西部红石镇
+xbhtybbgxyzdej	小白花她有八百个心眼子第二季
 xbhtybbgxyzdyj	小白花她有八百个心眼子第一季
 xbhwrtzy	小白花误惹太子爷
 xbhwzcrcdjqjdhl	雪崩后，我再次让出担架全家都慌了
@@ -2417,6 +2418,7 @@ xhcszsnqyj	小禾穿书之沈柠奇遇记
 xhctdmm	校合唱团的秘密
 xhcwfwzdwmhhst	校花从无绯闻,直到我们互换身体
 xhcyt	鲜活唱游团
+xhczxz	小孩才做选择
 xhd	馨海蝶
 xhdcjbbzwjj	校花的超级保镖之无极诀
 xhdcjbbzxsdcl	校花的超级保镖之消失的村落
@@ -3328,6 +3330,7 @@ xjqxchlj	仙剑奇侠传 幻璃镜
 xjqxcqcjjx	仙剑奇侠传前传：酒剑仙
 xjqxcs	仙剑奇侠传三
 xjqxcs	仙剑奇侠传叁
+xjqy	星际乔叶
 xjqy	星降奇缘
 xjqytjywyrrc	小娇妻孕吐禁欲王爷日日宠
 xjqyyhlmjsqs	小娇妻眼一红冷面教授轻声
@@ -4102,6 +4105,7 @@ xlws	修罗武神
 xlws	雪落无声
 xlwsdej	修罗武神 第二季
 xlwt	星落晚棠
+xlwxcdyj	雪落望雪城-第一季
 xlwyc	喜乐无忧传
 xlwyrjshhyh	序列:我一人即是黄昏议会
 xlxbl	寻鹿香巴拉
@@ -4709,6 +4713,7 @@ xnffp	新：逆风翻盘
 xnfm	新女驸马
 xnfsj	玄鸟飞升记
 xnfsrm	许你浮生若梦
+xnfxsbttfpddgql	小奶凤心声被偷听,反派爹爹更强了3
 xnfxsbttfpddgql	小奶凤心声被偷听，反派爹爹更强了
 xnfxsbttfpddgql	小奶凤心声被偷听，反派爹爹更强了2
 xng	小奶狗
@@ -5516,6 +5521,7 @@ xrxsbdyjs	血染雪山堡[电影解说]
 xrxszgqjydd	星若心声:这个千金有点颠
 xrxt	夏日心跳
 xrxtrw	陷入夏天热吻
+xrxtrwdej	陷入夏天热吻第二季
 xrxtrwdyj	陷入夏天热吻第一季
 xrxxbdjsbbfj	昔日心血被夺，今生步步反击
 xrxxsdp	夏日遐想圣诞篇
@@ -5587,6 +5593,7 @@ xs	血书
 xs	血书2026
 xs	血誓
 xs	血誓2024
+xs	血食
 xs	血鲨
 xs	西施
 xs	西施1987
@@ -8132,6 +8139,7 @@ xyd	幸运岛
 xyd	星银岛
 xyd	行医道
 xydbygbhr	谢爷的白月光不好惹
+xydchmst	小鱼的才华美食堂
 xydct	校园大冲突
 xydd	轩辕大帝
 xyddyjs	星银岛[电影解说]
@@ -8315,6 +8323,7 @@ xyj	西游记1966
 xyj	西游记1986
 xyj	西游记1999
 xyj	西游记2010
+xyj	西游记（2007）
 xyjb	仙眼127集版
 xyjb	悬崖绝壁
 xyjb	西游记86版

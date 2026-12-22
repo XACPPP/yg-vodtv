@@ -809,6 +809,7 @@ mfdzz	墨菲的战争
 mfeg	魔法耳光
 mfenw	梅菲尔女巫
 mfenwdej	梅菲尔女巫第二季
+mfenwdsj	梅菲尔女巫 第三季
 mfenwdyj	梅菲尔女巫第一季
 mfewz	麻烦跟我走
 mfexd	梅费尔行动
@@ -3245,6 +3246,7 @@ mmdlx	明明动了心
 mmdlxxswnnrwdwrxnp	麦麦大佬修仙三万年,你让我当万人嫌女配
 mmdmjqy	蒙萌的梦境奇缘
 mmdmyrsbbzl	妹妹的名媛人设绷不住了
+mmdmysmlgqkkw	魅魔的命也是命,老公请看看我
 mmdne	妈妈的女儿
 mmdnr	秘密的女人
 mmdoxgzdej	秘密的偶像公主第二季
@@ -4358,6 +4360,8 @@ mrdzfrh	冒任督主夫人后
 mrdzx	美容的真相
 mreqyxx	美人恩情英雄血
 mrfcz	末日复仇者
+mrfgdyj	美人疯骨第一季
+mrfghmzmtqxl	美人疯骨:侯门主母她清醒了
 mrfgjjs	墨染凤冠烬江山
 mrfgzqmzmrbq	美人疯骨之权谋主母惹不起
 mrfgzyfdd	美人疯骨之一疯到底
@@ -4468,6 +4472,7 @@ mrmz	末日迷踪
 mrmzdjddjq	末日迷踪：敌基督的崛起
 mrmzxyd	末日迷踪：下一代
 mrn	美人娘
+mrndycznzzht	末日女帝养成指南2:执掌荒土
 mrnelqm	末日女儿来敲门
 mrnsjbtl	末任女士就拜托了
 mrnw	茫然女王
@@ -5080,6 +5085,7 @@ msqwdyj	谋杀奇闻 第一季
 msqwnzd	猫侍 前往南之岛
 msqx	墨色倾心
 msqxnwxxsdxjc	末世全系女王:谢先生的心尖宠
+msqxnwxxsdxjcdej	末世全系女王:谢先生的心尖宠第二季
 msqy	暮色契约
 msqy	魔术奇缘
 msqynzcfywztj	面试奇遇：女总裁非要我住她家
@@ -6812,6 +6818,7 @@ mzdq	懵仔多情
 mzdqsdzwcsjhs	魔尊爹亲生的崽,我出生即化神
 mzdqy	湄洲岛奇缘
 mzdrdmjttbhr	魔尊大人的满级兔兔不好惹
+mzdrdxst	魔尊大人的心上兔
 mzdrlan	魔尊大人恋爱脑
 mzdrlanzdcxxz	魔尊大人恋爱脑之独宠小香猪
 mzdrlanzdcxxzdej	魔尊大人恋爱脑之独宠小香猪第二季
@@ -7117,6 +7124,8 @@ mzzdan	命中注定爱你
 mzzdasw	命中注定爱上我
 mzzddjb	命中注定（短剧版）
 mzzdshn	命中注定守护你
+mzzdssq	命中注定上上签
+mzzdssqdej	命中注定上上签第二季
 mzzdsyn	命中注定属于你
 mzzdwan	命中注定我爱你
 mzzdwan	命中注定我爱你2008

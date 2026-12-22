@@ -974,6 +974,7 @@ pnyx	盼你有喜
 pnyxtfmwbyzxdzcdwzhzwdzzgh	「凭你也想讨伐魔王？」被勇者小队逐出队伍，只好在王都自在过活
 pnz	叛逆者
 pnz	叛逆者2022
+pnz	叛逆者2026
 pnzffx	陪你逐风飞翔
 pnzgx	跑女战国行
 pnzgzask	陪你走过至暗时刻
@@ -1590,6 +1591,7 @@ pz	破阵
 pz	碰撞
 pz	骗子
 pz	骗子2017
+pzal	偏执暗恋
 pzalqy	偏执暗恋契约
 pzaqhcw	胖子、爱情和错误！
 pzaqhcw	胖子、爱情和错误！2025

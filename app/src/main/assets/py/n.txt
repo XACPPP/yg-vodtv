@@ -123,6 +123,7 @@ nbnzhwcljjtl	女扮男装后，我成了禁军统领
 nbnzhwgllsdt	女扮男装后，我攻略了死对头
 nbnzhyxsdlx	女扮男装后郁先生动了心
 nbnznjzdkjqyldej	女扮男装,农家子的科举青云路第二季
+nbnznjzdkjqyldlj	女扮男装,农家子的科举青云路第六季
 nbnznjzdkjqyldsj	女扮男装,农家子的科举青云路第三季
 nbnznjzdkjqyldsj	女扮男装,农家子的科举青云路第四季
 nbnznjzdkjqyldyj	女扮男装，农家子的科举青云路第一季
@@ -399,6 +400,7 @@ ndgl	女帝归来
 ndglf	女帝：归来赋
 ndglhhsf	女帝攻略黑化兽夫
 ndglsc	女帝攻略手册
+ndgswdg	你的故事我的歌
 ndgw	你的怪物
 ndgx	女帝归乡
 ndhdmzjbl	那朵花的名字叫白兰
@@ -3551,6 +3553,7 @@ nxxybrtyls	逆袭校园:别惹体育老师
 nxxyzmkjxy	逆袭校园:逐梦空姐学院
 nxy	南星引
 nxydbsy	年下影帝别撒野
+nxydchmst	宁小鱼的才华美食堂
 nxydn	那雪忆当年
 nxydtwbdl	逆袭70,冤大头我不当了
 nxygcym	逆香缘古城遗梦

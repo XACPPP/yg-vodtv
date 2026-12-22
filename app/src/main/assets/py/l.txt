@@ -2801,6 +2801,7 @@ ljtcdltmjbd	陆家团宠：大佬她马甲遍地
 ljtcrcszlzmft	灵界团宠日常，三只龙崽萌翻天
 ljtcrcszlzmft	灵界团宠日常，三只龙崽萌翻天2
 ljtcxntmfqc	陆家团宠:小奶团萌翻全城
+ljtcxntmfqcdej	陆家团宠:小奶团萌翻全城第二季
 ljtg	邻家特工
 ljtgdyjs	邻家特工[电影解说]
 ljtldxrqsadj	垃圾桶里的寻人启事AI短剧
@@ -6107,6 +6108,7 @@ lygbcfssggs	老员工被裁反手收购公司
 lygbljdnh	另一个波琳家的女孩
 lygbljdnhdyjs	另一个波琳家的女孩[电影解说]
 lygbntjdjm	另一个贝内特家的姐妹
+lygbntjdjmsdtbp	另一个贝内特家的姐妹：2026圣诞特别篇
 lygd	烈焰国度
 lygddej	烈焰国度第二季
 lygddsj	烈焰国度 第四季
@@ -6669,6 +6671,7 @@ lzglbxsmss	灵主归来：不信神明试试
 lzglqfgzqyl	老祖归来:前夫跪着求原谅
 lzglqzcddsj	老祖归来,全族成帝第三季
 lzglqzcddsj	老祖归来,全族成帝第四季
+lzglqzcddwj	老祖归来,全族成帝第五季
 lzglqzcddyj	老祖归来,全族成帝第一季
 lzglzztm	老祖归来，执掌天命
 lzgmdg	来自光芒的光
@@ -6892,6 +6895,7 @@ lzqzdlxx	来自妻子的录像信
 lzr	笼中人
 lzrh	梨枝入怀
 lzrm	兰舟入梦
+lzrsyblzjyxn	陆总人设又崩了之京夜想你
 lzrtcwpwctxdyx	老丈人太宠我捧我成天下第一婿
 lzrw	#率真如我
 lzryb	龙族日语版
@@ -6934,6 +6938,7 @@ lzswfdtddqwlfl	恋综上我发癫他兜底,全网乐翻了
 lzswhqlsjsbhqw	恋综上，我和清冷设计师爆火全网
 lzswhqlsjsbhqwdej	恋综上,我和清冷设计师爆火全网第二季
 lzswhqlsjsbhqwdsj	恋综上,我和清冷设计师爆火全网第三季
+lzswhqlsjsqwbh	恋综上,我和清冷设计师全网爆火!
 lzsxrld	荔枝树下热烈岛
 lzsxydej	龙战士星源第二季
 lzsxydsj	龙战士星源第三季
@@ -7012,6 +7017,7 @@ lzxdgy	廉政行动2009国语
 lzxdgy	廉政行动2014国语
 lzxdgy	廉政行动2024国语
 lzxdmsfz	刘在锡的民宿法则！
+lzxdxhycs	恋综心动信号已超时
 lzxdyy	廉政行动1998粤语
 lzxdyy	廉政行动2007粤语
 lzxdyy	廉政行动2009粤语
@@ -7083,6 +7089,7 @@ lzyq	浪子燕青
 lzyq	浪子燕青2004
 lzyqg	理智与情感
 lzyqgdyjs	理智与情感[电影解说]
+lzyqlsjswkxndmygsj	恋综遇清冷设计师:我看向你的每一个瞬间
 lzyqn	利兹与青鸟
 lzyqr	楼住有情人
 lzyqr	留住有情人
@@ -7161,6 +7168,7 @@ lzzsdwj	拉字至上第五季
 lzzsdyj	拉字至上第一季
 lzzskjxfjsy	老祖重生开局先废假少爷
 lzzssbxnsfd	龙崽崽三岁半新年送福到
+lzzsxfb	陆总总是想发飙
 lzzszcrwxfs	灵主重生，这次让我先反杀
 lzzt	绿植侦探
 lzztbshlqszbfy	老祖宗她不伺候了＆青丝咒白发缘

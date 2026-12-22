@@ -189,6 +189,7 @@ tbss	特别输送
 tbssblgmkdltcw	糖宝三岁半:六个妹控大佬团宠我
 tbssblgmkggtcwdej	糖宝三岁半:六个妹控哥哥团宠我第二季
 tbssblgmkggtcwdyj	糖宝三岁半：六个妹控哥哥团宠我第一季
+tbssbmkggmpdc	糖宝三岁半:妹控哥哥们排队宠
 tbssfr	她不是少夫人
 tbsw	他不是我
 tbswmm	她不是我妈妈
@@ -385,6 +386,7 @@ tcffxlgh	天赐非凡系列歌会
 tcfgxsm	天才反骨小师妹
 tcfgxsmdej	天才反骨小师妹第二季
 tcfgxsmdsj	天才反骨小师妹第三季
+tcfgxsmdsj	天才反骨小师妹第四季
 tcfj	天才反击
 tcfrsbqc	团宠夫人飒爆全场
 tcfrxxd	团宠夫人凶凶哒
@@ -1163,6 +1165,7 @@ tdyjs	他[电影解说]
 tdyjs	她[电影解说]
 tdyjwdajnychh	甜度预警:我的傲娇男友超好哄
 tdyl	天都异录
+tdyl	她的引力
 tdylds	推动摇篮的手
 tdylds	推动摇篮的手2025
 tdyldsdyjs	推动摇篮的手[电影解说]
@@ -4399,6 +4402,7 @@ tsjstscyktbscb	特搜9警视厅搜査一课特別搜査班
 tsjsymx	逃生:决胜亚马逊
 tsjsymx	逃生：决胜亚马逊
 tsjsymxdej	逃生:决胜亚马逊第二季
+tsjsymxdlj	逃生:决胜亚马逊第六季
 tsjsymxdsj	逃生:决胜亚马逊第三季
 tsjsymxdsj	逃生:决胜亚马逊第四季
 tsjsymxdwj	逃生:决胜亚马逊第五季
@@ -5720,6 +5724,7 @@ txsjyedms	她携世间异能渡末世
 txsl	偷心上流
 txsm	铁血使命
 txsnzclmssgl	退休十年总裁老妈飒爽归来
+txspxgds	2026腾讯视频星光大赏
 txss	天下嵩山
 txss	太行山上
 txss	太行山上2015

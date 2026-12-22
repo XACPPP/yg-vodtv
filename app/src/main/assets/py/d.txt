@@ -3429,6 +3429,7 @@ dlym	蒂拉·耶马
 dlysbjqyj	达利与史巴基奇遇记
 dlysjzqsgl	顶流艺术家之曲神归来
 dlyxc	地雷英雄传
+dlyysjfg	大力音音,十斤反骨
 dlyzdcjd	大力幼崽到处捡爹
 dlyzdcjddej	大力幼崽到处捡爹第二季
 dlyzdcjddsj	大力幼崽到处捡爹第三季
@@ -4574,6 +4575,7 @@ dqzjlxdbj	地球之极·侣行第八季
 dqzjlxdjjsp	地球之极·侣行 第九季 上篇
 dqzjlxdjjsp	地球之极·侣行第九季上篇
 dqzjlxdsj	地球之极·侣行第十季
+dqzjlxdsyj	地球之极·侣行 第十一季
 dqzjmzz	第七子：降魔之战
 dqzke	第七种可能
 dqzmzm	第七座墓志铭
@@ -6401,6 +6403,7 @@ dxhzw	大夏荒州王
 dxj	地心记
 dxjb	地下尖兵
 dxjbglwzxds	大小姐别过来,我只想读书啊
+dxjbhrjdzmwtbjhh	大小姐不好惹,京都竹马为她保驾护航
 dxjbhrjdzmwtbjhh	大小姐不好惹京都竹马为她保驾护航
 dxjbhrlzhnwdx	大小姐不好惹陆总护女无底线
 dxjbpwldydqj	大小姐别怕，我略懂亿点拳脚
@@ -6716,6 +6719,7 @@ dxws	滇西往事
 dxwxr	喋血外星人
 dxwypcw	读心王爷偏宠我
 dxwyy	董小宛粤语
+dxwz	读心仵作
 dxx	独行侠
 dxxb	独行侠1999版
 dxxd	东邪西毒
