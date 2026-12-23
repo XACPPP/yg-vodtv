@@ -529,6 +529,7 @@ aftzqylx	阿凡提之奇缘历险
 afxbj	阿福寻宝记
 afxc	案发现场
 afxc	案发现场2
+afxs	爱逢新生
 afyblxjsj	案发11月：巴黎袭击事件
 afzc	阿飞正传
 afzcdyjs	阿飞正传[电影解说]
@@ -1129,6 +1130,7 @@ amfy	澳门风云2
 amfy	澳门风云3
 amfydyjs	澳门风云2[电影解说]
 amfydyjs	澳门风云[电影解说]
+amfyh	澳门风云会
 amfyyt	阿玛菲艳阳天
 amgn	爱玛姑娘
 amhczftzsysc	阿蛮护储之废太子饲养手册
@@ -1951,6 +1953,7 @@ asl	奥赛罗
 asl	愛獣猟る
 asl	爱上露
 asl	爱闪亮
+asldkyazmzsxh	爱是利多卡因:爱在麻醉失效后
 asldyjs	奥斯陆[电影解说]
 aslff	阿斯兰夫妇
 asljfh	爱似烈酒封喉
@@ -2355,6 +2358,7 @@ ayhscmmb	哎呀好身材 秘密版
 ayhsldgl	哎呀，皇上来打工了
 ayhx	爱，要呼吸
 ayhz	暗夜慌踪
+ayjj	爱意将旧
 ayjl	暗夜戒律
 ayjmrygmdrz	阿姨家美容院关门的日子
 ayjn	爱也艰难

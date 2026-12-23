@@ -1282,6 +1282,7 @@ ptg	骗徒港
 ptgjsqtgjeqnecgjdmmnxhm	普通攻击是全体攻击而且能二次攻击的妈妈你喜欢吗？
 ptgjswnwxdjgjl	普通弓箭手?我能无限叠加攻击力
 ptgjswnwxdjgjldej	普通弓箭手?我能无限叠加攻击力第二季
+ptgjswnwxdjgjldlj	普通弓箭手?我能无限叠加攻击力第六季
 ptgjswnwxdjgjldsj	普通弓箭手?我能无限叠加攻击力第四季
 ptgjswnwxdjgjldsj	普通弓箭手？我能无限叠加攻击力第三季
 ptgs	拍拖故事
@@ -1622,6 +1623,7 @@ pzdtw	痞子大逃亡
 pzdtylpdw	偏执的他与落魄的我
 pzdtylpdwdtmh	偏执的他与落魄的我 动态漫画
 pzdxgy	痞子殿下国语
+pzdxjfrxpl	裴总的心尖夫人想跑路
 pzdxyy	痞子殿下粤语
 pzdy	瓶装地狱
 pzdyjs	破战[电影解说]
@@ -1666,6 +1668,7 @@ pzms	迫在眉梢
 pzmsdyjs	迫在眉梢[电影解说]
 pznclamt	裴总难缠，恋爱免谈
 pzncodbt	裴总难缠:狗都不谈
+pznctzzbf	裴总难缠,她专治不服
 pzndsbbbyjw	裴总，您的四宝保镖已就位
 pznfrypjl	裴总，你夫人又破局了
 pznpdxy	披着娘皮的蜥蜴

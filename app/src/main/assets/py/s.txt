@@ -3188,6 +3188,7 @@ shqz	神画奇踪
 shqzsfp	闪婚妻子是富婆
 shqzssjsf	闪婚妻子是世界首富
 shr	生化人
+shrhlyszwzmdzel	说好人狐联姻摄政王怎么动真格了
 shrhqqbjhdyj	山海入画:青丘不见狐(第一季)
 shrj	韶华若锦
 shrljttgfbh	闪婚热恋纪太太过分彪悍
@@ -3485,6 +3486,7 @@ shyspxs	闪婚遇上裴先生2
 shyspxs	闪婚遇上裴先生2026
 shyspxsmjdl	闪婚遇上裴先生，马甲掉了
 shyspxsmjdldej	闪婚遇上裴先生,马甲掉了第二季
+shystalwdn	闪婚医生他暗恋我多年
 shyswzrjx	山海异兽：我自人间行
 shyszxs	闪婚遇上周先生
 shytnhf	烧火丫头闹侯府
@@ -6166,6 +6168,7 @@ snacqzyd	神女爱财,取之有道
 snah	少年阿虎
 snaljjdlrbzcs	十年暗恋！骄矜大佬忍不住出手
 snals	少年安乐死
+snamdmmrj	少年阿莫的秘密日记
 snaq	剩女爱情
 snaqbglyzjfd	四年感情,败给了一张缴费单
 snasjj	少女爱上姐姐
@@ -10281,6 +10284,7 @@ snxbqxycwjr	少女型兵器想要成为家人
 snxf	三女休夫
 snxfdzl	谁念西风独自凉
 snxfkmmnnlt	神女下凡,苦命美男哪里逃
+snxfkmmnnltdej	神女下凡,苦命美男哪里逃第二季
 snxhm	少年嘻哈梦
 snxhqhycjszs	十年血汗钱，换一场及时止损
 snxjjlgbwwdxg	圣女下界：捡了个布娃娃当相公
@@ -12047,6 +12051,7 @@ ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第27季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第29季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第30季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第32季
+ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的?之无灵证道第35季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的之无灵证道第33季
 ssmlgbnxxdzwlzddj	谁说没灵根不能修仙的之无灵证道第34季
 ssmlgbnxxdzwlzddjj	谁说没灵根不能修仙的？之无灵证道第九季
@@ -12075,6 +12080,7 @@ ssmq	塞上迷情
 ssmq	生死迷情
 ssmqdxcpx	婶婶面前的羞耻排泄
 ssmrqxzc	兽世末日,裙下之臣
+ssmsjtwybpfh	丧尸末世:今天我又被迫复活
 ssmsjw	深山民宿见闻
 ssmsl	十三密杀令
 ssmslgy	十三密杀令国语
@@ -12134,6 +12140,7 @@ ssnnrbt	岁岁年年人不同
 ssnnssh	岁岁年年柿柿红
 ssnntmm	瘦身男女甜蜜蜜
 ssnnyjtg	岁岁年年，与君同归
+ssnp	兽世女配
 ssnpjtczdwsghr	三十年骗局，他才知道我是个狠人
 ssnr	时时难忍
 ssntmsjsynqtxdyj	双生逆|天萌兽:绝世妖|女倾天下第一季
@@ -12897,6 +12904,7 @@ stdhsrzz	斯通的活死人之战
 stdjkwrhcjswnz	速通短剧,看我如何成就爽文男主
 stdlxm	石头的龙虾梦
 stdmscs	食堂大妈是厨神
+stdpjpxzj	三体短篇集：平行之境
 stdrj	神探狄仁杰
 stdrj	神探狄仁杰1
 stdrj	神探狄仁杰2
@@ -15538,6 +15546,7 @@ szfryzzqpll	宋总，夫人又在攒钱跑路了
 szfsg	三载浮生归
 szftbsljhd	世子妃她不是来结婚的
 szftgdhll	世子妃她高调和离了
+szftkzdphqf	世子妃她靠种地盘活全府
 szftmhxh	世子妃她面厚心黑
 szftmtdxhl	世子妃她每天都想和离
 szftzxgq	世子妃她只想搞钱

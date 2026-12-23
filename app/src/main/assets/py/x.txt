@@ -397,6 +397,7 @@ xbqdfb	小白旗的风波
 xbqjglmjdlyd	新版：千金归来马甲掉了一地
 xbql	新版：麒麟
 xbqlcy	新版：潜龙出渊
+xbqlndcfpldyjr	相伴七零年代,乘风破浪的一家人
 xbqlyf	新版：拳力以赴
 xbqnzy	新版：七年之痒
 xbqtyy	新包青天粤语1995
@@ -1016,12 +1017,14 @@ xdbqayqrcxf	心动不请爱意悄然闯心房
 xdbs	新大白鲨
 xdbsqsrx	修的不是桥是人心
 xdby	祥赌必赢
+xdbygk	心动不宜公开
 xdbzyk	心动不止一刻
 xdclmlbpaks	心动从冷面老板偏爱开始
 xdcq	喜蛋传奇
 xdctt	兄弟出头天
 xdcttdyjs	兄弟出头天[电影解说]
 xdcty	兄弟闯天涯
+xdcwlks	心动从乌龙开始
 xdcx	兄弟车行
 xdcy	弦断承英
 xdd	小叮当
@@ -1922,6 +1925,7 @@ xfyw	宪法与我
 xfywdqkwshmzma	新妇要我当妾，可我是侯门主母啊
 xfywh	消防员舞会
 xfyylq	像风一样离去
+xfyyzy	像风一样自由
 xfyzcadj	相逢一盏茶AI短剧
 xfyzsjcbz	新·福音战士剧场版：终
 xfyzsjcbzdyjs	新·福音战士剧场版：终[电影解说]
@@ -2888,6 +2892,7 @@ xhzfs	邂逅在釜山
 xhzgg	新还珠格格(2011)
 xhzgzjydx	玄幻这个主角有点邪
 xhzhdgc	信号：最后的高潮
+xhzhwmdzzptr	新婚之后,我们都在装普通人
 xhzjh	想好再结婚
 xhzjxs	喜欢这件小事
 xhzk	星合之空
@@ -3120,6 +3125,7 @@ xjj	心竞技
 xjjdhd	小姐姐的花店
 xjjfy	血溅金粉狱
 xjjjbrzhgdtycq	星际机甲:病弱指挥官单挑一穿七
+xjjjbrzhgdtycqdej	星际机甲:病弱指挥官单挑一穿七第二季
 xjjjbrzhgslbxzs	星际机甲,病弱指挥官是六边形战士
 xjjjbrzhgslbxzsadj	星际机甲,病弱指挥官是六边形战士Ai短剧
 xjjjgy	学警狙击国语
@@ -3297,6 +3303,7 @@ xjnfm	想见你父母
 xjnfsdlj	仙界女符师第六季
 xjnfsdqj	仙界女符师第七季
 xjnfsdsj	仙界女符师第三季
+xjnfsdsj	仙界女符师第十季
 xjnfsdsj	仙界女符师第四季
 xjnfsdwj	仙界女符师第五季
 xjnfsqylanwwyxxx	仙界女符师：全员恋爱脑，唯我一心修仙
@@ -3725,6 +3732,7 @@ xlcgq	星落晨光起
 xlchcly	乡里彩虹城里雨
 xlcj	星落尘间
 xlcj	雪落辞君
+xlck	心律辞空
 xlclz	心理测量者2
 xlclzdej	心理测量者第二季
 xlclzdsj	心理测量者第三季
@@ -4947,6 +4955,7 @@ xphrjdyjs	小屁孩日记2[电影解说]
 xphrjdyjs	小屁孩日记[电影解说]
 xphrjldlkgz	小屁孩日记：罗德里克规则
 xphrjsdjdbz	小屁孩日记：圣诞节大暴走
+xphygnzm	小炮灰有个女主梦
 xpja	新攀旧爱
 xpjbzy	新：破镜不重圆
 xpjdj	小皮匠登基
@@ -5175,6 +5184,7 @@ xqhwclhczkyq	休妻后，我成了皇城最狂鹰犬
 xqhyn	心情好又暖
 xqj	寻妻记
 xqj	寻秦记
+xqj	绣球结
 xqj	辛弃疾1162
 xqjbq	相亲就变强
 xqjbqwwxtk	相亲就变强，我为系统狂
@@ -6565,6 +6575,7 @@ xtaf	侠探高飞
 xtax	小偷阿星
 xtaxdyjs	小偷阿星[电影解说]
 xtbccedywbfqlsjz	系统绑错穿二代,一吻逼疯清冷世家子!
+xtbccedywbfqlsjzd	系统绑错穿二代,一吻逼疯清冷世家子弟
 xtbclwmzdndadj	系统别催了,我忙着当女帝AI短剧
 xtbcrwclwjtc	系统绑错人,我成了万界团宠
 xtbdfxr	仙途不渡负心人
@@ -7881,6 +7892,7 @@ xxwystdsj	新夏威夷神探第三季
 xxwystdsj	新夏威夷神探第四季
 xxwystdwj	新夏威夷神探第五季
 xxwystdyj	新夏威夷神探 第一季
+xxwywxxlsj	修仙:我有无限修炼时间
 xxwzs	西线无战事
 xxwzs	西线无战事1979
 xxwzsdyjs	西线无战事[电影解说]
@@ -7913,6 +7925,7 @@ xxxqw	血腥星期五
 xxxrwsry	欣欣向荣万事如意
 xxxszy	吸血修士之夜
 xxxtwjgygtqlla	修仙系统！我竟跟妖怪谈起了恋爱
+xxxwyybdrayd	修仙,修为永远比敌人高一点
 xxxxfeywejdd	乡下小媳妇儿，养娃儿进大队
 xxxxxxg	嘻嘻嘻嘻吸血鬼
 xxxy	小小心愿
@@ -8429,6 +8442,7 @@ xylm	需要浪漫
 xylm	需要浪漫2012
 xylm	需要浪漫3
 xylnwjclndjf	瞎眼两年我竟成了女帝继父
+xylnyjjxyblnd	乡野灵娘:一觉觉醒于八零年代
 xylqddxc	向月亮祈祷的小丑
 xylqfy	校园篮球风云
 xyltc	行运两条虫
@@ -8786,6 +8800,7 @@ xyxyxfg	乡野逍遥小富贵
 xyxyzyt	心语星愿之羊驼
 xyxyzza	星语心愿之再爱
 xyxz	侠影仙踪
+xyxz	向野寻珠
 xyxz	幸运小子
 xyxz	戏院凶座
 xyy	心要野

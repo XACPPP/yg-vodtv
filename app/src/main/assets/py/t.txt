@@ -916,6 +916,7 @@ tdhmwdxc	她的豪门，我的刑场
 tdhq	天地豪情
 tdhqgy	天地豪情国语
 tdhqyy	天地豪情粤语
+tdhxqyj	他的欢喜俏冤家
 tdhxsyd	他的呼吸声已读
 tdhy	Ta的谎言
 tdhy	她的回忆
@@ -2017,6 +2018,7 @@ thy	汤河浴
 thybasn	退后一步，爱上你
 thycfqj	贪欢一场负千金
 thyd	桃华月惮
+thydlxstxdl	逃婚遇到陆先生,他心动了
 thygf	铁汉与寡妇
 thygt	桃花源怪谈
 thyj	头号赢家
@@ -2602,6 +2604,7 @@ tjwpxswssqzttjb	听见物品心声,我撕碎全职太太剧本
 tjwqwclwmzqks	替嫁危情：我成了我妈最强靠山
 tjwsxscw	2024天津卫视相声春晚
 tjwsxscw	天津卫视相声春晚 2022
+tjwtxdatwjtzxs	他叫我同学的那天,我叫他周先生
 tjww	15天就玩完
 tjwwssnqjgywpadej	听见万物碎碎念,全家给予我偏爱第二季
 tjwxshtwrlx	听见我心声后他温柔沦陷
@@ -3729,6 +3732,7 @@ tplsdyjs	太平轮(上)[电影解说]
 tplwbssjsf	摊牌了我爸是世界首富
 tplwbswj	摊牌了，我不是玩家哦
 tplwcsdxj	摊牌了，我才是大小姐
+tplwcsfswhq	摊牌了,我才是傅少未婚妻
 tplwcssf	摊牌了，我才是首富
 tplwdayyxdl	摊牌了,我的男友隐形大佬
 tplwdbbsmjdl	摊牌了，我的保镖是满级大佬
@@ -4158,6 +4162,7 @@ tsasnyy	童时爱上你粤语
 tsaws	听说爱无声
 tsaxphj	替身丐婿陪回家
 tsay	吞噬暗夜
+tsayzw	她是暗夜之王
 tsb	特殊安保
 tsba	贴身保安
 tsbajsjsws	贴身保安竟是绝世武神
@@ -4204,6 +4209,7 @@ tscq	天师传奇
 tscq	泰山传奇
 tscq	泰森传奇
 tscqlft	替身传奇乐翻天
+tscs	太岁出山
 tscs	她是厨神
 tsctcsyxjydz	透视成团宠，神医小姐有点拽
 tscwjjthshm	替身成我，姐姐她横扫豪门
@@ -4442,6 +4448,7 @@ tslbj	特斯拉笔记
 tsldcr	她是龙的传人
 tsldyjs	他是龙[电影解说]
 tsldyjs	她死了[电影解说]
+tslfrlzsh	她是龙:夫人来自深海
 tslg	替身老公
 tslgtbgl	替身老公，他不干了
 tslm	天书黎明
@@ -4522,6 +4529,7 @@ tsry	替身荣耀
 tsrzgdhjywymd	透视：人在古代黄金一挖一麻袋
 tsrztslldyj	特殊日子 特殊料理第一季
 tss	他是谁
+tss	她是谁
 tss	甜丝丝
 tssbz	天生失败者
 tsscbyy	天生食材必有用
@@ -5045,9 +5053,11 @@ ttn	天堂鸟
 ttnd	逃逃年代
 ttndbsjd	太太，你的包是假的
 ttndhnpnxcnz	听太奶的话，女配逆袭成女主
+ttndlmjxl	她体内的龙脉觉醒了
 ttnehjl	饕餮女儿回家啦
 ttnexshnwnzqjc	偷听女儿心声后，虐文女主全家宠
 ttnexshwcrsyj	偷听女儿心声后我成人生赢家
+ttnjxnmaqbqw	堂堂女剑仙,你们敢瞧不起我
 ttnkh	泰坦尼克号
 ttnkhdyjs	泰坦尼克号[电影解说]
 ttnkhjadyjs	泰坦尼克号：结案[电影解说]
@@ -5090,6 +5100,7 @@ ttsy	通天书院
 ttsywzdstsh	饕餮盛宴:我在都市吞山海
 ttsywzdstshdej	饕餮盛宴:我在都市吞山海第二季
 ttsz	藤田嗣治
+ttszttpcyty	堂堂神尊,天天碰瓷一条鱼
 ttt	通天塔
 ttt	通天塔2006
 tttbzldej	太太她不装了第二季
@@ -5241,6 +5252,7 @@ ttzt	通天之塔
 ttzw	天堂之吻
 ttzw	天堂之吻2011
 ttzy	逃脱者也
+ttzy	通天之眼
 ttzylxksgj	偷偷在月亮心口撒个娇
 ttzzbpqgzfzztw	饕餮崽崽被抛弃，公主府追着投喂
 ttzzdyjs	图腾诅咒[电影解说]
@@ -6013,6 +6025,7 @@ tydzxsjwddej	天医岛主,下山即无敌第二季
 tyemwjldacwlzp	糖衣噩梦：我经历的那场网络诈骗
 tyf	团圆饭
 tyf	太阳帆
+tyf	棠砚赋
 tyfcj	天鹰复仇记
 tyfcwcx	他以焚春吻长夏
 tyff	天涯芬芳

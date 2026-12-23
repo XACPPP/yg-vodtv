@@ -359,6 +359,7 @@ mcrls	萌宠入殓师
 mcrlsdyjs	萌宠入殓师[电影解说]
 mcs	觅潮生
 mcshr	萌宠守护人
+mcssqscsggksbq	迷城宿舍求生:从刷广告开始变强
 mcsy	面朝上游
 mctgd	萌宠特工队
 mcttwxszhdlnd	满朝偷听我心声,只好登临女帝
@@ -2731,6 +2732,7 @@ mlgj	美丽高解
 mlgjdyjs	猛龙过江[电影解说]
 mlgjlzhd	猛龙过江2：龙争虎斗
 mlgjmlgjdyjs	猛龙过江 猛龍過江[电影解说]
+mlgjnedzq	猛龙过江:男儿当自强
 mlgjxjdyjs	玛丽公爵小姐[电影解说]
 mlgjxyy	美丽高解像粤语
 mlgjzzszt	猛龙过江3之只手遮天
@@ -4083,6 +4085,7 @@ mpwd	冒牌卧底
 mpwf	冒牌王妃
 mpwfwyqdcj	明判为妃：王爷请多赐教
 mpxj	冒牌小姐
+mpxnwcssjexj	冒牌新娘,我才是沈家二小姐
 mpyc	冒牌院长
 mpyjq	冒牌一家亲
 mpylj	冒牌音乐剧
@@ -4516,6 +4519,7 @@ mrsjnfw	名人送妓女服务
 mrskt	360秒人生课堂
 mrsl	末日杀戮
 mrsljxkdyjs	没人杀了杰西卡[电影解说]
+mrsqbwgcdxdej	每日刷情报,我苟成帝仙第二季
 mrss	末日杀神
 mrssdyjs	末日杀手[电影解说]
 mrssqscsggksbq	末日宿舍求生从刷广告开始变强2
@@ -6562,6 +6566,7 @@ myss	魔翼杀手2
 myss	魔翼杀手4
 myss	魔翼杀手5
 myss	麻衣神算
+myssqscsggksbq	谜域宿舍求生:从刷广告开始变强
 mystzhl	猫眼神探之红莲
 myswt	民以食为天
 myswwklsnmt	每月三万，我啃了四年馒头

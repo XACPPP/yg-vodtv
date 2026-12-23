@@ -330,6 +330,7 @@ lbdcjtjyfdwj	联邦调查局：通缉要犯第五季
 lbdcjtjyfdyj	联邦调查局：通缉要犯第一季
 lbdcs	鲁班的传说
 lbdcszl	老爸的朝圣之旅
+lbddxdxd	离不掉的心动限定
 lbdfn	罗斌的烦恼
 lbdgs	柳堡的故事
 lbdgsdyjs	柳堡的故事[电影解说]
@@ -1520,6 +1521,7 @@ lgdbjs	立功·东北旧事
 lgdbyg	老公的白月光
 lgdbyghgwlybhlhxy	老公的白月光回国我连夜备好离婚协议
 lgdct	老公的春天
+lgdcwdsfpgl	冷宫当差,我的身份曝光了
 lgdderercaw	老公的第二人格如此爱我
 lgddy	乐高大电影
 lgddydyjs	乐高大电影[电影解说]
@@ -3219,6 +3221,7 @@ llldmxydsj	啦啦啦德玛西亚第三季
 llldmxydyj	啦啦啦德玛西亚第一季
 lllgbzlzdnsycdl	流浪老公别装了，知道你是隐藏大佬
 llll	澜陵缭乱
+llllzdplbdld	乐乐来啦之调皮乐宝大佬爹
 llllzdplbdldadj	乐乐来啦之调皮乐宝大佬爹AI短剧
 llls	老练律师
 lllsdej	老练律师第二季
@@ -3997,6 +4000,7 @@ lpnejshmfr	落魄女儿竟是豪门夫人
 lpneqshwzsbl	老婆女儿去世后我重生八零
 lpnrxhggdxssk	离谱你让小孩哥给大学生上课
 lpntawl	老婆你太爱我了
+lpnxbkcw	老婆,你先别开除我
 lpny	老派男友
 lpnyjsqj	落魄女佣竟是千金
 lppldccjfsw	老婆陪领导出差，甲方是我
@@ -4168,6 +4172,7 @@ lqlhqcys	龙泉路237号青春轶事
 lqljqqys	恋起两界情牵一生
 lqlln	炼气练了3000年
 lqllsqn	炼气练了三千年
+lqllsqn	炼气练了三千年2
 lqlx	灵犬莱西
 lqlxj	狼犬历险记
 lqlzwrxdgpbq	另起炉灶，我让兄弟高攀不起
@@ -4629,6 +4634,7 @@ lsfr	罗莎夫人
 lsfrdzxsl	陆少夫人带崽下山了
 lsfrlznc	陆少夫人来自农村
 lsfrmjyrdl	厉少：夫人马甲又叒掉了
+lsfrxsyxll	陆少,夫人心声又泄露了
 lsfskdsj	律师菲斯克第三季
 lsfsl	乐士浮生录
 lsfwmsndyczn	乱世封王末世女帝养成指南
@@ -4983,6 +4989,7 @@ lsslc	立食师列传
 lsslkn	老师！是裂口女！
 lssm	老鼠爱上猫
 lssmdyjs	老鼠爱上猫[电影解说]
+lssndzs	乱世神女渡众生
 lssq	蓝色时期
 lssq	蓝色时期2024
 lsssl	蓝色生死恋
@@ -5267,6 +5274,7 @@ ltqyjdtxjznj	龙腾七曜:姐弟同心决战南境
 ltqyyy	龙潭群英粤语
 ltqzwyqxddxsr	论坛求助我要撬兄弟的心上人
 ltr	柳条人
+ltrh	揽棠入怀
 ltrs	灵通人士
 lts	利特斯
 lts	浪淘沙
@@ -5487,6 +5495,7 @@ lwsy	老无所依
 lwsydj	老无所依短剧
 lwsydyjs	老无所依[电影解说]
 lwsywbq	老无所依我不屈
+lwsz	龙王圣主
 lwt	利维坦
 lwtdyjs	利维坦 Левиафан[电影解说]
 lwthzj	利维坦号战记
@@ -5797,6 +5806,7 @@ lxsd	恋性世代
 lxsd	龙兄鼠弟
 lxsd	龙兄鼠弟1993
 lxsdalcz	陆先生的暗恋成真
+lxsdayac	陆先生的爱意难藏
 lxsddjb	龙兄鼠弟 短剧版
 lxsdgs	旅行社的故事
 lxsdgy	龙兄鼠弟国语
@@ -5820,6 +5830,7 @@ lxsj	粮心似锦
 lxsjg	老橡树酒馆
 lxsjtbwpxlm	陆先生今天被我骗心了吗
 lxslgzb	陆先生,领个证吧
+lxsmtdxgx	陆先生每天都想官宣
 lxsn	离乡十年
 lxsncnbcwrl	两心深溺，沉溺彼此温柔里
 lxsndbbhz	冷先生你的保镖好拽
@@ -6891,6 +6902,7 @@ lzqsl	量子启示录
 lzqsywhfddcxerdyj	领证前失约,未婚夫弟弟趁虚而入第一季
 lzqwgsyjcf	冷灶起微光，手艺见春风
 lzqwqwjlglc	恋综：全网求我家老公量产
+lzqxyf	笼中雀,向阳飞
 lzqy	临终千言
 lzqy	恋综奇缘
 lzqy	林中奇遇

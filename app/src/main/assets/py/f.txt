@@ -201,6 +201,7 @@ fcddyjs	复仇岛[电影解说]
 fcdh	浮城大亨
 fcdhdyjs	浮城大亨[电影解说]
 fcdhy	复仇的火焰
+fcdj	复仇大计
 fcdj	非常代价
 fcdjd	非常电竞队
 fcdldej	风城大佬第二季
@@ -634,6 +635,7 @@ fdbxd	奋斗吧兄弟
 fdbzb	奋斗吧主播
 fdcjl	非对称较量
 fdcjxdgasnqqjd	废丹成就仙帝：高傲圣女乞求金丹
+fdcty	风定池台月
 fddbwzhcylswzqb	饭店倒闭，我在后厨养了三万重骑兵
 fddbwzhcylswzqbdej	饭店倒闭，我在后厨养了三万重骑兵第二季
 fddbygsefsl	疯帝的白月光死而复生了
@@ -1673,6 +1675,7 @@ fk	房客
 fkaq	疯狂爱情
 fkasn	疯狂爱上你
 fkazdmwg	疯狂AI之夺命外挂
+fkbgs	疯狂办公室
 fkbj	疯狂绑架
 fkbs	疯狂八三
 fkbxd	反恐怖行动
@@ -2413,6 +2416,7 @@ fndts	愤怒的天使
 fndx	愤怒的心
 fndxg	愤怒的西瓜
 fndxh	愤怒的小孩
+fndxn	愤怒的小鸟3
 fndxndyjs	愤怒的小鸟2[电影解说]
 fndxndyjs	愤怒的小鸟[电影解说]
 fndxnxrfkdej	愤怒的小鸟：夏日疯狂第二季
@@ -3181,6 +3185,7 @@ frxxwkxsmnxtdsj	凡人修仙:我靠小树苗逆仙途第四季
 frxxwkxsmnxtdwj	凡人修仙:我靠小树苗逆仙途第五季
 frxxwlgynddl	凡人修仙,无灵根也能当大佬
 frxxwlgynddldej	凡人修仙,无灵根也能当大佬第二季
+frxxwnhfwl	凡人修仙,我能化凡为灵
 frxxwxmjyygyy	凡人修仙：我，血魔极阴，又苟又阴
 frxxwxmjyzdfx	凡人修仙，我血魔极阴正的发邪
 frxxzsksqc	凡人修仙之时空神前传
@@ -3250,8 +3255,10 @@ frzdyjs	芙蓉镇[电影解说]
 frzggsyzckbz	夫人只顾搞事业，总裁靠边站
 frznldacdzml	夫人灾年来的，爱吃点怎么了
 frzsjjzcl	夫人在上将军知错了
+frzsqyrj	凡人之上,启运人间
 frzssszcl	夫人在上，少帅知错了
 frztdd	锋刃之她的刀
+frztyfzpyc	夫人嘴太野,傅总偏要尝
 frzxbkw	防人之心不可无
 frzxdwtp	夫人总想带娃偷跑
 frzxtdjl	夫人，赘婿他登基了
@@ -4421,6 +4428,7 @@ fypyzsymkzqk	非遗皮影之双垣墨客镇乾坤
 fyq	法与情
 fyq	风雨晴
 fyq	飞燕曲
+fyqbl	风雨清北路
 fyqh	飞跃情海
 fyqjr	疯岳撬佳人
 fyqk	防御全开

@@ -747,6 +747,7 @@ yclsnapdnsfd	英超联赛 南安普顿VS埃弗顿 20241102
 yclsnapdnssdwl	英超联赛 南安普顿VS阿斯顿维拉 20250412
 yclsnapdnssn	英超联赛 南安普顿VS阿森纳 20250525
 yclsndhslnsfd	英超联赛 诺丁汉森林VS埃弗顿 20250412
+yclsndhslnsfd	英超联赛:诺丁汉森林VS埃弗顿20261220
 yclsndhslnsfd	英超联赛：诺丁汉森林VS埃弗顿20251231
 yclsndhslnssdwl	英超联赛 诺丁汉森林VS阿斯顿维拉 20241215
 yclsndhslnssdwl	英超联赛：诺丁汉森林VS阿斯顿维拉20260412
@@ -918,6 +919,7 @@ ycxwz	御赐小仵作
 ycxwz	御赐小仵作2
 ycxy	御车侠影
 ycxyl	异常吸引力
+ycxynfsc	野草向阳,逆风生长
 ycxys	渔村小医神
 ycxzdppe	烟囱小镇的普佩尔
 ycxzdppeyddzl	烟囱小镇的普佩尔 ～约定的钟楼～
@@ -2770,6 +2772,7 @@ yhmxzj	银河冒险战记
 yhmxzjdej	银河冒险战记第二季
 yhmxzjjdp	银河冒险战记 激斗篇
 yhmxzjtdp	银河冒险战记 胎动篇
+yhmy	烟火满院
 yhmzdyjs	运河迷踪[电影解说]
 yhmzssnzhdfc	遗恨：明治十三年最后的复仇
 yhnb	硬汉奶爸
@@ -3466,6 +3469,7 @@ yjrl	越界热恋
 yjrm	引君入梦
 yjrxwry	愿君如星我如月
 yjrz	引君入帐
+yjrzjhfz	一家人走进坏房子
 yjrzm	以家人之名
 yjrzmdjb	以家人之名 短剧版
 yjs	眼镜蛇
@@ -3580,6 +3584,7 @@ yjxf	遇见幸福
 yjxfds	一件幸福的事
 yjxfdsdyjs	一件幸福的事[电影解说]
 yjxff	郁金香芳芳
+yjxh	余烬星火
 yjxh	异界信号
 yjxhd	一剑星河渡
 yjxhdcdsdsmksdej	一剑星河渡，从当沙雕师妹开始第二季
@@ -3948,6 +3953,7 @@ yldj	娱乐大家
 yldj	娱乐大家2
 yldj	娱乐大家4
 yldj	英伦对决
+yldj	阎罗帝君
 yldjdb	娛樂大家10點半
 yldjdyjs	英伦对决[电影解说]
 yldk	一路癫狂
@@ -4428,6 +4434,7 @@ ylxclxz	月落星沉两心知
 ylxdd	一路响叮当
 ylxdx	月亮先动心
 ylxdxmyj	原来心动蓄谋已久
+ylxdyhx	原来心动有回响
 ylxdyjs	夜来香[电影解说]
 ylxf	游龙戏凤
 ylxf	游龙戏凤1957
@@ -4833,6 +4840,7 @@ ymk	游牧客
 ymkrstssyam	与马克·容森探索声音奥秘
 ymkyj	亚马尻一家
 yml	妖猫录
+ymla	喻谋恋爱
 ymlc	隐秘列传
 ymlgjwkxhjls	一门连古今，我靠悬壶济乱世
 ymlhh	饮马流花河
@@ -5173,6 +5181,7 @@ ynfly	养女非良玉
 ynfswkllhsl	渔女翻身：我靠龙鳞获神力
 ynfx	与你飞翔
 ynfx	予你繁星
+ynfxkzpxcx	一念凤兮:靠嘴炮修成仙
 ynfyng	燕南飞，燕难归
 yngcgbsgfys	一念归程:告别深宫赴余生
 yngcjfrtysmj	医女古穿今，夫人她医术满级
@@ -6832,6 +6841,7 @@ ysyjcxs	夜市遇见陈先生
 ysyjr	缘是一家人
 ysyjyjtgy	又是冤家又聚头国语
 ysyjyjtyy	又是冤家又聚头粤语
+ysylgzxcl	与失忆老公再续初恋
 ysyls	夜色亦阑珊
 ysylsd	2024影视音乐盛典
 ysyly	云深有龙吟
@@ -6860,6 +6870,7 @@ ysynsxy	又是一年升学宴
 ysynyshx	余生有你一世欢喜
 ysynzqy	又是一年中秋夜
 ysyoysst	一世怨偶一世殊途
+ysyq	余生有窃
 ysys	一生一世2014
 ysys	一生一世2023
 ysys	一生一世（2021）
@@ -7463,6 +7474,7 @@ ywglnzxngf	要亡国了那朕先纳个妃
 ywgs	欲望故事
 ywgt	疑雾公堂
 ywgwcywsdfdjt	阎王给我撑腰，我是地府大姐头
+ywgwr	以微光为刃
 ywhd	诱吻蝴蝶
 ywhdlmcdyjs	尤物：海蒂·拉玛传[电影解说]
 ywhfjrx	一碗盒饭见人心
@@ -7479,6 +7491,7 @@ ywhnjwybsbx	要我和你交往也不是不行
 ywhsj	鸢尾花事件
 ywhtlgj	一碗馄饨立规矩
 ywhxhztcaj	一吻唤醒霍总他超傲娇
+ywhyqlxs	鸢尾花与清冷先生
 ywhyxmzypzzc	一碗红油小面，治愈偏执总裁
 ywhzn	鸢尾花之怒
 ywj	夜无疆
@@ -7917,6 +7930,7 @@ yxdw	夜行动物
 yxdwdyjs	夜行动物[电影解说]
 yxdwj	药香渡我君
 yxdwy	一刑的乌鸦
+yxdwyzhysqs	医心渡妄一纸婚约锁情深
 yxdx	夜巡毒枭
 yxdx	英雄喋血
 yxdydej	一弦定音！第二季
@@ -8536,6 +8550,7 @@ yyccx	悠悠寸草心2
 yyccxdjb	悠悠寸草心 短剧版
 yycdej	云瑶传第二季
 yycdlj	云瑶传第六季
+yycdqj	云瑶传第七季
 yycdqz	野营村的妻子
 yycdsj	云瑶传第三季
 yycdsj	云瑶传第四季
