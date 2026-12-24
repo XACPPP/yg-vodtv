@@ -2046,6 +2046,7 @@ hhg	红海龟
 hhgdxjlngpw	洪荒：功德小金龙，你敢碰我
 hhgdyjs	红河谷[电影解说]
 hhgl	皇后归来
+hhglwclhsnw	黑海归来:我成了海上女王
 hhgm	花花尕妹
 hhgq	缓缓归期
 hhgrz	好好过日子
@@ -3939,6 +3940,7 @@ hmfy	黑幕风云
 hmfy	黑幕风云2024
 hmfyl	侯门凤医录
 hmfzxstjxstdj	寒门父子,携手踏锦绣仕途第一季
+hmfzxstjxstdj	寒门父子,携手踏锦绣仕途第二季
 hmg	火玫瑰1992
 hmg	红玫瑰
 hmg	红玫瑰2022
@@ -5224,6 +5226,7 @@ hsfq	还是夫妻
 hsfrthjyzrcdjdej	护嫂夫人逃荒建业，朕如此多娇第二季
 hsfs	好事发生
 hsfsdyjs	幻世浮生[电影解说]
+hsftycxzcbscdg	海神附体:渔村小子称霸水产帝国
 hsfx	婚色焚心
 hsfy	华氏风云
 hsfywdshjj	沪上风云：我的上海姐姐
@@ -5493,6 +5496,7 @@ hsqsdyjs	护送钱斯[电影解说]
 hsqshsswjsz	海上求生，河神是我金手指
 hsqst	黄色潜水艇
 hsqsw	回首情深误
+hsqswksjycygwg	海上求生:我靠升级养出一个王国
 hsqxesnkjldsx	皇室潜修二十年开局陆地神仙
 hsqy	红色区域
 hsqyj	皇室奇遇记

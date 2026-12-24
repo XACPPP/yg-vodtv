@@ -740,6 +740,7 @@ fdxsndsj	非典型少年第三季
 fdxsndsj	非典型少年第四季
 fdxsndyj	非典型少年第一季
 fdxtyyqxsf	浮灯星糖砚遇浅夏时分
+fdxtyyqxsfdej	浮灯星糖砚遇浅夏时分第二季
 fdyb	分道扬镳
 fdyh	佛都有火
 fdyjfd	飞刀又见飞刀2016
@@ -2457,6 +2458,7 @@ fnnxcyczdej	疯娘逆袭，穿越宠崽！第二季
 fnnxcyczdjj	疯娘逆袭,穿越宠崽!第九季
 fnnxcyczdlj	疯娘逆袭,穿越宠崽!第六季
 fnnxcyczdqj	疯娘逆袭,穿越宠崽!第七季
+fnnxcyczdsj	疯娘逆袭,穿越宠崽!第十季
 fnnxcyczdsj	疯娘逆袭,穿越宠崽!第四季
 fnnxcyczdwj	疯娘逆袭,穿越宠崽!第五季
 fnppq	愤怒乒乓球
@@ -2584,6 +2586,7 @@ fpeztdsshzjbbd	反派儿子他爹是神豪，这剧本不对
 fpfc	废品飞车
 fpfjbhh	反派夫君不黑化
 fpfjbhhdej	反派夫君不黑化第二季
+fpfjbwnndyj	反派夫君被我拿捏第一季
 fpfjdcwxyttfnzdejadj	反派夫君独宠我,星月迢迢赴南州第二季Ai短剧
 fpfjdcwxyttjaz	反派夫君独宠我，星月迢迢寄南州
 fpfjmcsyhddwyjzq	反派夫君每次失忆后都对我一见钟情
@@ -3596,6 +3599,7 @@ fstdyzlwwzlzztx	分水田得野猪岭，我挖紫灵芝震天下
 fstk	粉色天空
 fstnxhbz	分手太难，校花别追
 fsts	风水天师
+fstsdlj	风水天师第六季
 fstsdsj	风水天师第四季
 fstsdwj	风水天师第五季
 fstshhy	风水天师护红颜
@@ -4086,6 +4090,8 @@ fxlxdyrh	风雪里，幸得一人护
 fxlzx	风-心灵之息
 fxm	仿形魔
 fxmbjssbml	福星萌宝竟是神笔马良
+fxmbtgjnqtwlntzd	福星萌宝通古今:娘亲投喂落难太子爹
+fxmbtgjnqtwlntzd	福星萌宝通古今:娘亲投喂落难太子爹2
 fxmbxfc	福星萌宝下凡尘
 fxmmhs	防线-秘密护送
 fxmpgwkzbnxcgw	返乡卖苹果，我靠直播逆袭成果王
@@ -4561,6 +4567,7 @@ fyzhsn	风雨之后是你
 fyzl	飞跃之旅
 fyzm	焚羽重鸣
 fyzmj	伏妖·诛魔镜
+fyzmxsmllzdxxq	发芽宗门小师妹另类整顿修仙圈
 fyzqczgzglks	风云再起，从掌公主归来开始
 fyzqzpxzx	风云再起之破晓追凶
 fyzr	父以子荣
@@ -4963,6 +4970,7 @@ fzxcl	犯罪现场零
 fzxcn	府中小厨娘
 fzxcqlydej	犯罪现场清理员第二季
 fzxcqlydyj	犯罪现场清理员第一季
+fzxcqlysdtj	犯罪现场清理员：2026圣诞特辑
 fzxcsdgcssdyj	犯罪现场：时代广场杀手 第一季
 fzxcsxejdszsj	犯罪现场：赛西尔酒店失踪事件
 fzxd	方舟行动

@@ -1474,6 +1474,7 @@ jewkd	加尔瓦克迪
 jewlqbqwjstz	技能无冷却？抱歉，我即是天灾
 jewsd	加尔维斯顿
 jewsddyjs	加尔维斯顿[电影解说]
+jewwsszglxjdfx	捡个娃娃是少主,高冷仙君动凡心
 jewydfjymkj	捡个王爷当夫君以命开局
 jewydlg	捡个王爷当老公
 jewyhjy	捡个王爷回家养
@@ -2300,6 +2301,7 @@ jhsb	家和是宝
 jhsc	京婚恃宠
 jhsdhy	金黄色的回忆
 jhsdmmrj	交换生的秘密日记
+jhsdsydf	九皇叔的神医毒妃
 jhsenwrzfgdqr	结婚十二年，我让渣夫跪地求饶
 jhseylgyhwffs	结婚三个月，老公要和我分房睡
 jhshdwm	交换生活的我们
@@ -3271,6 +3273,7 @@ jjzdrqr	寂静之地：入侵日
 jjzdrqrdyjs	寂静之地：入侵日[电影解说]
 jjzdrqrygp	寂静之地：入侵日[预告片]
 jjzdsbj	烬九州:第十八季
+jjzdsbjd	烬九州第十八季
 jjzdsej	烬九州:第十二季
 jjzdsej	烬九州第十二季
 jjzdsj	烬九州第十季
@@ -3908,6 +3911,7 @@ jlywcdn	救了一万次的你
 jlywcdndjb	救了一万次的你短剧版
 jlywm	剧里有我们
 jlyxwsjxsjkqdgjj	降临异星我上交新世界开启大国基建
+jlyxwsjxsjkqdgjjdej	降临异星我上交新世界开启大国基建第二季
 jlyy	巨轮2粤语
 jlyy	巨轮粤语
 jlyysjly	加利亚遇上加利亚
@@ -3998,6 +4002,7 @@ jmdcjzmjmz	绝命大藏家之命局迷踪2
 jmdcjzmjmz	绝命大藏家之命局迷踪3
 jmdcjzmjmz	绝命大藏家之命局迷踪4
 jmdcjzmjmz	绝命大藏家之命局迷踪5
+jmdcjzmjmz	绝命大藏家之命局迷踪6
 jmdd	静默地带
 jmddq	静默的底气
 jmdgqb	剑魔独孤求败
@@ -4960,6 +4965,7 @@ jqjdzfjzfjb	假千金带崽发家致富300集版
 jqjdzfjzfkdp	假千金带崽发家致富开店篇
 jqjdzfjzfwjp	假千金带崽发家致富!完结篇
 jqjfschm	假千金翻身成豪门
+jqjfxdylh	假千金返乡赌赢猎户
 jqjgjqbwxstc	假千金诡计，全被我心声捅穿
 jqjgmbm	绝情剑光明不灭
 jqjh	假期惊魂
@@ -6179,6 +6185,7 @@ jstl	绝胜天良
 jstlxshaqkwnzxsayldgb	警视厅零系生活安全科万能咨询室爱与泪的告别
 jstlxshaqkwnzxsdwj	警视厅零系：生活安全科万能咨询室第五季
 jstmyqdk	警视厅麻药取缔课
+jstmyqdkxp	警视厅麻药取缔课 续篇
 jsts	极速天使
 jsts	疾速天使
 jsts	疾速逃生
@@ -7346,6 +7353,7 @@ jxhjtwyydqk	觉醒黄金瞳,我一眼定乾坤
 jxhjyhwylkg	觉醒黄金眼后我一路开挂
 jxhjywntgm	觉醒黄金眼，我逆天改命
 jxhjzthsqk	觉醒后，家主她横扫乾坤
+jxhl	巨星回来
 jxhlzqjtbzl	觉醒后，律政千金她不装了
 jxhmg	见习黑玫瑰
 jxhmgdyjs	见习黑玫瑰[电影解说]
@@ -7781,6 +7789,7 @@ jxzsh	锦绣镇山河
 jxzszaftt	锦绣重生：早安傅太太
 jxzszafttdej	锦绣重生：早安傅太太第二季
 jxzt	金喜澡堂
+jxzw	井下之物
 jxzwsth	觉醒之我是天后
 jxzx	极限之心
 jxzx	锦绣宅心
@@ -8082,6 +8091,7 @@ jyjtfs	禁营：集体附身
 jyjtzxlmdej	季爷今天真香了吗第二季
 jyjtzxlmdsj	季爷今天真香了吗第三季
 jyjtzxlmdsj	季爷今天真香了吗第四季
+jyjtzxlmdwj	季爷今天真香了吗第五季
 jyjtzxlmdyj	季爷今天真香了吗第一季
 jyjwkdylpdbg	经营巨物坑,钓鱼佬排队爆竿
 jyjxcya	家有界限才有爱
@@ -8378,6 +8388,7 @@ jyxld	记忆修理店
 jyxm	烬耀星芒
 jyxmnyszg	饥饿游戏：鸣鸟与蛇之歌
 jyxmtjzpa	烬耀星芒_他极致偏爱
+jyxmtjzpadej	烬耀星芒_他极致偏爱第二季
 jyxmxzdzxc	烬耀星芒,谢总的掌心宠
 jyxmxzdzxcdej	烬耀星芒,谢总的掌心宠第二季
 jyxmysjn	烬耀星芒余生皆暖

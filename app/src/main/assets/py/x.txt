@@ -389,6 +389,7 @@ xbmx	西部明星
 xbnswdy	新版：你是我的眼
 xbnwgl	新版：女王归来
 xbnxdzxhx	性版17：男性的17种性幻想
+xbnyydtdej	学霸女友有点甜第二季
 xbnzcq	新白娘子传奇
 xbpb	西北偏北
 xbpbdyjs	西北偏北[电影解说]
@@ -2425,6 +2426,7 @@ xhctdmm	校合唱团的秘密
 xhcwfwzdwmhhst	校花从无绯闻,直到我们互换身体
 xhcyt	鲜活唱游团
 xhczxz	小孩才做选择
+xhczzfjclgez	新婚才知,丈夫竟藏了个儿子
 xhd	馨海蝶
 xhdcjbbzwjj	校花的超级保镖之无极诀
 xhdcjbbzxsdcl	校花的超级保镖之消失的村落
@@ -2709,6 +2711,7 @@ xhsddj	小和尚大当家
 xhsdl	西红柿顶流
 xhsf	猩红山峰
 xhsfdyjs	猩红山峰[电影解说]
+xhsjddcdyj	玄幻神级大店长第一季
 xhsjgy	雪花神剑国语
 xhsjjywbbc	玄幻：上交机缘，万倍补偿
 xhsjyy	雪花神剑粤语
@@ -6155,6 +6158,8 @@ xsmxl	小市民系列
 xsmxldej	小市民系列第二季
 xsmxpxlmtsfgdqrj	小师妹嬉皮笑脸,满天神佛跪地求饶75集
 xsmxsgzzbxql	小师妹下山，顾总装不下去了
+xsmxsmtmdqwdddej	小师妹下山门,他们都劝我低调第二季
+xsmxstmdqwdd	小师妹下山,他们都劝我低调
 xsmy	虾上蚂蚁
 xsmykj	小师妹有空间
 xsmylqzmdqfldyj	小师妹一来,全宗门都起飞了第一季
@@ -6704,6 +6709,7 @@ xtjlhbsnssasw	系统降临后，冰山女上司爱上我
 xtjp	心跳节拍
 xtjqqydjt	心跳禁区：全员单箭头
 xtjsbszjswdadj	系统加身,本神子就是无敌Ai短剧
+xtjtyczdxzjadj	小铁匠她一锤震动修真界AI短剧
 xtjwzcladj	系统教我追初恋AI短剧
 xtjxd	系统级心动
 xtjxhfcexjhlnx	系统觉醒后，废材二小姐华丽逆袭
@@ -7298,6 +7304,7 @@ xxdlhjygskmcwwazrb	玄学大佬回京：一卦算哭满朝文武AI真人版
 xxdljyqq	玄学大佬惊艳全球
 xxdlkbtjyqq	玄学大佬靠摆摊惊艳全球
 xxdllspzk	玄学大佬恋上偏执狂
+xxdlnnajwkdj	玄学大佬拿捏傲娇纨绔AI短剧
 xxdlqcdl	玄学大佬全城打脸
 xxdlshjl	玄学大佬杀回京了
 xxdltxshwdl	玄学大佬她下山后无敌了
@@ -8194,6 +8201,7 @@ xydsysgl	逍遥都市，医圣归来
 xydts	校园大逃杀
 xydtsghxd	校园大逃杀2：篝火行动
 xydwj	仙眼第五季
+xydwm	向野的我们
 xydwm	幸运的我们
 xydwx	夏夜的微笑
 xydx	幸运的星
@@ -8315,6 +8323,7 @@ xyhafymtdxgx	先孕后爱傅爷每天都想官宣
 xyhc	小姨怀春
 xyhcqzxtsj	谢瑶环传奇之西天胜境
 xyhczjds	西游后传真假大圣
+xyhdldydmzwltfsadj	夕阳红顶流,大爷大妈助我乐坛封神AI短剧
 xyhdz	新樱花大战
 xyhf	雪夜魂飞
 xyhh	蓄意毁婚
@@ -8344,6 +8353,7 @@ xyj	侠隐记
 xyj	新游记
 xyj	星游记
 xyj	西洋镜
+xyj	西游记
 xyj	西游记1966
 xyj	西游记1986
 xyj	西游记1999
@@ -8768,6 +8778,7 @@ xyxldwj	心妍修罗第五季
 xyxlk	幸运星卢克
 xyxm	西域响马
 xyxmb	仙缘小卖部
+xyxmbbsdswkh	乡野小卖部,百兽都是我客户
 xyxmqjd	乡野小萌妻嫁到
 xyxnwsfy	血与性：400年王室风云
 xyxq	血缘寻亲

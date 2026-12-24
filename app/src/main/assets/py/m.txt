@@ -83,6 +83,7 @@ mbdjddspllqrz	萌宝当家爹地死皮赖脸求入赘
 mbdjjh	萌宝当家计划
 mbdkwzxjdzdej	萌宝蛋壳:我在星际当崽第二季
 mbdkwzxjdzdsj	萌宝蛋壳:我在星际当崽第三季
+mbdkwzxjdzdwj	萌宝蛋壳:我在星际当崽第五季
 mbdxtjnbbhr	萌宝读心，天降奶爸不好惹
 mbdyjs	目标[电影解说]
 mbdyjs	魔表[电影解说]
@@ -235,6 +236,7 @@ mbysatmhatxddyjs	梦比优斯奥特曼和奥特兄弟[电影解说]
 mbysatmwcwlfh	梦比优斯奥特曼外传 亡灵复活
 mbyx	麦霸英雄
 mbyzdzz	萌宝幼崽大作战
+mbyzdzzdej	萌宝幼崽大作战第二季
 mbz	墓碑镇
 mbz	目标战
 mbzbrsl	妈，别再崩人设了
@@ -4458,6 +4460,7 @@ mrlq	某日离去
 mrls	盲人律师
 mrlx	明日来讯
 mrlx	末日连线
+mrly	明日乐园
 mrlydtm	美人老矣·动态漫
 mrlysrx	莫让流言伤人心
 mrm	美人谋
@@ -5041,6 +5044,7 @@ msndpcdej	美少女大劈叉第二季
 msndpcdsj	美少女大劈叉第三季
 msndy	蒙上你的眼
 msndyczn	末世女帝养成指南
+msndyczndej	末世女帝养成指南!第二季
 msndyczngztcx	末世女帝养成指南，公主她超凶
 msndycznnpzs	末世女帝养成指南:涅槃重生
 msndycznnxzl	末世女帝养成指南:逆袭之路
@@ -5755,6 +5759,7 @@ mwqygy	美味情缘国语
 mwqyyy	美味情缘粤语
 mwrq	美味人妻
 mwrq	美味人妻2
+mwrqdplbdld	萌娃认亲:调皮乐宝大佬爹
 mws	猫无赦
 mwsd	美味速递
 mwsd	迷雾双刀
@@ -6878,6 +6883,7 @@ mzglsmtdzcc	明知故爱，厉少每天都在吃醋
 mzgltszt	魔尊归来：踏碎诸天
 mzgsj	迷走古山劫
 mzgwbdwghdfqc	妈祖给我报点,我赶海带飞全村
+mzgwbdwghdfqcadj	妈祖给我报点,我赶海带飞全村2AI短剧
 mzgx	明知故陷
 mzgy	梦宅诡影
 mzgydyjs	梦宅诡影[电影解说]

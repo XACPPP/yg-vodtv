@@ -2374,6 +2374,7 @@ djfyl	帝京风云录
 djfz	度假法则
 djg	大脚怪2
 djgcs	大脚怪传说
+djgfdcsdyj	帝级功法当柴烧第一季
 djggf	第九个寡妇
 djgk	地窖怪客
 djgk	电睛怪客
@@ -3402,6 +3403,7 @@ dlwg	地牢围攻
 dlwg	地牢围攻2
 dlwg	地牢围攻3
 dlwkt	歹路无可退
+dlwt	蝶落闻檀
 dlwysczjyxn	大佬喂养手册之京夜想你
 dlx	东栏雪
 dlx	大力象
@@ -3982,6 +3984,7 @@ dngjjfsfbcf	嫡女归京，娇夫首辅被宠疯
 dngjjfsfbcfdej	嫡女归京，娇夫首辅被宠疯第二季
 dngjjfsfbcfdsj	嫡女归京,娇夫首辅被宠疯第四季
 dngjsfdrqbb	嫡女归京，首辅大人求抱抱
+dngjwjjfsfbcfdwj	嫡女归京,我家娇夫首辅被宠疯第五季
 dngl	嫡女归来
 dngl	等你归来2025
 dnglbdt	嫡女归来不低头
@@ -4010,6 +4013,7 @@ dnhzb	多瑙河之波
 dnjdnzts	嫡女驾到逆子退散
 dnjdz	电脑间谍战
 dnjgdzldsj	丹尼将孤独终老 第三季
+dnjh	嫡女烬华
 dnjharcqwd	嫡女惊华，男人宠妻无度
 dnjhclbzhmq	嫡女惊华：长乐不做侯门妻
 dnjhfgdg	嫡女惊华，凤归东宫
@@ -5424,6 +5428,7 @@ dsxs	低俗小说
 dsxs	滴水新生
 dsxs	道士下山
 dsxsbpjcjy	道士下山被迫继承家业
+dsxsbttlmwyzfl	毒舌心声被偷听:冷面王爷追疯了
 dsxsdyjs	低俗小说[电影解说]
 dsxsdyjs	道士下山[电影解说]
 dsxsdzxlhhkqnxl	道士下山当赘婿：离婚后开启逆袭路
@@ -5471,6 +5476,7 @@ dsylmnlbqdd	都市隐龙：美女老板请低调
 dsylrwyslws	都市邺灵人，我以神灵为食
 dsymgltygp	大师与玛格丽特 Мастер и Маргарита[预告片]
 dsymht	大叔与棉花糖
+dsymsn	大叔与美少年
 dsyq	大宋有奇案
 dsyqt	都市妖奇谈
 dsyqwhb	大神与七位伙伴
@@ -5911,6 +5917,7 @@ dwbgbtmzdcjyxjw	地味变!!～改变土妹子的纯洁异性交往～
 dwbgxdej	大王不高兴第二季
 dwbgxdyj	大王不高兴第一季
 dwbhz	大王别慌张
+dwbhz	大王别慌张2
 dwbkzdmtgx	大卫贝肯之倒霉特工熊
 dwbleqwcs	大卫·布雷恩：请勿尝试
 dwbpzjyztycfl	当我被迫住进60元澡堂，院长疯了
@@ -5995,6 +6002,7 @@ dwhll	爹，我回来了
 dwhsh	东莞黑神话
 dwhwjss	断网后我就是神
 dwhwsfpnwzsgl	都误会我是反派,那我真上岗了
+dwhwsfpnwzsgl	都误会我是反派,那我真上岗了2
 dwhx	第五惑星
 dwhybczh	当我怀孕被裁之后
 dwj	丁文江
@@ -6565,6 +6573,7 @@ dxmxgdyj	毒枭：墨西哥第一季
 dxmz	喋血满洲
 dxmzj	大夏明珠纪
 dxmzlsw	读心魔尊赖上我
+dxnc	帝心难藏
 dxndawydddd	殿下,你的暗卫有点呆呆的
 dxndawyddm	殿下，你的暗卫有点呆萌
 dxndawyddm	殿下：你的暗卫有点呆萌
@@ -6968,6 +6977,7 @@ dydz	地狱大状
 dydzt	第一大总统
 dye	大婴儿
 dye	帝颜歌
+dye	帝颜歌!
 dyecq	大玉儿传奇
 dyelm	党员二愣妈
 dyemd	谍影恶魔岛

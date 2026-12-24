@@ -450,6 +450,7 @@ ccdmdwbdtdsj	穿成顶美动物抱大腿第四季
 ccdmdwbdtdwj	穿成顶美动物抱大腿第五季
 ccdmdwbdtzbjlp	穿成顶美动物抱大腿之北极狼篇
 ccdmdwhgfpjqz	穿成短命帝王，后宫妃嫔皆强者
+ccdmphszwgwtjgx	穿成短命炮灰,摄政王跟我痛觉共享
 ccdmpphexfqgwyl	穿成刁蛮婆婆后，儿媳疯抢给我养老
 ccdnlgxzbhr	穿成帝女，冷宫小主不好惹
 ccdnwkkjztcwy	穿成嫡女：我靠空间种田宠王爷
@@ -563,6 +564,7 @@ ccht	春迟海棠
 cchy	长春花园
 cchydyjs	长春花园[电影解说]
 cchygdrsyh	穿成黑月光，当然是要HE
+cchygdrsyhdejgzj	穿成黑月光,当然是要HE第二季(更至41集)
 cchyhwgmzdg	穿成狐妖后我给魔尊打工
 ccjbhbfpybb	穿错剧本后被反派要抱抱
 ccjbhbfpybbdej	穿错剧本后被反派要抱抱第二季
@@ -617,6 +619,7 @@ ccldtzxs	橱窗里的兔子先生
 cclffwbhzzclssjnadj	穿成流放犯,我把荒洲种成了塞上江南AI短剧
 cclgfhqywdyj	穿成冷宫废后去养娃第一季
 cclgqfwzlfpjsz	穿成冷宫弃妃，我折了反派金手指
+cclhcnwkdwxsbfadj	穿成猎户长女,我靠动物心声暴富AI短剧
 cclhdrsj	初缠恋后的2人世界
 cclhjpqbredwxrdej	穿成猎户极品妻，别人饿肚我炫肉！第二季
 ccll	村超来了
@@ -939,6 +942,7 @@ ccyd	春潮夜渡
 ccyd	纯纯欲动
 ccyd	虫虫欲动
 ccyddej	春潮夜渡第二季
+ccyddsj	春潮夜渡第三季
 ccyddsjgzj	春潮夜渡第三季(更至50集)
 ccyddtmhdej	宠宠欲动 动态漫画第二季
 ccyddtmhdyj	宠宠欲动 动态漫画第一季
@@ -1880,6 +1884,7 @@ chhjyxntdzygfl	才华换佳肴:小奶团的状元干饭路
 chhjyy	楚河汉界粤语
 chhq	炽火豪情
 chhsgsz	吃货横扫港深珠
+chhsjdl	错换婚书嫁对郎
 chhsmg	吃货横扫曼谷
 chhssz	吃货横扫深圳
 chhwypxsjdzjhhllh	车祸后我与平行世界的自己互换了灵魂
@@ -2140,6 +2145,7 @@ cjdmgr	沉静的美国人
 cjdmljjfzmletbdmy	抄家的懵了将军府怎么连个铜板都没有
 cjdmly	纯洁的玛利亚
 cjdmr	超级倒霉日
+cjdmzdl	穿进动漫作顶流
 cjdpz	超级大骗子
 cjds	春季大赏
 cjdsdjmy	成绩单上的金敏英
@@ -2670,6 +2676,7 @@ ckjlbdyjs	刺客俱乐部[电影解说]
 ckjq	此刻姬情
 ckjxwycjmj	抽卡剑仙:我一抽就满级
 ckjxwycjmjdej	抽卡剑仙:我一抽就满级第二季
+ckjxwycjmjdsj	抽卡剑仙:我一抽就满级第三季
 ckkrd	村口看人低
 ckl	痴狂录
 cklm	刺客联盟
@@ -2884,6 +2891,7 @@ clfb	初恋风暴1978
 clfbwdbnyqj	彩礼翻倍我逮捕女友全家
 clffbdtwkglfcsf	厂里分房被顶替，我靠锅炉房成首富
 clfjxmdzymwyq	创立反卷仙门，弟子越猛我越强
+clfjxmdzymwyqdj	创立反卷仙门,弟子越猛我越强:第一季
 clfjxmdzymwyqdj	创立反卷仙门,弟子越猛我越强:第三季
 clfjxmdzymwyqdj	创立反卷仙门,弟子越猛我越强:第二季
 clfjxmdzymwyqdyj	创立反卷仙门,弟子越猛我越强第一季
@@ -3175,6 +3183,7 @@ clzj	丛林追击
 clzjmxd	苍狼之绝命行动
 clzjxs	初恋这件小事
 clzjxsdyjs	初恋这件小事[电影解说]
+clzl	初恋再临
 clzlr	720潮流主理人
 clzrx	彩礼照人心
 clzs	丛林战士
@@ -3341,6 +3350,7 @@ cmjx	触目惊心
 cmjxdyjs	触目惊心[电影解说]
 cmjz	楚木交枝
 cmjzdej	楚木交枝第二季
+cmjzdsj	楚木交枝第三季
 cmjzdyj	楚木交枝第一季
 cmjzwflch	楚木交枝:晚风落楚怀
 cmjzxdrh	楚木交枝心动入怀
@@ -3626,6 +3636,7 @@ cnnxbsfdlcsl	丑女逆袭：被首富大佬缠上了
 cnnxjwdqctpzf	村女逆袭记：我带全村脱贫致富
 cnnylwdyjs	残虐你，娱乐我[电影解说]
 cnnysyzn	超能男友饲养指南
+cnnz	春溺泥沼
 cnpld	菜鸟霹雳胆
 cnpngdn	厨娘陪你过大年
 cnpsy	菜鸟评审员
@@ -5941,6 +5952,7 @@ cwnyycjcpybbmdnhxs	宠我男友养成记～从炮友变本命的女孩心事
 cwnzhdlw	成为你最好的礼物
 cwnzjlh	成为男主剑灵后
 cwnzjlhdej	成为男主剑灵后第二季
+cwnzjlhdsj	成为男主剑灵后第三季
 cwqj	错位千金
 cwqjgws	错位棋局归位时
 cwqjytdtzjz	错位千金与她的天之骄子
@@ -6103,6 +6115,7 @@ cxbkg	尘心不可改
 cxbkksqqtx	从小捕快开始权倾天下
 cxbkw	初心不可违
 cxbn	辰星伴你
+cxbskswdjh	从小白鼠开始无敌进化
 cxbxrl	超细胞新人类
 cxbxrldyj	超细胞新人类第一季
 cxby	缠心不渝
@@ -7171,6 +7184,7 @@ cywsdyjs	穿越武士[电影解说]
 cywxlan	穿越汪星来爱你
 cywxlfz	超越无限两分钟
 cywxlfzdyjs	超越无限两分钟[电影解说]
+cywy	迟曜晚意
 cywy	长烨无月
 cywyazrb	长烨无月AI真人版
 cywykjbcch	穿越60：我有空间不愁吃喝

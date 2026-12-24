@@ -423,6 +423,7 @@ qcdzxtszdttszl	全城都在笑她傻，直到她抬手召雷
 qcdzzjsfy	权臣的掌中娇是法医
 qcelg	青春俄勒冈
 qcen	青春儿女
+qcey	清晨耳语
 qcf	清辞赋
 qcfb	全城风暴
 qcfe	情错反戈
@@ -1264,6 +1265,7 @@ qgxd	旗鼓相当
 qgxgxwdqccczfl	弃高薪归乡，我带全村闯出致富路
 qgxj	七根心简
 qgxnldhndyj	抢个新娘来当后娘第一季
+qgxnldhnzdej	抢个新娘来当后娘之第二季
 qgxss	囚宫相守时
 qgxsygm	七个学生一个妈
 qgxzx	情归新泽西
@@ -2658,6 +2660,7 @@ qmqszywnkjycts	全民求生:只有我能看见隐藏提示
 qmqszywnkjyctsdej	全民求生:只有我能看见隐藏提示第二季
 qmqw	千密千危
 qmqwx	齐妙请微笑
+qmqxqswdzqsss	全民迁徙求生!我的坐骑是神兽
 qmr	敲门人
 qmr	驱魔人
 qmrbndej	驱魔人邦纳第二季
@@ -3130,6 +3133,7 @@ qpz	棋盘斩
 qpz	雀攀枝
 qpzdej	雀攀枝第二季
 qpzdsj	雀攀枝第三季
+qpzdsj	雀攀枝第四季
 qpzdwkhgnffp	奇葩制度？我靠合规逆风翻盘
 qpzdyj	雀攀枝第一季
 qpzk	奇葩住客
@@ -3212,6 +3216,7 @@ qqdmmddscsgya	全球躲猫猫到底谁才是诡异啊
 qqdmmddscsgya	全球躲猫猫：到底谁才是诡异啊
 qqdmmddscsgyadej	全球躲猫猫,到底谁才是诡异啊!第二季
 qqdmmddscsgyadej	全球躲猫猫：到底谁才是诡异啊！第二季
+qqdmmddscsgyadsj	全球躲猫猫,到底谁才是诡异啊!第四季
 qqdmmddscsgyadsj	全球躲猫猫:到底谁才是诡异啊!第三季
 qqdmmddscsgyadsj	全球躲猫猫：到底谁才是诡异啊！第三季
 qqdmmddscsgyadsjgxj	全球躲猫猫:到底谁才是诡异啊!第四季(更新90集)
@@ -4355,6 +4360,7 @@ qtsy	全糖少爷1
 qtsy	晴天四月
 qtszwtjj	窃天书之无头将军
 qttmzllxh	​青铜天门之楼兰星骸
+qtttbzjb	祈太太她不走剧本
 qttydydc	秦太太有点野，得宠
 qtwfm	且听我凤鸣
 qtwgb	请听我告白
@@ -4504,6 +4510,7 @@ qwnjtyldtzmdsj	请问您今天要来点兔子吗？？第三季
 qwnjtyldtzmdyj	请问您今天要来点兔子吗？第一季
 qwnjtyldtzmjcb	请问您今天要来点兔子吗 剧场版
 qwnjtyldtzmjcb	请问您今天要来点兔子吗剧场版
+qwnlqydcyjhwxzkdadj	抢我逆鳞气运,弹窗预警后我掀桌开大AI短剧
 qwnmqzzhpdxfsb	欺我年迈抢祖宅，和贫道仙法说吧
 qwnsjqkwhmcl	欺我年少家穷，看我护母成龙
 qwnz	亲吻南枝
@@ -5293,6 +5300,7 @@ qywh	情义无悔2
 qywhqlzzwqpd	契约未婚妻:厉总追我请排队
 qywj	浅衣万金
 qywmhhw	请以无名呼唤我
+qywnezj	囚于妄念(更至110集)
 qywsgfysmm	契约为始共赴余生漫漫
 qywswdspzhds	契约万兽，我带兽仆纵横大山
 qywwwlxa	清音未晚，晚来心安

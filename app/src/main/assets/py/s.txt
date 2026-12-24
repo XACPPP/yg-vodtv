@@ -1761,6 +1761,7 @@ sfdksnz	首辅的靠山娘子
 sfdldxyq	首富大佬的小孕妻
 sfdnqsdq	沈府嫡女，青丝断情
 sfdrbzl	首辅大人别装了
+sfdrbzl	首辅大人别追了
 sfdrdedqq	首辅大人的恶毒前妻
 sfdrdxyhq	首辅大人的乡野悍妻
 sfdrfrtykgl	首辅大人,夫人她又开挂了
@@ -2292,6 +2293,7 @@ sgndwxzb	输给你爹无需自卑
 sgnh	山谷女孩
 sgnh	石膏男孩
 sgnhhqt	谁跟你恨海情天
+sgnlrwsdgb	时光逆旅人无声的告白
 sgnxsjxst	苏姑娘下山净显神通
 sgnz	拾光娘子
 sgnzjqjwtsjlhm	谁管你真假千金,我天生锦鲤好命
@@ -2917,6 +2919,7 @@ shhwhlgdbzl	闪婚后我和老公都不装了
 shhwjcljqdxj	闪婚后我竟成了京圈大小姐
 shhwjzqygj	山货换万金,挣起一个家
 shhwjzqygjdej	山货换万金,挣起一个家第二季
+shhwjzqygjdsj	山货换万金,挣起一个家第三季
 shhwxyes	散伙后我向阳而生
 shhwyqygfpadj	闪婚后我一拳一个反派AI短剧
 shhwzfjhsmy	闪婚后我在夫家浑水摸鱼
@@ -3465,6 +3468,7 @@ shyljelgmjcbz	闪婚一零：捡个老公马甲藏不住
 shylr	闪婚遇良人
 shym	山河月明
 shymylxdmrxs	深海遗秘：游轮小队末日寻生
+shynwbt	闪婚予你万般甜
 shynzdzcwdpaw	身患厌女症的总裁唯独偏爱我
 shyqdglgnzmyycsf	说好一起打工，老公你怎么有隐藏身份
 shyqktpygwybz	说好一千块，他偏要给我一辈子
@@ -3480,6 +3484,7 @@ shys	深海异兽
 shys	生活伊始
 shysdyjs	深海异兽[电影解说]
 shysjdyb	山海异兽记第一部
+shysl	山海异兽录
 shysladj	守好余生路AI短剧
 shyspxs	闪婚遇上裴先生
 shyspxs	闪婚遇上裴先生2
@@ -4480,6 +4485,7 @@ sjym	书卷一梦
 sjymcsxrggx	书卷游梦穿书炫肉嘎嘎香
 sjynccc	盛家有女初长成
 sjynwr	世界因你温柔
+sjyqh	山涧遇清欢
 sjysjydyjs	手卷烟 手捲煙[电影解说]
 sjysqfj	山家有膳恰逢君
 sjyszz	世界养生组织
@@ -5081,6 +5087,7 @@ sljm	少林降魔
 sljq	杀戮禁区
 sljqdyjs	杀戮禁区[电影解说]
 sljqjwmjzqc	撕了假千金，我马甲炸全场
+sljqzyyjwdlj	杀戮崛起之永夜君王第六季
 sljqzyyjwdqj	杀戮崛起之永夜君王第七季
 sljqzyyjwdwj	杀戮崛起之永夜君王第五季
 sljs	十里剑神
@@ -10632,6 +10639,7 @@ sqdwznldyjs	神奇动物在哪里3[电影解说]
 sqdwznldyjs	神奇动物在哪里[电影解说]
 sqdxc	逝去的星辰
 sqdy	三千大洋
+sqdy	神拳赌约
 sqdyjs	傻钱[电影解说]
 sqdyjs	死圈[电影解说]
 sqdyjs	沙丘2[电影解说]
@@ -11255,6 +11263,7 @@ ss	少帅
 ss	尚食
 ss	山神
 ss	山神2021
+ss	搜神
 ss	搜索
 ss	搜索2020
 ss	杀手
@@ -12466,6 +12475,7 @@ sswjd	蜀山无间道
 sswjdyjs	随身危机[电影解说]
 sswjezzlmqjml	生死危机儿子阻拦母亲救命路
 sswkbndzydej	谁说纨绔不能当状元第二季
+sswkbndzydsj	谁说纨绔不能当状元第四季
 sswkdblzy	谁说纨绔当不了状元
 sswmbha	谁说我们不会爱
 sswmbha	谁说我们不会爱2
@@ -14834,6 +14844,7 @@ syjtj	十一级台阶
 syjtrzl	少爷今天认栽了
 syjtyztad	少爷今天也在替挨打
 syjx	食诱君心
+syjxdwjqndadj	失忆剑仙,对我旧情难断AI短剧
 syjxhbbfda	神眼觉醒后，不暴富都难
 syjxj	神医九小姐
 syjxwcyws	神眼觉醒，我财运无双
@@ -14973,6 +14984,7 @@ syqdwfz	深夜前的五分钟
 syqdwfzdyjs	深夜前的五分钟[电影解说]
 syqfblw	神医前夫别撩我
 syqgnzdnxzl	失忆乞丐女主的逆袭之路
+syqjyjzmm	失语千金与家族秘密
 syqlcl	谁邀请了查理
 syqldfqcdej	山野潜龙带飞全村第二季
 syqlg	三月情流感
@@ -15721,6 +15733,7 @@ szngnyzdwltcgl	沈总,您闺女又找动物聊天吃瓜啦
 sznh	失踪女孩
 sznh	树中男孩
 sznhdyjs	失踪女孩[电影解说]
+sznjatyqgcbtkdej	沈总你家奶团又去广场摆摊咯第二季
 sznjbmyzdxt	苏总，你家保姆又在躲心跳
 sznl	身在内陆
 sznnxtdyjs	死在那年夏天[电影解说]
@@ -15746,6 +15759,7 @@ szpddts	睡枕派对大屠杀
 szpg	双重曝光
 szphsc	世子陪护手册
 szpj	守正破局
+szpjstclgz	杀猪婆竟是团宠六公主
 szplgrzszhyars	守着破烂过日子，谁知慧眼改人生
 szpt	尸踪拼图
 szpxrqyjr	四只螃蟹认清一家人

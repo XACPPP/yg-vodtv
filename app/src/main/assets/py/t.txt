@@ -570,6 +570,7 @@ tcnlzclg	她从泥里站成了光
 tcnnbhr	团宠奶奶不好惹
 tcnndsj	团宠糯糯第三季
 tcnndsj	团宠糯糯第四季
+tcnndwj	团宠糯糯第五季
 tcnnxfq	天赐农女小福妻
 tcnnxfqdej	天赐农女小福妻第二季
 tcnnxfqdsjadj	天赐农女小福妻第三季AI短剧
@@ -1841,6 +1842,7 @@ thjlcsddhfky	逃婚记：凌晨三点的婚房考验
 thjmhcsfcl	逃婚姐妹花,穿书翻车啦
 thjmhxdcst	逃婚姐妹花，兄弟宠上天
 thjmhzcjhywgl	逃婚姐妹花之错嫁活阎王攻略
+thjqjtksfdldyj	退后,假千金她开始发癫了第一季
 thjswyrpqj	退婚惊世：吾一日破七境
 thjwcydx	桃花劫：无常也动心
 thjx	天皇巨星
@@ -2409,6 +2411,7 @@ tjmbjhr	天降萌宝监护人
 tjmblcy	天降萌宝来撑腰
 tjmblzxzxsdgx	天降萌宝老祖，孝子贤孙都跪下
 tjmbmnlblsh	天降萌宝美女老板来闪婚
+tjmbqlbbpfl	天降萌宝,清冷爸爸破防了
 tjmbscs	天降萌宝是财神
 tjmbshlgsdl	天降萌宝闪婚老公是大佬
 tjmbwdqjzyll	天降萌宝我带全家转运来啦
@@ -2444,6 +2447,7 @@ tjmy	同居蜜友
 tjmydyjs	同居蜜友[电影解说]
 tjnbddswstl	天降奶包，爹爹说我是条龙
 tjnclgswjmw	替嫁农村，老公送我金满屋
+tjnda	听见你的爱
 tjndsy	听见你的声音
 tjndtsfz	天降女帝她十分拽
 tjndxs	听见你的心声
@@ -4921,6 +4925,7 @@ ttdyydyj	天堂岛疑云第一季
 ttdyydyjdyjs	天堂岛疑云 第一季[电影解说]
 ttdyydyjs	天堂电影院[电影解说]
 ttdyygldej	驼驼的乙游攻略第二季
+ttdyygldsj	驼驼的乙游攻略第四季
 ttdyysdtbp	天堂岛疑云：2024圣诞特别篇
 ttdyysdtbp	天堂岛疑云：2025圣诞特别篇
 ttdyysdtbp	天堂岛疑云：2026圣诞特别篇
@@ -5118,6 +5123,7 @@ tttlh	太太太厉害
 tttq	天天天晴
 tttqgy	天天天晴国语
 tttqmzmzds	糖糖糖青梅竹马正当时
+tttqmzmzdsdej	糖糖糖青梅竹马正当时第二季
 tttqyy	天天天晴粤语
 tttt	他她他她
 ttttwlxt	跳跳跳台湾旅行团
@@ -5301,6 +5307,7 @@ twgj	天外歌姬
 twgqzplw	她位高权重，偏撩我
 twgwdsxb	他吻过我的速写本
 twgxltxtbgz	退伍归学，林同学她不惯着
+twh	她玩火2
 twhadj	她玩火Ai短剧
 twhhzcldsp	天网恢恢之迟来的审判
 twhx	台湾海峡
@@ -5717,6 +5724,7 @@ txrmwrxb	桃香入眠,温柔相伴
 txrmwrxb	桃香入眠,温柔相伴!
 txrmwrxb	桃香入眠温柔相伴
 txrmwrxbtzydzxc	桃香入眠温柔相伴,太子爷的掌心宠
+txrmwrxbys	桃香入眠,温柔相伴余生
 txrmwrxbytcmdej	桃香入眠温柔相伴:予她成眠第二季
 txrq	铁血柔情
 txrq	铁血柔情1995
@@ -5768,6 +5776,7 @@ txtzcdlj	太玄胎珠传第六季
 txtzcdqj	太玄胎珠传第七季
 txtzcdsj	太玄胎珠传第三季
 txtzcdsj	太玄胎珠传第四季
+txtzcdsyj	太玄胎珠传第十一季
 txtzzlx	他夏天住在楼下
 txwc	逃学外传
 txwcdyjs	逃学外传[电影解说]
@@ -6378,6 +6387,7 @@ tzbwztj	特种兵王3战天娇
 tzbwzyzhb	特种兵王之原子核爆
 tzbzhfh	特种兵之火凤凰
 tzbzplh	特种兵之霹雳火
+tzbzrslxytlhjdejadj	太子别装弱,神力小丫头来护驾第二季AI短剧
 tzbzrslxytqlhjadj	太子别装弱,神力小丫头前来护驾AI短剧
 tzbzsrdh	特种兵之深入敌后
 tzbzzlgl	特种兵之战狼归来
@@ -6608,6 +6618,7 @@ tzmshzwlknksm	替竹马生孩子，我离开你哭什么
 tzmstdmwzhsxpm	天灾末世,她囤满物资后所向披靡!
 tzmstdmwzhsxpm	天灾末世，她囤满物资后所向披靡
 tzmstdmwzhsxpmdej	天灾末世,她囤满物资后所向披靡第二季
+tzmstdmwzhsxpmdsj	天灾末世,她囤满物资后所向披靡第三季
 tzmt	兔子谜题
 tzmy	瞳中魅影
 tzmztw	她在梦中跳舞
