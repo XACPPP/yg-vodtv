@@ -703,6 +703,7 @@ tcwtdylj	跳出我天地音乐剧
 tcwzdczgjzss	天才王子的赤字国家再生术
 tcwzy	他从未走远
 tcxbccxmxsmhxzjwwfk	团宠学霸穿成仙门小师妹后修真界为我疯狂
+tcxbnhm	团宠熹宝闹豪门
 tcxcn	甜宠小厨娘
 tcxcngljzlsw	团宠小厨娘：高冷剑尊赖上我
 tcxcs	天才小厨神
@@ -872,6 +873,7 @@ tddsnyzfs	她低调三年，一战封神
 tddwgztfscc	他独断万古，诸天俯首称臣
 tddwshhwcldwsy	听懂动物说话后，我成了动物神医
 tddwshqwzdwpa	听懂动物说话，全网坐等我破案
+tddwxszwnxcgadj	听懂动物心声助我逆袭成功AI短剧
 tddwyyhwfcl	听懂动物语言后我发财了
 tddwyywcljjckdyb	听懂动物语言：我成了警局常客第一部
 tddwyywcljjwp	听懂动物语言，我成了警局王牌
@@ -1055,6 +1057,7 @@ tdsyhpxammjz	听懂兽语，还怕凶案没目击者
 tdsyhwddwybh	听懂兽语后我的动物园爆火
 tdsyhwpars	听懂兽语后我破案如神
 tdsyhzghsdswlc	听懂兽语后整个后山都是我粮仓
+tdsywcldlsqzzb	听懂兽语,我成了大理寺卿掌中宝
 tdsywddwyhbqw	听懂兽语,我的动物园火爆全网
 tdsywdhycldwy	听懂兽语，我的后院成了动物园
 tdsywdycclhyg	听懂兽语，我的渔场成了海洋馆
@@ -1918,6 +1921,7 @@ thqjasw	逃婚千金爱上我
 thqjhgldyj	逃婚千金回国了第一季
 thqjjqs	退婚强嫁九千岁
 thqjwdhzsyssy	逃婚千金：我的合租室友是神医
+thqjysdsdgz	逃婚千金,遇上毒舌打工仔
 thqlwkysjyjsy	桃花七零我靠医术惊艳家属院
 thqq	头号前妻
 thqwldyjs	天荒情未了[电影解说]
@@ -3078,6 +3082,7 @@ tljzdyjs	逃离酒庄[电影解说]
 tljzzcszb	贪婪家族之传世珍宝
 tlklxq	逃离快乐星球
 tlkq	特里克茜
+tlkxkdgcnxcsqyjadj	天牢开席:俺靠大锅菜逆袭成死囚一姐AI短剧
 tll	塔卢拉
 tll	天伦乐
 tll	它来了
@@ -3573,6 +3578,7 @@ tmz	投名状
 tmza	天眸之爱
 tmzbgrmzlwj	天幕直播:古人每周来我家
 tmzbgrmzlwjdej	天幕直播:古人每周来我家第二季
+tmzbgrmzlwjdsj	天幕直播:古人每周来我家第三季
 tmzcgyb	铁马战车国语版
 tmzcyy	铁马战车粤语
 tmzd	特命战队
@@ -6632,6 +6638,7 @@ tznxtdyjs	贴着你心跳[电影解说]
 tzotww	屠宰呕吐娃娃
 tzphlmzthss	天真派：红楼梦之桃花诗社
 tzpl	她真漂亮
+tzplwzhttjltx	太子跑路,我只好替他君临天下
 tzpn	她在骗你
 tzpwlwc	天真派：武林外传
 tzq	7天之前
@@ -6742,6 +6749,7 @@ tzxqt	挑战星期天
 tzxsx	太子心上喜
 tzxy	她自向阳
 tzxzlyss	唐砖下之灵域双生
+tzybzcmjz	兔子诱捕之楚木交枝
 tzycc	太子爷出差
 tzycg	她自有春光
 tzycysbcxzpsll	太子要吃鱼，谁把丞相族谱送来了

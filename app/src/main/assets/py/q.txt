@@ -1423,6 +1423,7 @@ qhnxysgl	弃婚逆袭医神归来
 qhp	雀魂 碰
 qhp	雀魂碰
 qhqcywy	青花倾城夜未央
+qhqddd	抢婚抢到大帝
 qhqhdyjs	枪火 鎗火[电影解说]
 qhqhwtlxj	巧虎奇幻舞台历险记
 qhqnytwfscl	求婚前女友99天，我翻身成龙
@@ -2165,6 +2166,7 @@ qlhjcdz	乾隆皇君臣斗智
 qlhqdglpdsgsy	七零悍妻:带个落魄大少搞事业
 qlhqdglpdsgsydejadj	七零悍妻:带个落魄大少搞事业第二季AI短剧
 qlhqdglpdsgsydsj	七零悍妻:带个落魄大少搞事业第三季
+qlhqdglpdsgsydsj	七零悍妻:带个落魄大少搞事业第四季
 qlhqfhzm	七零悍妻芳华正骂
 qlhqqndgtl	七零悍妻，强扭的瓜甜了
 qlhqyj	乾隆皇奇遇记
@@ -2241,6 +2243,7 @@ qlncdhwjwtdxsj	七零农村大旱我家挖通地下世界
 qlndbtxsfslgjgx	七零年代被推下水反手捞个金龟婿
 qlndcfpldyjr	七零年代，乘风破浪的一家人
 qlndcfpldyjrdejadj	七零年代,乘风破浪的一家人第二季AI短剧
+qlndcfpldyjrdsjadj	七零年代,乘风破浪的一家人第三季AI短剧
 qlndcfpldyjrdyj	七零年代,乘风破浪的一家人第一季
 qlnddsn	七零年代独生女
 qlnddzhkqxx	七零年代，带着户口去下乡
@@ -2454,6 +2457,7 @@ qmbty	情迷芭塔雅
 qmbw	情迷不悟
 qmbwnbgzlnks	亲妈病危你不管走了你哭啥
 qmbyz	契妈不易做
+qmbzzmy	青梅不知竹马意
 qmc	犬鸣村
 qmccq	青木川传奇
 qmcdyjs	犬鸣村[电影解说]
@@ -4762,6 +4766,7 @@ qxq	曲线球
 qxqc	亲，向前冲！
 qxqdxmdtyqwzdxbf	求相亲对象们多提要求，我真的想暴富
 qxqdywwmztla	全小区都以为我们在谈恋爱
+qxqhghq	且许清欢共淮卿
 qxqmy	2023七夕奇妙游
 qxqmy	2024七夕奇妙游
 qxqmy	2025七夕奇妙游
@@ -5229,6 +5234,7 @@ qyrjh	卿月入君怀
 qyrmgrcc	情缘如梦，故人长辞
 qyrs	拳影人生
 qyry	清韵入宴
+qyrzwzwz	气运如织,我自为针
 qys	庆余生
 qys	情已逝
 qys	青衣杀

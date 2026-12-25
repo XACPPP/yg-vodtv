@@ -122,6 +122,7 @@ pcdx	平常的心
 pcetzzjhs	PICU儿童重症监护室
 pcetzzjhstbp	PICU 儿童重症监护室 特别篇 2024
 pcfb	叛厨风暴
+pcft	派出法庭
 pcfydyj	片厂风云 第一季
 pcfz	偏宠法则
 pcgwl	拍出个未来
@@ -152,6 +153,7 @@ pcjmhwddqgzy	判出家门后，我登顶全国状元
 pcjmhwjhlwsxt	叛出家门后，我激活了武神系统
 pcjy	破产精英
 pclbbpdlntzzr	破产老板被迫当了女团制作人
+pclbbpdlntzzrdyj	破产老板被迫当了女团制作人第一季
 pclmjssjsf	破产老妈竟是世界首富
 pclztmj	偏宠落在她眉间
 pclztmjdej	偏宠落在她眉间第二季

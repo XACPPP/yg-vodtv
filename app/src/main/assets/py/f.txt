@@ -4100,6 +4100,7 @@ fxmsadyjs	芳心谋杀案[电影解说]
 fxmss	芳心魔术师
 fxnc	妃心难测
 fxndjq	分享你的娇妻
+fxnnhgmcql	反向拿捏:和闺蜜穿七零
 fxnnzhqysl	福星妞妞之悍妻有神力
 fxnpgjbht	凤血涅槃孤绝不回头
 fxntlwjsfqjcbt	福星奶团来旺家帅府全家宠不停
@@ -4293,6 +4294,7 @@ fyca	凤羽辰安
 fycca	赴一场迟爱
 fych	扶摇成凰
 fych	飞跃彩虹
+fychsdttdx	奉约成婚,宿敌偷偷动心
 fycmj	福运藏眉间
 fycq	风云传奇
 fycs	飞越长生
@@ -4560,7 +4562,9 @@ fyz	风语者
 fyzb	风云争霸
 fyzdyjs	父与子[电影解说]
 fyzdyjs	风语者[电影解说]
+fyzg	凤曜重归
 fyzg	废渊战鬼
+fyzgdej	凤曜重归第二季
 fyzgx	风雨中国心
 fyzhldej	飞鱼镇红楼第二季
 fyzhsn	风雨之后是你

@@ -2241,6 +2241,7 @@ xgwkddychdjhl	选个纨绔当爹，养成皇帝就好了2
 xgwl	星光微凉
 xgwmdgs	香港，我们的故事
 xgwml	小怪物茉莉
+xgwnwlkt	星光为你无路可退
 xgwpggrj	锈骨为凭乖乖入局
 xgwryy	香港蛙人粤语
 xgwww	小哥喂喂喂
@@ -3912,6 +3913,7 @@ xljjszj	暹罗决：九神战甲
 xljlqgj	心理教练齐葛吉
 xljlzcj	修炼9999级，老祖才100级
 xljm	心灵解码
+xljmdyj	戏楼惊梦第一季
 xljmsdej	孝利家民宿第二季
 xljmsdyj	孝利家民宿第一季
 xljmz	寻龙诀·觅踪
@@ -4347,6 +4349,7 @@ xmdl	玄门大佬2
 xmdldwdalbw	玄门顶流，带娃断案两不误
 xmdlhj	玄门大佬回京
 xmdlhjygskmcww	玄门大佬回京:一卦算哭满朝文武5
+xmdlhjygskmcww	玄门大佬回京:一卦算哭满朝文武7
 xmdlhjygskmcww	玄门大佬回京：一卦算哭满朝文武3
 xmdlhjygskmcww	玄门大佬回京：一卦算哭满朝文武4
 xmdlzswkxxhsjc	玄门大佬重生我靠玄学横扫京城
@@ -4552,6 +4555,7 @@ xmsszq	夏目漱石之妻
 xmstxmyj	徐秘书她蓄谋已久
 xmsw	蓄谋上位
 xmswq	小满胜万全
+xmsxdswy	许秘书,心动算违约
 xmsy	星门深渊
 xmsy	玄门圣医
 xmsydys	消灭所有的野兽
@@ -4692,6 +4696,7 @@ xncfb	效年出发吧
 xncfcrl	许你春风藏热恋
 xncfym	许你春风野马
 xnchar	许你此后安然
+xncldpa	许你迟来的偏爱
 xncldym	许你迟来的圆满
 xncq	侠女传奇
 xncqgy	侠女传奇国语
@@ -5314,6 +5319,7 @@ xqwy	下妻物语
 xqwydyjs	下妻物语[电影解说]
 xqxa	乡亲乡爱
 xqxcgzcmm	相亲相出个总裁妹妹
+xqxcrwqlgmns	相亲相错人,我娶了国民女神
 xqxcwdxqdxczt	相亲现场，我的相亲对象成嘴替
 xqxdqrjj	相亲相到前任姐姐
 xqxdt	小确幸地图
@@ -5596,6 +5602,7 @@ xs	乡锁
 xs	仙姝
 xs	侠圣
 xs	信·守
+xs	凶兽
 xs	刑宋
 xs	喜丧
 xs	心术
@@ -7589,6 +7596,7 @@ xxjdxhha	夏小姐的先婚后爱2
 xxjdyj	西行纪第一季
 xxjdymnjbcrfdej	修仙界第一美男，绝不吃软饭第二季
 xxjdymnjbcrfdsj	修仙界第一美男，绝不吃软饭第三季
+xxjdyxdg	修仙界第一小道姑
 xxjdyy	血玺金刀粤语
 xxjf	新型劫匪
 xxjgdczl	许小姐高调辞职了
@@ -8619,6 +8627,7 @@ xysj	侠影神剑
 xysj	校园司机
 xysj	硝烟散尽
 xysjd	小野寺姐弟
+xysjhsbty	夏有山居:荒山变桃源
 xysjztzf	夏有山居,种田致富
 xysjztzfdej	夏有山居,种田致富第二季
 xysl	许愿神龙

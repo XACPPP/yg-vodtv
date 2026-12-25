@@ -5162,6 +5162,7 @@ dsm	大市民
 dsm	大甩卖
 dsmbygwyzjzdy	当什么白月光,我要做九州第一!
 dsmbygwyzjzdy	当什么白月光，我要做九州第一
+dsmbygwyzjzdydej	当什么白月光,我要做九州第一(第二季)
 dsmbygwyzjzdydj	当什么白月光,我要做九州第一!第一季
 dsmbygwyzjzdydj	当什么白月光,我要做九州第一第二季
 dsmdyjs	大甩卖[电影解说]
@@ -7623,6 +7624,7 @@ dyzldwj	地狱之轮第五季
 dyzldyj	地狱之轮第一季
 dyzldyj	电影之旅第一季
 dyzlftnx	帝渊之路:废体逆袭
+dyzlftnxdej	帝渊之路:废体逆袭第二季
 dyzlndyjs	德意志零年[电影解说]
 dyzlysb	地狱之旅(原声版)
 dyzm	地狱折磨
@@ -7912,6 +7914,7 @@ dzsj	断掌事件
 dzsjzbzdyjs	电子世界争霸战[电影解说]
 dzslbjwjfedshwjhwbc	都重生了,别叫我假富二代舒瀚吴嘉欢王斌超
 dzsldrybjlpnfj	都重生了,当然要抱紧老婆脑夫君
+dzsldrybjlpnfjdej	都重生了,当然要抱紧老婆脑夫君第二季
 dzslgqqs	叮！钻石老公请签收
 dzslhbnsgfeda	都重生了还不能是个富二代啊
 dzslhtsmlaa	都重生了，还谈什么恋爱啊

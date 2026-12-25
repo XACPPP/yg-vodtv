@@ -38,6 +38,7 @@ sajs	圣阿加莎
 sajsdyjs	圣阿加莎[电影解说]
 salcqdej	沙娜拉传奇第二季
 salcqdyj	沙娜拉传奇第一季
+salgbhr	神丐老公不好惹
 saljjwb	神啊来救救我吧
 salscj	谁按了删除键
 salsh	碎爱揽山河
@@ -326,6 +327,7 @@ sbxs	三八线上
 sbxsdpj	孙膑下山斗庞涓
 sbxsznzqk	蛇宝下山之扭转乾坤
 sbxw	收播新闻
+sbyfbwksbyqj	蒜爆鱼风波:我靠蒜爆鱼起家
 sbyj	十步一剑
 sbyj	身不由己
 sbyj	身不由己1980
@@ -1450,6 +1452,7 @@ sdyxczjlsbz	射雕英雄传之降龙十八掌
 sdyxczjybgz	射雕英雄传之九阴白骨爪
 sdyxd	宿敌也心动
 sdyxdyjs	圣诞夜袭[电影解说]
+sdyy	圣诞有约
 sdyyx	上帝阴影下
 sdyyyzc	三对鸳鸯一张床
 sdyzx	绶带与真心
@@ -2500,6 +2503,7 @@ sgzldyj	时光之轮第一季
 sgzlkddd	三国志：辽阔的大地
 sgzlsjzsy	时光之恋书境重生缘
 sgzlszq	时光重来守至亲
+sgzlzhqxmyb	时光重来,走好求学每一步
 sgzmhfl	四个竹马悔疯了
 sgzmyzhf	失孤之明月在何方
 sgzq	三顾钟情
@@ -2556,6 +2560,7 @@ shbfs	说好不分手
 shbfy	山河不负约
 shbjhmtdznlqs	闪婚病娇后每天都在努力求生
 shbjtda	山海不及她的爱
+shbjzmwfl	说好败家怎么旺夫了
 shbl	上海堡垒
 shbl	生活伴侣
 shbldyjs	上海堡垒[电影解说]
@@ -2957,6 +2962,7 @@ shjfx	守护解放西
 shjfx	守护解放西4
 shjfx	守护解放西5
 shjfx	守护解放西6
+shjfxccj	守护解放西·传承季
 shjfxdej	守护解放西第二季
 shjfxdsj	守护解放西第三季
 shjfxdsj	守护解放西第四季
@@ -4330,6 +4336,7 @@ sjsx	时间商行
 sjsydlnbsjlyly	身价三亿的老娘被送进了养老院
 sjsyn	世界属于你
 sjsyqhgh	十九岁，一切会更好
+sjsysc	山君饲养手册
 sjsytlxl	沈技术员他沦陷了
 sjszawdr	世界上最爱我的人
 sjszcdxz	世界上最长的写真
@@ -5957,6 +5964,7 @@ smst	双面神探
 smst	双面神探2007
 smst	双面神探2021
 smswhay	苏秘书为何那样
+smswhzy	宋秘书为何这样
 smsx	生命速写
 smsxbwl	苏秘书，下不为例
 smsxd	神马四兄弟
@@ -6234,6 +6242,7 @@ sncf	少年朝奉
 sncftxwys	手捻春风，他许我余生
 sncfwdhqmjkl	十年错付，我订婚青梅急哭了
 sncfwxywjclj	十年错付，我携亿万家产另嫁
+sncfwzslk	三年错付,我转身离开
 sncfycgw	十年错付,一朝归位
 sncfzsfh	三年错付,转身风华
 snch	庶女成凰
@@ -10844,6 +10853,7 @@ sqwjacxy	深情为祭，爱成虚影
 sqwmwyfxpfxt	神奇外卖，我有反向评分系统
 sqwmy	神骑外卖员
 sqws	死丘往事
+sqws	深情无声
 sqwx	深情为陷
 sqwxgwdsfw	谁抢我销冠，我端谁饭碗
 sqxbd	神犬小巴迪
@@ -13030,9 +13040,11 @@ stjtdyjs	神偷军团[电影解说]
 stjxmyyncdl	神瞳觉醒：卖药也能成大佬
 stjxqxjhk	神兔觉醒，全仙界悔哭
 stjxtdscj	神瞳觉醒，她点石成金
+stjxzhgwj	神瞳觉醒:纵横古玩界
 stjygmn	山田君与7个魔女
 stjygmn	山田君与7个魔女2013
 stjyydzbzc	神瞳鉴玉，缘定珠宝总裁
+stjzwyrshjd	神体九转我以肉身护剑道
 stk	斯托克
 stk	萨特阔
 stkc	神探柯晨
@@ -13192,6 +13204,7 @@ sttgdlhl	苏太太高调离婚了
 sttgdyj	殊途同归第一季
 sttgdyjdyjs	殊途同归 第一季[电影解说]
 sttghjm	殊途同归好姐妹
+sttjrych	沈太太今日要拆婚
 sttl	神探泰兰
 sttltdej	神探特伦特第二季
 sttltdejdyjs	神探特伦特 第二季[电影解说]
@@ -14040,6 +14053,7 @@ sxjjhqqz	舒小姐，结婚请签字
 sxjjlrdyjs	伤心街角恋人[电影解说]
 sxjjslscxt	苏小姐解锁了散财系统
 sxjjtybg	时小姐今天也不乖
+sxjjtyhbadj	苏小姐今天也很彪AI短剧
 sxjnbdamsdl	苏小姐你包的男模是大佬
 sxjndlgsyd	沈小姐你的老公是影帝
 sxjndmjtdl	苏小姐，你的马甲太多了
@@ -14425,6 +14439,7 @@ sxzlm	双喜再临门
 sxzln	食香醉流年
 sxzlq	盛夏灼浪起
 sxzm	死小子们
+sxzmdklsh	社畜主母的快乐生活!
 sxzmxh	盛夏撞满西怀
 sxzpxxdjh	社畜再培训先导计划
 sxzr	随性周日
@@ -14868,6 +14883,7 @@ sylb	闪耀路标
 sylc	肆意撩宠
 sylddwl	深渊里的帝王绿
 syldhydt	索伊·拉达：鸿运当头
+syldmg	深渊里的玫瑰
 syldmm	深渊里的秘密
 syldt	山野来的她
 syldxg	深渊里的星光
@@ -15593,6 +15609,7 @@ szhdyjs	苏州河[电影解说]
 szhjzrh	双珠换嫁掌荣华
 szhl	双重火力
 szhmnwkm	舌战侯门：女王开麦
+szhmzdqj	杀猪后妈整顿全家
 szhq	16岁症候群
 szhs	师之海誓
 szhwddej	狮子护卫队第二季
@@ -15722,6 +15739,7 @@ szn	蛇之女
 sznbh	谁在你背后
 sznbyl	施主你别咬了
 sznd	水之年代
+sznddfryxl	世子你等等,夫人有喜了
 szndlhlsjsnlp	沈总,你的离婚律师就是你老婆
 szndqzxsw	司总，您的棋子想上位
 szndywymjl	师尊您的鹦鹉又骂街了

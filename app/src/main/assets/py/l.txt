@@ -1359,6 +1359,7 @@ lfljxwkmszfxj	流放垃圾星,我靠美食征服星际
 lflndytqjckl	流放岭南第一天，全家馋哭了
 lflnhtzgqwhj	流放岭南后太子跪求我回京
 lflnhwkglyhzswy	流放岭南后，我靠国粮养活战神王爷
+lflnwdfpzdhw	流放岭南,我带反派直登皇位
 lflnwdqztpbf	流放岭南,我带全寨脱贫暴富
 lflnwkfcqdj	流放岭南,我开房车去度假
 lflnwrdbzsktlj	流放岭南，我让断臂战神开拖拉机
@@ -1715,6 +1716,7 @@ lgsybbhwslb	老公是哑巴，别慌我是喇叭
 lgsybgszqxng	老公失忆，爆改18岁直球小奶狗
 lgsyhzxsw	老公失忆后总想上位
 lgsyswgxlh	老公寿宴上我官宣离婚
+lgt	两个她
 lgt	懒骨头
 lgtaklzmb	老公太爱哭了怎么办
 lgtbygwfsqsl	老公疼白月光我反手起诉离
@@ -3180,6 +3182,7 @@ llh	零零后
 llhc	恋恋红尘
 llhh	恋恋黄昏
 llhhmm	李雷和韩梅梅
+llhks	铃兰花开时
 llhmedej	利勒哈默尔第二季
 llhmedsj	利勒哈默尔第三季
 llhmedyj	利勒哈默尔第一季
@@ -5726,6 +5729,7 @@ lxj	理想家
 lxjc	李响进城
 lxjc	理想警察
 lxjdccrl	凉小姐的璀璨热恋
+lxjdftlzdrc	六小姐的反套路宅斗日常
 lxjdmh	陆小姐独美后
 lxjgdlzqgsdhl	陆小姐高调离职,全公司都慌了
 lxjh	冷血惊魂
@@ -5742,6 +5746,7 @@ lxjnqfylznl	陆小姐！你前夫又来追你啦
 lxjq	理想禁区
 lxjqxhfhjd	林小姐清醒后风华绝代
 lxjsl	灵墟戒生澜
+lxjtfhbk	林小姐她非婚不可
 lxjydyjs	沥血金鹰[电影解说]
 lxjyffl	陆小姐又发疯了
 lxjzq	李小姐知情
@@ -5983,6 +5988,7 @@ ly	落叶
 ly	蓝月
 ly	蓝月2020
 ly	蓝盐
+ly	裂岩
 ly	零一
 ly	雷樱
 ly	雷雨
@@ -6520,6 +6526,7 @@ lz	两周2006
 lz	乐咒
 lz	冷战
 lz	卢兹
+lz	恋战
 lz	梁祝
 lz	灵指
 lz	狼战
