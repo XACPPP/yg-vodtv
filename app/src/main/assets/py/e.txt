@@ -128,6 +128,7 @@ egjc	二狗进城
 egjlb	恶棍俱乐部
 egl	俄国佬
 egllzmb	二哥来了怎么办
+egpd	饿鬼拍档
 egrllegrll	俄国人来了！俄国人来了！
 egst	饿鬼食堂
 egsybpw	恶棍少爷别碰我

@@ -1418,6 +1418,7 @@ aq	爱曲2
 aqae	爱情安歌
 aqaeyy	爱情安歌粤语
 aqajgday	爱情啊，结果都那样
+aqam	Aqua Man
 aqbb	爱情保镖
 aqbbb	爱情变变变
 aqbd	爱情宝典
@@ -2672,6 +2673,7 @@ azg	爱之谷
 azgdtlx	奥兹国的桃乐西
 azgdyys	爱在港岛夜雨时
 azgh	艾滋过后
+azgtdej	艾在归途第二季
 azgz	爱在高中
 azh	爱·之痕
 azh	爱之火

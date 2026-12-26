@@ -240,6 +240,7 @@ jblyy	101拘捕令粤语
 jbmdt	惊爆魔盗团
 jbmm	假扮妈妈
 jbmtsjzj	即便明天世界终结
+jbmxnxd	剧本没写你心动
 jbmxt	鉴宝魔心瞳
 jbn	惊变28年
 jbnbgsd	惊变28年2：白骨圣殿
@@ -5979,6 +5980,7 @@ jsns	极速女神
 jsnsdyjs	极速女神[电影解说]
 jsnsw	今生女上位
 jsnxt	九三年夏天
+jsnxz	绝世女仙尊
 jsnyh	姐是女一号
 jsnywx	寄思念于晚星
 jsnyxcwnzwsdmt	绝色女妖想吃我，哪知我是大魔头
@@ -6418,6 +6420,7 @@ jsyx	寄生异形
 jsyx	街市英雄
 jsyx	鉴识英雄
 jsyxdyjs	寄生异形[电影解说]
+jsyxlllglandej	惊悚游戏里来了个恋爱脑第二季
 jsyxnghdzw	惊悚游戏:女诡皇倒追我
 jsyxqszsfddnj	惊悚游戏:七十正是奋斗的年纪
 jsyxqszsfddnjdej	惊悚游戏:七十正是奋斗的年纪第二季
@@ -7238,6 +7241,7 @@ jxbxdyjs	九星报喜[电影解说]
 jxc	锦绣传
 jxcbz	君心藏不住
 jxcc	极限冲刺
+jxccwmdsf	觉醒传承,我名动四方
 jxcdlrss	据幸存的六人所述
 jxcg	级小厂工
 jxcg	锦绣长歌
@@ -8228,6 +8232,7 @@ jyqzz	九爷请自重
 jyr	九义人
 jyr	检阅日
 jyrc	霁月如初
+jyrcdej	霁月如初第二季
 jyrczwn	记忆人潮再无你
 jyrdg	惊羽入东宫
 jyrg	锦月如歌

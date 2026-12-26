@@ -1040,6 +1040,7 @@ sdklxbfxdyjs	圣诞快乐小蝙蝠侠[电影解说]
 sdkm	蛇岛狂蟒
 sdkmdyjs	蛇岛狂蟒[电影解说]
 sdks	竖笛考试
+sdl	斯大林
 sdlaj	圣诞恋爱季
 sdlayx	宿敌恋爱游戏
 sdldyjs	萨德岭[电影解说]
@@ -2303,6 +2304,7 @@ sgnzjqjwtsjlhm	谁管你真假千金,我天生锦鲤好命
 sgpr	衰鬼迫人
 sgpryy	衰鬼迫人粤语
 sgq	上钩拳
+sgq	时观器
 sgqb	省港旗兵
 sgqbbfll	省港旗兵2：兵分两路
 sgqbbflldyjs	省港旗兵2：兵分两路[电影解说]
@@ -2608,6 +2610,7 @@ shcwdj	四海潮味第一季
 shcwnkdnsywks	神豪：从我能看到女神愿望开始
 shcxwfscsbfxjdej	韶华错许，王妃说此生不复相见第二季
 shcxwyktdej	山海藏墟，无眼窥天第二季
+shcxwyktdlj	山海藏墟,无眼窥天第六季
 shcxwyktdsj	山海藏墟,无眼窥天第四季
 shcxwyktdsj	山海藏墟，无眼窥天第三季
 shcxwyktdwj	山海藏墟,无眼窥天第五季
@@ -5607,6 +5610,7 @@ smcqwdlpsdl	双面宠妻：我的老婆是大佬
 smcs	索命厨师
 smcsh	四美除三害
 smcsj	神秘慈善家
+smcsssnptzycshdl	沈湄穿书兽世,女配她终于吃上好的了
 smczrc	师妹藏拙日常
 smd	杀木地
 smd	神秘岛
@@ -7322,6 +7326,7 @@ snkgjjbszgsyspltxecdmhwsbeqk	2025斯诺克国际锦标赛资格赛 伊什普利�
 snkgjjbszgszadklstd	2025斯诺克国际锦标赛资格赛 张安达6-3克里斯·托顿 20251002
 snkgjjbszgszadklstdqz	2025斯诺克国际锦标赛资格赛 张安达6-3克里斯·托顿（秦正） 20251002
 snkgjjbszgszksedflkajb	2025斯诺克国际锦标赛资格赛 扎克·舒尔第6-2菲拉克·阿贾博 20251001
+snkgjlsyqsdyxzjlwexnssywf	斯诺克冠军联赛邀请赛第一小组:加里·威尔逊VS侯赛因·瓦菲
 snkglemcyp	斯诺克 格雷厄姆4-3曹宇鹏 20230817
 snkglemcyplz	斯诺克 格雷厄姆4-3曹宇鹏 20230817（李照）
 snkglmdtblhjs	斯诺克 格雷姆·多特4-2巴里·霍金斯  20231003
@@ -11222,6 +11227,7 @@ srzgsdwxxddej	谁让这个山大王修仙的！第二季
 srzgwmxxd	谁让这个文盲修仙的
 srzgwmxxddej	谁让这个文盲修仙的第二季
 srzgwmxxddsj	谁让这个文盲修仙的第三季
+srzgwmxxddsj	谁让这个文盲修仙的第四季
 srzj	神人之家
 srzjdyjs	死人之镜[电影解说]
 srzjdyjs	神人之家[电影解说]

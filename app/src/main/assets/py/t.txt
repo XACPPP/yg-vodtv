@@ -948,6 +948,7 @@ tdlr	天地粮人
 tdlsxswkcycwwyhdej	听懂老鼠心声，我靠采药成为万元户第二季
 tdlttht	他的陆太太很甜
 tdlwm	她的猎物们
+tdlwtdc	她的猎物,她的城
 tdly	天地龙吟
 tdlypyjjjmsg	天定良缘：拼演技姐就没输过
 tdlys	他的厉医生
@@ -2090,6 +2091,7 @@ tj	桃烬
 tj	淘金
 tj	痛击
 tj	痛觉
+tj	瞳鉴
 tj	突击
 tj	糖精
 tj	通奸
@@ -2151,6 +2153,7 @@ tjdej	炭疽第二季
 tjdfthhwpclzswy	天降毒妃：退婚后我碰瓷了战神王爷
 tjdgfwyml	替嫁当寡妇，我赢麻了
 tjdghwkqdtxwd	替嫁东宫后我靠签到天下无敌
+tjdh	团结大会2026
 tjdhnhmzmyznx	替嫁当后娘侯门主母养崽逆袭
 tjdhnhmzmyznx	替嫁当后娘，侯门主母养崽逆袭
 tjdj	天降大劫
@@ -2176,6 +2179,7 @@ tjdrdyjs	天降大任[电影解说]
 tjdsn	田间的少年
 tjdsndej	田间的少年第二季
 tjdsywfszbx	天降的兽医王妃，素质不详
+tjdtjjtzsl	替嫁当天,将军他重生了
 tjdtpzzgsgxl	替嫁当天,裴总在公司官宣了
 tjdwxshwzbbhl	听见动物心声后我直播爆红了
 tjdyjs	天军[电影解说]
@@ -2630,6 +2634,7 @@ tjxcsdwcwfgh	天降小财神，带我成为富贵花
 tjxd	突击行动
 tjxf	太极先锋
 tjxfx	天降小福星
+tjxfxddhshqj	天降小福星,兜兜唤兽护全家
 tjxfxhxgdn	天降小福星，欢喜过大年
 tjxfxjlmmqjc	天降小福星，锦鲤妹妹全家宠
 tjxfxlqx	天降小福星来牵线
@@ -5405,6 +5410,7 @@ twxnd	台湾学呢啲
 twxs	台湾72小时
 twxshqzlyxgyz	听我心声后齐总连夜修改遗嘱
 twxshsbsyt	听我心声后速抱四爷腿
+twxszfpqjcfjb	听我心声之反派全家踹翻剧本
 twxszyjkqnwydttc	投喂小兕子！一镜跨千年，我养大唐团宠
 twxtdsdlbdck	通往夏天的隧道，离别的出口
 twxy	甜吻驯养
@@ -5781,6 +5787,7 @@ txtzcdjj	太玄胎珠传第九季
 txtzcdlj	太玄胎珠传第六季
 txtzcdqj	太玄胎珠传第七季
 txtzcdsj	太玄胎珠传第三季
+txtzcdsj	太玄胎珠传第十季
 txtzcdsj	太玄胎珠传第四季
 txtzcdsyj	太玄胎珠传第十一季
 txtzzlx	他夏天住在楼下

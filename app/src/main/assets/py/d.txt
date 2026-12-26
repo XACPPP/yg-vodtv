@@ -944,6 +944,7 @@ ddkfdhy	低度开发的回忆
 ddkhsj	答得快好世界
 ddkkwjdljbbbl	爹爹快看，我捡的垃圾变宝贝了
 ddkmxsblmcwwdcg	大胆开麦:心声爆了满朝文武都吃瓜
+ddkmxsblmcwwdcgdej	大胆开麦:心声爆了满朝文武都吃瓜第二季
 ddl	达道里
 ddlbbhr	低调老爸不好惹
 ddlc	导弹旅长
@@ -2509,6 +2510,7 @@ djlsbllnsdhm	德甲联赛 柏林联VS海登海姆 20251129
 djlsbllnsestyje	德甲联赛 柏林联VS荷尔斯泰因基尔 20250302
 djlsbllnsewsbg	德甲联赛:柏林联VS埃尔沃斯贝格20261010
 djlsbllnsfhm	德甲联赛 柏林联VS霍芬海姆 20250913
+djlsbllnsfhm	德甲联赛:柏林联VS霍芬海姆20261221
 djlsbllnsgsb	德甲联赛 柏林联VS奥格斯堡 20250116
 djlsbllnsgsb	德甲联赛：柏林联VS奥格斯堡20260516
 djlslpdsgsbkl	顶尖律师老婆打输官司崩溃了
@@ -4062,6 +4064,7 @@ dnq	当年情
 dnqj	嫡女权记
 dnqjwm	带你去见我妈
 dnqjwmdyjs	带你去见我妈[电影解说]
+dnqmflctbjy	嫡女权谋:覆了朝堂报旧怨
 dnqr	电脑情人
 dnqwcjkwfszz	当年求我存巨款，我反手转走
 dnqxzq	电脑奇侠重启
@@ -5393,6 +5396,7 @@ dswyhpb	毒手巫医横屏版
 dswytsst	都市：我有透视神瞳
 dswyygjbp	都市我有一个聚宝盆
 dswyyshyjj	都市：我有一双火眼金睛
+dswyyzbgl	都市,我有一尊八卦炉
 dswyyzljl	都市：我有一只老君炉
 dswzxbyn	大叔我只想便宜你
 dsx	大四喜
@@ -5933,6 +5937,7 @@ dwcc	动物成长
 dwccgmdzmm	当我拆穿闺蜜的真面目
 dwcj	动物出击
 dwcjhwbsysws	带娃闯江湖，我爸是隐世武神
+dwclfpqmh	当我成了反派亲妈后
 dwcpedjqjh	大卫·查普尔的街区聚会
 dwcs	赌王出山
 dwcwn	当我成为你
@@ -7614,6 +7619,7 @@ dyzj	渡鸦之间
 dyzjddg	大洋之间的灯光
 dyzjgl	鼎爷做节攻略
 dyzjjrbrr	道义在肩,家人不容辱
+dyzjlgdkjdxmb	大院住进了个带空间的小萌宝
 dyzl	地狱之旅
 dyzldej	地狱之轮第二季
 dyzldej	电影之旅第二季
@@ -7711,6 +7717,7 @@ dzcs	弹珠传说
 dzcshmcydlr	躲在超市后门抽烟的两人
 dzcszsbl	带着超市重生八零
 dzcthlmzszml	带崽出逃后，冷面战神追麻了
+dzcxmlztrql	带昭闯仙门:老祖他认亲了
 dzczdej	德州长子第二季
 dzczdyj	德州长子第一季
 dzd	毒中毒
@@ -7960,6 +7967,7 @@ dzslzfedwbzldsej	都重生了,这富二代我不装了第十二季
 dzslzfedwbzldsj	都重生了,这富二代我不装了第十季
 dzslzfedwbzldsj	都重生了，这富二代我不装了第三季
 dzslzfedwbzldsj	都重生了，这富二代我不装了第四季
+dzslzfedwbzldsjj	都重生了,这富二代我不装了第十九季
 dzslzfedwbzldslj	都重生了,这富二代我不装了第十六季
 dzslzfedwbzldsqj	都重生了,这富二代我不装了第十七季
 dzslzfedwbzldssj	都重生了,这富二代我不装了第十三季

@@ -194,6 +194,7 @@ mbtcnh	妹宝她超难哄
 mbtg	萌宝特工
 mbtg	萌宝特攻
 mbtgdddjyz	萌宝特工队，爹地加油追
+mbtsyqjfymc	萌宝通兽语,全家福运绵长
 mbtsyqjfymcadj	萌宝通兽语,全家福运绵长AI短剧
 mbttzhz	马不停蹄整活中
 mbtyjly	萌宝她有锦鲤运
@@ -2385,6 +2386,7 @@ mjxdjswdlmds	马甲学弟竟是我的冷面导师
 mjxdmcxsj	萌鸡小队：萌闯新世界
 mjxfqjttwxs	魔君下凡全家偷听我心声
 mjxlgwbftgcsc	满级修理工：我把废铁改成神车
+mjxltzjztcxsm	魔界小邋遢之剑宗团宠小师妹!
 mjxq	魔剑侠情
 mjxs	满级下山
 mjxsdhm	麦进小说当后妈
@@ -4616,6 +4618,7 @@ mryx	末日游戏2024
 mryxbhsslwt	末日游戏:庇护所是瞭望塔
 mryxbhsslwtdej	末日游戏:庇护所是瞭望塔 第二季
 mryxbhsslwtdlj	末日游戏:庇护所是瞭望塔第六季
+mryxbhsslwtdqj	末日游戏:庇护所是瞭望塔第七季
 mryxbhsslwtdsj	末日游戏:庇护所是瞭望塔第三季
 mryxbhsslwtdsj	末日游戏:庇护所是瞭望塔第四季
 mryxbhsslwtdwj	末日游戏:庇护所是瞭望塔第五季
@@ -6636,6 +6639,7 @@ myxdw	莫言心动晚
 myxdwcsan	莫言心动晚,此生爱你
 myxh	明月星河
 myxhezjdyjs	命运喜欢恶作剧[电影解说]
+myxmzwdzxj	魔域小萌崽,我爹在仙界
 myxndtk	没有小鸟的天空
 myxq	摩玉玄奇
 myxqdej	摩玉玄奇第二季
