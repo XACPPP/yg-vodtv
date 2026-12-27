@@ -1690,6 +1690,7 @@ qjglseasegdcw	千金归来，三个男神哥哥独宠我
 qjglsgggpdc	千金归来，四个哥哥排队宠
 qjgltbqsjca	千金归来，她被全世界宠爱
 qjgltbqsjcadej	千金归来,她被全世界宠爱第二季
+qjgltbqsjcadlj	千金归来,她被全世界宠爱第六季
 qjgltbqsjcadsj	千金归来,她被全世界宠爱第四季
 qjgltbqsjcadwj	千金归来,她被全世界宠爱第五季
 qjgltbzzbf	千金归来，她爸专治不服
@@ -2818,6 +2819,7 @@ qmzxl	青梅曾驯龙
 qmzxx	绮靡:掌心雪
 qmzxyy	全民造星5粤语
 qmzy	青梅琢玉
+qmzy	青梅竹鸭
 qmzz	全民战争
 qmzz	虔门之战
 qn	取暖
@@ -4991,6 +4993,7 @@ qydhhqnygqwht	契约订婚后前女友跪求我回头
 qydhjs	青鱼渡,狐烬书
 qydhl	奇异的河流
 qydhp	奇异的婚配
+qydjh	请原地结婚
 qydl	全员单恋
 qydlfzczys	全员大佬:非正常捉妖师
 qydlj	权欲第六季
@@ -5309,6 +5312,7 @@ qywh	情义无悔2
 qywhqlzzwqpd	契约未婚妻:厉总追我请排队
 qywj	浅衣万金
 qywmhhw	请以无名呼唤我
+qywn	囚于妄念
 qywnezj	囚于妄念(更至110集)
 qywsgfysmm	契约为始共赴余生漫漫
 qywswdspzhds	契约万兽，我带兽仆纵横大山
@@ -5661,6 +5665,7 @@ qzrslqzasp	青之壬生浪 -芹泽暗杀篇-
 qzrsqbf	曲终人散情不复
 qzs	欺诈师
 qzsqdyjs	情在深秋[电影解说]
+qzsqpzswjssm	欺诈师!欺骗众生我即是神明
 qzsqywqs	情知所起一往情深
 qzss	全职杀手
 qzsskwpphfs	欠债三十块，我凭破壶翻身

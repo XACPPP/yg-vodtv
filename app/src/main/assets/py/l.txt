@@ -3137,6 +3137,7 @@ lldsn	流浪的神女
 lldws	姥姥的外孙
 lldwsdyjs	姥姥的外孙[电影解说]
 lldwsne	姥姥的外孙女儿
+lldxa	啦啦队血案
 lldxly	啦啦队夏令营
 lldxlydyjs	啦啦队夏令营[电影解说]
 lldxn	流泪的新娘
@@ -6218,6 +6219,7 @@ lyjzyhy	龙隐九州遇红颜
 lykf	龙玉狂夫
 lykg	良夜苦果
 lykj	灵异空间
+lykjcsgdwkxxwdl	灵药空间,穿书古代我靠修仙无敌了
 lykjdyjs	灵异空间[电影解说]
 lykk	良药可口
 lykk	良药苦口

@@ -1000,6 +1000,7 @@ ddntqtszshm	等到你抬起头时转身回眸
 ddntqtszshmdej	等到你抬起头时转身回眸(第二季)
 ddntqtszshmdsj	等到你抬起头时转身回眸(第三季)
 ddntqtszshmdsj	等到你抬起头时转身回眸(第四季)
+ddntqtszshmdwj	等到你抬起头时转身回眸(第五季)
 ddnznedyj	爹爹你在哪儿第一季
 ddp	电灯泡
 ddpayy	代代平安粤语
@@ -3681,6 +3682,7 @@ dmlh	顶门立户
 dmljjswclqny	对门邻居竟是我初恋前男友
 dmljldbyrs	大明，李景隆的别样人生
 dmljldbyrsdlj	大明,李景隆的别样人生第六季
+dmljldbyrsdqj	大明,李景隆的别样人生第七季
 dmljldbyrsdqjgzj	大明,李景隆的别样人生第七季(更至350集)
 dmljldbyrsdsj	大明，李景隆的别样人生第三季
 dmljldbyrsdsj	大明，李景隆的别样人生第四季
@@ -5988,6 +5990,7 @@ dwgedys	大卫·戈尔的一生
 dwgedysdyjs	大卫·戈尔的一生[电影解说]
 dwghyx	大巫歌：恨与兴
 dwghyxdyjs	大巫歌：恨与兴[电影解说]
+dwgk	动物怪咖
 dwgl	帝王攻略
 dwglj	动物管理局
 dwglnzbhr	带娃归来女主不好惹
@@ -6083,6 +6086,7 @@ dwnssy	当我凝视深渊
 dwntdglssdxs	当我能听到高冷上司的心声
 dwnxzscxzks	大魏逆婿：重生从掀桌开始
 dwnzfcxsblwy	第五年重逢,驰先生别来无恙
+dwnzfcxsblwydej	第五年重逢,驰先生别来无恙第二季
 dwnzfwpzjbal	第五年重逢,我骗自己不爱了
 dwnzfzxszdskadj	第五年重逢,周先生再度失控AI短剧
 dwpbswsmdbx	当我跑步时我什么都不想
@@ -6405,6 +6409,7 @@ dxhkmgt	等鲜花开满归途
 dxhnqly	读心红娘牵良缘
 dxhnzjym	多想和你再见一面
 dxhq	地下黑拳
+dxhsddsj	大嘻哈时代 第三季
 dxhsmwqc	但行好事莫问前程
 dxhswwxd	但行好事无问西东
 dxht	地下孩童
@@ -7756,6 +7761,7 @@ dzdtqjs	短暂的偷情纪实
 dzdyjs	定罪[电影解说]
 dzdyjs	毒战[电影解说]
 dzdyjs	盗贼[电影解说]
+dzdywfzcrdzdbj	大周第一武夫之初入大周第八季
 dzdywfzcrdzdlj	大周第一武夫之初入大周第六季
 dzdywfzcrdzdqj	大周第一武夫之初入大周第七季
 dzdywfzcrdzdwj	大周第一武夫之初入大周第五季

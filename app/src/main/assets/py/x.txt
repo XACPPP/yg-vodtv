@@ -2574,6 +2574,7 @@ xhjdyj	驯荒记第一季
 xhjdyjs	驯悍记[电影解说]
 xhjg	星海鲛歌
 xhjgdej	星海鲛歌第二季
+xhjgdsj	星海鲛歌第三季
 xhjgs	星海机关师
 xhjhsdej	嘻哈进化史第二季
 xhjhsdsj	嘻哈进化史第三季
@@ -6122,6 +6123,7 @@ xslxqp	小森林 夏秋篇2014
 xslxqp	小森林夏秋篇
 xslxqpdyjs	小森林 夏秋篇[电影解说]
 xslxqpxqdyjs	小森林 夏秋篇 リトル・フォレスト 夏・秋[电影解说]
+xslxs	心声落夏时
 xslydyjs	心声泪影[电影解说]
 xslyg	仙师揽月归
 xslzygl	心声落在月光里
@@ -6886,6 +6888,7 @@ xtwncl	心跳为你沉沦
 xtwnlzysdjlwy	系统玩腻了，这一世当纪律委员
 xtwrmsydlzxyph	系统:万人迷神颜顶流只想演炮灰1
 xtwz	小逃亡者
+xtwzbxlfs	系统:我在百戏里封神
 xtx	新同学
 xtxb	锡铁小兵
 xtxdnll	谢天谢地你来了
@@ -8139,6 +8142,7 @@ xyc	笑咏春
 xyc	薰衣草
 xyc	薰衣草2001
 xyca	蓄意宠爱
+xycbdtx	洗冤除暴大提刑
 xycbyddqd	西游，错把玉帝当亲爹
 xycdt	向阳处的她
 xycdtdyjs	向阳处的她[电影解说]
@@ -8423,6 +8427,7 @@ xyjtzh	轩辕剑天之痕
 xyjwk	咸鱼嫁纨垮
 xyjxj	西游记续集
 xyjxjbz	心悦君兮君不知
+xyjxjbzsymxmyzdej	心悦君兮君不知山有木兮木有枝第二季
 xyjys	心遇假缘生
 xyjyt	学园救援团
 xyjyy	西游记粤语1996

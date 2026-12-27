@@ -291,6 +291,7 @@ fchldyjs	坟场回路[电影解说]
 fchq	非常婚庆
 fchrdhm	非常火热的后妈
 fchsy	飞常好声音
+fchtdhlsz	废柴和她的狐狸师尊
 fchwxkqcrj	翻车后，我笑看全村入局
 fchy	粉彩回忆
 fchzjtx	废柴皇子惊天下
@@ -3059,6 +3060,7 @@ frl	芙蓉楼
 frl	非人类
 frlbx	反人类暴行
 frldyjs	非人类[电影解说]
+frlsyy	非人类饲养员
 frlzgd	夫人来自古代
 frlzss	夫人来自深山
 frlzysqja	夫人，陆总已死请节哀

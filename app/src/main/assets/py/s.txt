@@ -480,6 +480,7 @@ scgs	双城故事
 scgs	双城故事1991
 scgs	双城故事2018
 scgsscgsdyjs	双城故事 雙城故事[电影解说]
+scgt	山村怪谈
 scgwl	杀出个未来
 scgxx	色彩高校星
 scgxzzzj	山村鬼戏之纸扎匠
@@ -1952,6 +1953,7 @@ sfxs	示范销售
 sfxzjxqwxym	生父携重金寻亲,我选养母
 sfy	三分野
 sfy	顺风鱼
+sfyabytxfqc	帅府遇难,八姨太掀翻全场
 sfycy	苏菲与朝阳
 sfydxl	师父又掉线了
 sfydyjs	双飞燕[电影解说]
@@ -3685,6 +3687,7 @@ sjbsd	手机不是爹
 sjbsfh	山鸡不是凤凰
 sjbsm	送君别时梦
 sjbt	嗜警暴徒
+sjbtjdnblxtkcl	随机摆摊假嫡女被烂系统坑惨了
 sjbtkxzy	世界杯脱口秀之夜
 sjbtwymsyscd	随机摆摊1：我用美食引蛇出洞
 sjbtwymsyscd	随机摆摊2：我用美食引蛇出洞
@@ -10785,7 +10788,9 @@ sqqr	深情侵入
 sqqrdej	深情侵入第二季
 sqqrdsj	深情侵入第三季
 sqqrdsj	深情侵入第四季
+sqqrhadz	深情侵入,谎爱待证
 sqqrynys	深情侵入,予你余生
+sqqsjyzdsdgjdyj	史前求生纪元折叠石洞古卷第一季
 sqqsyy	四驱桥圣粤语
 sqqzdd	深潜强制倒带
 sqr	深潜日
@@ -11464,6 +11469,7 @@ sscyh	四十次约会
 sscyjqjdhnnxdej	素手春野,假千金的荒年逆袭第二季
 sscymjnfzzbfdsj	杀手穿越满级农妇,专治不服第三季
 sscymjnfzzbfdsj	杀手穿越满级农妇,专治不服第四季
+sscymjnfzzbfdwj	杀手穿越满级农妇,专治不服第五季
 sscymjnfzzbfdyj	杀手穿越满级农妇，专治不服第一季
 sscysbcchnj	丧尸穿越丧彪楚迟后娘记
 sscywhgmplg	双姝穿越，我和闺蜜盘冷宫
@@ -12526,6 +12532,7 @@ sswzrjzgd	神算：我在人间攒功德
 ssx	生死线
 ssx	生死线2009
 ssxbgfqmy	岁岁相伴共赴青梅约
+ssxbgfqmydej	岁岁相伴共赴青梅约第二季
 ssxbzlcdgs	深山寻宝之陆沉的故事
 ssxcdjmer	谁是校草的救命恩人
 ssxcy	神算小村医

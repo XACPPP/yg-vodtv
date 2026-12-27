@@ -857,6 +857,7 @@ hddbygclwdwf	皇帝的白月光成了我的王妃
 hdddmmgjl	贺调度的漫漫归家路
 hddej	换挡 第二季
 hddgdgxbhdy	荒岛打工：打怪寻宝护队友
+hddhcynflwntqhgblllg	皇帝带回穿越女废了我那天全后宫搬来了冷宫
 hddhjz	憨豆的黄金周
 hddhjzdyjs	憨豆的黄金周[电影解说]
 hddhnyt	回到大婚那一天
@@ -933,6 +934,7 @@ hdggy	霍东阁国语
 hdgk	海底怪客
 hdgl	魂帝归来
 hdgm	蝴蝶公墓
+hdgnnftz	惑东宫,拿捏疯太子
 hdgqbcm	回到过去变成喵
 hdgqwcn	回到过去未成年
 hdgqybn	回到过去拥抱你
@@ -1933,6 +1935,7 @@ hh	花火2015
 hh	花货
 hh	还魂
 hh	还魂1
+hh	魂环
 hh	黄海
 hh	黄祸
 hh	黑河
@@ -1945,6 +1948,7 @@ hha	狠狠爱
 hhabswj	黄河岸边是我家
 hhaxzjqlbl	婚后爱：修真娇妻撩爆了
 hhay	婚后暗涌
+hhaydej	婚后暗涌第二季
 hhayzcl	婚后暗夜再沉沦
 hhbdyjs	666号航班[电影解说]
 hhbfazy	婚后奔放爱自由
@@ -8201,3 +8205,4 @@ hzzsl	核战总司令
 hzzszhzfhdg	红蜘蛛3：水中花之粉红帝国
 hzzx	合众秩序
 hzzzbxt	红蜘蛛:枕边凶徒
+hzzzy	红妆斩浊谣

@@ -763,6 +763,7 @@ ajldsd	安吉拉的圣诞
 ajldtw	阿基拉的逃亡
 ajldyjs	阿基拉[电影解说]
 ajlfcmjcnwrxxnxdtmh	俺叫李凡尘：满级菜农误入修仙女校·动态漫画
+ajlgwjplpzmldyj	傲娇老公我就怕老婆怎么了第一季
 ajlhpzds	阿基拉和拼字大赛
 ajlhpzdsdyjs	阿基拉和拼字大赛[电影解说]
 ajlhyj	安吉拉怀孕记
@@ -982,6 +983,7 @@ almezjasdndj	阿拉姆恩之剑：阿斯达年代记
 almm	爱莲妹妹
 almrtsdyjs	暗流2：末日天使[电影解说]
 almsa	奥勒谋杀案
+almsadj	奥勒谋杀案 第二季
 almsadyjs	奥勒谋杀案[电影解说]
 almzjasdndj	阿拉蒙之剑：阿斯达年代记
 aln	阿琳娜
@@ -1209,6 +1211,7 @@ amttxxdyjs	阿弥陀堂讯息[电影解说]
 amtxh	俺妈田小花
 amws	澳门往事
 amwszdj	澳门往事之赌诫
+amwt	爱慕未停
 amwxwqymx	阿妈唔信我去亚马逊
 amwy	爱妹物语
 amxddl	爱冒险的朵拉2
