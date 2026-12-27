@@ -106,7 +106,7 @@ fun PhoneApp(s: UiState) {
     val cfg = LocalConfiguration.current
     val isWide = cfg.screenWidthDp >= 600
     val ver = remember(ctx) {
-        runCatching { ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName }.getOrNull() ?: "2.38"
+        runCatching { ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName }.getOrNull() ?: "2.39"
     }
 
     val isVodPlay = s.zone == Zone.VOD_PLAY

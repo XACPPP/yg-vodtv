@@ -6,9 +6,9 @@
 公共源表 `live.json` 382 台合并（同名台并档）。包名沿用 `com.yg.vodtv`，
 所以从旧的 Java 版（≤v2.26）能原地覆盖升级，不用卸载。
 
-当前版本：**v2.38（versionCode 51）** —— 补上历史记录：直播「★ 常看」+ 点播「继续观看」与断点续播。
+当前版本：**v2.39（versionCode 52）** —— 单 APK 双端适配（TV + 安卓手机）+ 手机端 Obsidian Gold 黑金 UI 重设计。
 源码与成品在 <https://github.com/XACPPP/yg-vodtv>，打 tag 自动出包并发 Release
-（[v2.38](https://github.com/XACPPP/yg-vodtv/releases/tag/v2.38) 已发布，`YGTV.apk` 11,756,556 B）。
+（[v2.39](https://github.com/XACPPP/yg-vodtv/releases/tag/v2.39) 由 CI 自动构建发布，`YGTV.apk` 体积见 Release 页面）。
 
 > v2.26 及更早是**旧 Java 版**（原生 View + MediaPlayer，手写 aapt2/javac/d8 打包）的实现记录，
 > 源码已整目录归档到 `legacy/java/`（不参与构建），历史章节保留作为参考。
@@ -147,6 +147,16 @@ Web 版 226 → **217 台**。复验 `check_play.py`：App 版 **OK 415 / LIST_O
 **验证**：`live_proxy.py` 端到端 —— `/health` 返回 `ok channels=401`，
 `/live/5.m3u8` 返回合法播放列表，拉分片 `HTTP=200 SIZE=3084140 TYPE=video/mp2t` 首字节 `0x47`；
 抽查 15 台播放列表层级 **15/15 单层**。
+
+### v2.39：单 APK 双端适配 + 手机端 Obsidian Gold 黑金 UI 重设计
+
+- **单包双端形态**：保留包名 `com.yg.vodtv`、同一把签名校验摘要与 `minSdk = 21`，**零新增第三方依赖**；`Adaptive.kt` 按 `UI_MODE_TYPE_TELEVISION` / `FEATURE_LEANBACK` / `!FEATURE_TOUCHSCREEN` 自动识别 TV / 手机，`Prefs.uiMode` 可手动覆写（自动 / 手机 / TV）。
+- **手机端外壳与独立设计系统**：新增 `UiPhone.kt`（3380 行）手机端外层、`PhoneTheme.kt`（521 行）独立黑金设计系统与 `UiPlayer.kt`（1365 行）手机播放器；包含 4 入口悬浮胶囊底栏、Hero 精选焦点卡、「继续观看」横滑续播条、无框海报墙、沉浸式详情头图、选集纯本地正/倒序与超 24 集折叠、直播状态条 + 本地频道快搜 + `LiveWaveIndicator`、暗玻璃播放器 HUD + 缓冲进度底条、三弹层统一拖拽把手、工具抽屉两个无框分组卡片及手机专属更新弹窗。
+- **手机手势**：单击显隐、双击播/停、左半屏亮度、右半屏音量、横滑 Seek 预览、0.5x–2.0x 倍速、锁屏防误触、选集/线路弹层。
+- **直播外网与更新续拉**：异步 1.5s 探测电信内网，不通时优先公共源并标注纯内网台（TV 默认顺序不变）；Android 8+ 授完「安装未知应用」返回后自动续拉安装器。
+- **TV 端零回归**：`TvApp`、`VodPlayer`、`UpdDialog` TV 分支、`Theme.kt` 布局常量（`COLS=6` / `DCOLS=6` / `KbCols=8` / `ResCols=4` / `TopH=92.dp` / `HintH=46.dp` / `PosterH=170.dp` / `PostW=320` / `PostH=380` / `Modifier.aurora`）与 `com.jamdeo.tv.vod.ASSERT` / `resyncVolume` 全部未改；`UiPlayer.kt` 1–322 行逐字节未动。
+- **兼容性**：不使用 `RenderEffect` / `createBlurEffect` / `Modifier.blur`（保 `minSdk = 21`），全仓唯一命中是 `Theme.kt:73` 的注释文字。
+- **构建与验证口径**：`assembleDebug` + `assembleRelease` 双构建 `RC: 0`，Release 包 12,007,692 B（11.45 MB）、`BAD: []`；**手机端未做真机目视验收**（本环境无安卓手机），TV 端真机验收在 v2.38 及更早版本完成，本轮仅做静态零回归核验。
 
 ### v2.38：历史记录 —— 直播「★ 常看」+ 点播「继续观看 / 断点续播」
 

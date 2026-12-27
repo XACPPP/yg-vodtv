@@ -13,8 +13,8 @@ android {
         applicationId = "com.yg.vodtv"
         minSdk = 21
         targetSdk = 34
-        versionCode = 51
-        versionName = "2.38"
+        versionCode = 52
+        versionName = "2.39"
     }
 
     signingConfigs {
