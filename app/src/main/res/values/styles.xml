@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 兼容 API 21 的深色非全屏主题：不带 .Fullscreen，避免 imePadding / adjustResize 失效 -->
+    <style name="Theme.YgVodTv" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF070B12</item>
+        <item name="android:statusBarColor">#FF070B12</item>
+        <item name="android:navigationBarColor">#FF070B12</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>

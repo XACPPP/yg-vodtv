@@ -16,6 +16,8 @@ object History {
     private const val MAX_LIVE = 40
     /** 继续观看最多留几部：够翻好几屏，又不至于让首屏读文件变慢 */
     private const val MAX_VOD = 60
+    /** 搜索历史最多留 10 条 */
+    private const val MAX_SEARCH = 10
 
     private fun sp(c: Context) = c.getSharedPreferences("hist", Context.MODE_PRIVATE)
 
@@ -154,6 +156,41 @@ object History {
 
     fun clear(c: Context) {
         sp(c).edit().remove("live").remove("vod").apply()
+    }
+
+    /* ==================== 搜索历史 ==================== */
+
+    private fun searchArr(c: Context): JSONArray =
+        runCatching { JSONArray(sp(c).getString("search", "[]")) }.getOrDefault(JSONArray())
+
+    /** 最近搜索在前，最多 MAX_SEARCH 条 */
+    fun searchAll(c: Context): List<String> {
+        val arr = searchArr(c)
+        val out = ArrayList<String>(arr.length())
+        for (i in 0 until arr.length()) {
+            val s = arr.optString(i).trim()
+            if (s.isNotEmpty()) out.add(s)
+        }
+        return out
+    }
+
+    /** 记录一条搜索词：去重并移到队头，最多保留 MAX_SEARCH 条 */
+    fun addSearch(c: Context, q: String) {
+        val t = q.trim()
+        if (t.isEmpty()) return
+        val prev = searchAll(c)
+        val merged = ArrayList<String>(MAX_SEARCH)
+        merged.add(t)
+        for (item in prev) {
+            if (item != t && merged.size < MAX_SEARCH) merged.add(item)
+        }
+        val out = JSONArray()
+        merged.forEach { out.put(it) }
+        sp(c).edit().putString("search", out.toString()).apply()
+    }
+
+    fun clearSearch(c: Context) {
+        sp(c).edit().remove("search").apply()
     }
 
     /** 12:34 / 1:02:03 —— 播放条和记录副标题共用同一套写法 */

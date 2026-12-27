@@ -16,6 +16,9 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import org.json.JSONArray
 import org.json.JSONObject
+import java.net.InetSocketAddress
+import java.net.Socket
+import java.net.URI
 import java.net.URLEncoder
 import java.util.Collections
 import java.util.concurrent.TimeUnit
@@ -54,7 +57,13 @@ object Config {
     const val MAX_CATS = 24
 }
 
-data class Channel(val name: String, val group: String, val urls: List<String>)
+data class Channel(
+    val name: String,
+    val group: String,
+    val urls: List<String>,
+    val isIntranetOnly: Boolean = false,
+    val jxUrls: Set<String> = emptySet(),
+)
 
 /** 一集：名字形如「第01集」，url 一定是能播的直链 */
 data class Episode(val name: String, val url: String)
@@ -95,7 +104,7 @@ data class Vod(
 
 object Prefs {
     private fun sp(c: Context) = c.getSharedPreferences("tv", Context.MODE_PRIVATE)
-    fun mode(c: Context) = sp(c).getString("mode", "live") ?: "live"
+    fun mode(c: Context, default: String = "live"): String = sp(c).getString("mode", default) ?: default
     fun setMode(c: Context, m: String) = sp(c).edit().putString("mode", m).apply()
     fun channel(c: Context) = sp(c).getString("ch", "") ?: ""
     fun setChannel(c: Context, n: String) = sp(c).edit().putString("ch", n).apply()
@@ -104,6 +113,15 @@ object Prefs {
     /** 画面比例：0 自动 / 1 适应 / 2 铺满（与旧 Java 版 MODE_AUTO/FIT/FILL 同序） */
     fun scale(c: Context) = sp(c).getInt("scale", 0).coerceIn(0, 2)
     fun setScale(c: Context, v: Int) = sp(c).edit().putInt("scale", v).apply()
+    /** 界面模式：auto / phone / tv */
+    fun uiMode(c: Context): String = sp(c).getString("ui_mode", "auto") ?: "auto"
+    fun setUiMode(c: Context, v: String) = sp(c).edit().putString("ui_mode", v).apply()
+    /** 手机端直播外网公共源优先开关（默认开启） */
+    fun livePreferPublic(c: Context): Boolean = sp(c).getBoolean("live_pub", true)
+    fun setLivePreferPublic(c: Context, v: Boolean) = sp(c).edit().putBoolean("live_pub", v).apply()
+    /** 点播倍速（0.5x ~ 2.0x） */
+    fun playbackSpeed(c: Context): Float = sp(c).getFloat("vod_speed", 1f).coerceIn(0.5f, 2.0f)
+    fun setPlaybackSpeed(c: Context, v: Float) = sp(c).edit().putFloat("vod_speed", v.coerceIn(0.5f, 2.0f)).apply()
 }
 
 object Net {
@@ -190,6 +208,9 @@ object LiveData {
     @Volatile
     private var cache: List<Channel>? = null
 
+    @Volatile
+    var lastIntranetOk: Boolean? = null; private set
+
     fun table(ctx: Context): List<Channel> = cache ?: synchronized(this) {
         cache ?: load(ctx).also { cache = it }
     }
@@ -197,6 +218,7 @@ object LiveData {
     private fun load(ctx: Context): List<Channel> {
         // 组 → 台名 → 地址表；LinkedHashMap 保序：台序就是表里的书写顺序
         val byGroup = LinkedHashMap<String, LinkedHashMap<String, MutableList<String>>>()
+        val jxSet = HashSet<String>()
 
         fun put(group: String, name: String, url: String) {
             if (name.isEmpty()) return
@@ -214,7 +236,9 @@ object LiveData {
             val p = line.trim().split("|")
             if (p.size < 3) continue
             val g = jxName[p[0]] ?: continue
-            put(g, p[1].trim(), p[2].trim())
+            val url = p[2].trim()
+            if (url.startsWith("http://") || url.startsWith("https://")) jxSet.add(url)
+            put(g, p[1].trim(), url)
         }
 
         // 2) 公共源：优先用缓存下来的新版本（上一轮刷新过的），没有就用包里那份
@@ -240,9 +264,68 @@ object LiveData {
         val out = ArrayList<Channel>(512)
         for (g in ORDER) {
             val chs = byGroup[g] ?: continue
-            for ((name, urls) in chs) out.add(Channel(name, g, urls))
+            for ((name, urls) in chs) {
+                val jx = urls.filter { it in jxSet }.toSet()
+                val intranetOnly = urls.isNotEmpty() && urls.all { it in jxSet }
+                out.add(Channel(name, g, urls, isIntranetOnly = intranetOnly, jxUrls = jx))
+            }
         }
         Diag.w("live", "频道表 " + out.size + " 台 组=" + out.map { it.group }.distinct().joinToString("/"))
+        return out
+    }
+
+    /** 探测江西电信内网单播是否可达（仅手机端异步调用，不阻塞首帧起播） */
+    suspend fun probeIntranet(jxSampleUrl: String?, timeoutMs: Int = 1500): Boolean = withContext(Dispatchers.IO) {
+        val ok = runCatching {
+            val raw = jxSampleUrl?.trim().orEmpty()
+            if (raw.isEmpty()) return@runCatching false
+            val uri = URI(raw)
+            val host = uri.host
+            if (host.isNullOrBlank()) return@runCatching false
+            val port = if (uri.port > 0) uri.port else if (uri.scheme.equals("https", true)) 443 else 80
+            Socket().use { s ->
+                s.connect(InetSocketAddress(host, port), timeoutMs)
+            }
+            true
+        }.getOrDefault(false)
+        lastIntranetOk = ok
+        Diag.w("live", "内网探测=" + ok + " timeout=" + timeoutMs + "ms")
+        ok
+    }
+
+    /** 取第一条内网单播 URL 供探活抽样 */
+    fun firstJxUrl(channels: List<Channel>): String? =
+        channels.firstNotNullOfOrNull { c -> c.jxUrls.firstOrNull() }
+
+    /**
+     * 按设备与网络环境重排频道与线路：
+     * - TV 端、关闭公共源优先或内网可达时原样返回（TV 零变化）
+     * - 手机外网公共源优先时：单台内公共源排前、内网源排后（不丢弃兜底）；组内非纯内网台排在纯内网台前
+     */
+    fun reorderForDevice(
+        base: List<Channel>,
+        isTv: Boolean,
+        preferPublic: Boolean,
+        intranetOk: Boolean,
+    ): List<Channel> {
+        if (isTv || !preferPublic || intranetOk) return base
+        val byGroup = LinkedHashMap<String, MutableList<Channel>>()
+        for (ch in base) {
+            val urls = if (ch.jxUrls.isEmpty() || ch.isIntranetOnly) {
+                ch.urls
+            } else {
+                val pub = ch.urls.filter { it !in ch.jxUrls }
+                val jx = ch.urls.filter { it in ch.jxUrls }
+                pub + jx
+            }
+            byGroup.getOrPut(ch.group) { ArrayList() }.add(ch.copy(urls = urls))
+        }
+        val out = ArrayList<Channel>(base.size)
+        for ((_, list) in byGroup) {
+            val (intranetOnly, hasPublic) = list.partition { it.isIntranetOnly }
+            out.addAll(hasPublic)
+            out.addAll(intranetOnly)
+        }
         return out
     }
 

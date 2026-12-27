@@ -36,13 +36,17 @@ data class UpdState(
 
     /** 浮层主状态行 */
     val line: String
-        get() = when (phase) {
-            UpdPhase.DOWNLOAD -> if (total > 0L) "$pct%  $doneMb / $totalMb MB   $speedMb MB/s"
-            else "$doneMb MB   $speedMb MB/s"
-            UpdPhase.READY -> "下载完成，正在拉起系统安装器…"
-            UpdPhase.LAUNCH -> "已打开系统安装界面，用遥控器选「安装」即可完成升级"
-            UpdPhase.ERROR -> "失败：$err"
-        }
+        get() = lineFor(isTv = true)
+
+    /** 浮层主状态行（区分 TV 遥控器与手机触控文案） */
+    fun lineFor(isTv: Boolean): String = when (phase) {
+        UpdPhase.DOWNLOAD -> if (total > 0L) "$pct%  $doneMb / $totalMb MB   $speedMb MB/s"
+        else "$doneMb MB   $speedMb MB/s"
+        UpdPhase.READY -> "下载完成，正在拉起系统安装器…"
+        UpdPhase.LAUNCH -> if (isTv) "已打开系统安装界面，用遥控器选「安装」即可完成升级"
+        else "已打开系统安装界面，请点击「安装」即可完成升级"
+        UpdPhase.ERROR -> "失败：$err"
+    }
 }
 
 object Upd {
@@ -164,8 +168,10 @@ object Upd {
      * API 24 起 file:// 会被 FileUriExposedException 拦，必须走 FileProvider 的 content://；
      * 反过来 Android 5.x 的安装器不认 content://，只能 file://。两条路都留着。
      */
-    fun install(ctx: Context, f: File): String {
-        if (!f.exists() || f.length() < 1024L * 1024L) return "安装包不见了，按 OK 重新下载"
+    fun install(ctx: Context, f: File, isTv: Boolean = true): String {
+        if (!f.exists() || f.length() < 1024L * 1024L) {
+            return if (isTv) "安装包不见了，按 OK 重新下载" else "安装包不见了，请点击重试重新下载"
+        }
 
         // Android 8.0+ 还要单独打开「安装未知应用」，否则 startActivity 直接抛
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !ctx.packageManager.canRequestPackageInstalls()) {
@@ -177,7 +183,8 @@ object Upd {
                     ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                 )
             }
-            return "请先在设置里允许「安装未知应用」，再按 OK 重试"
+            return if (isTv) "请先在设置里允许「安装未知应用」，再按 OK 重试"
+            else "请先在设置里允许「安装未知应用」，返回后点击重试"
         }
 
         val uri = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {

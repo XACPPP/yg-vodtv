@@ -28,6 +28,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+          # 账号 Actions 存储总额只有 500MB，而 Gradle 依赖缓存单份就是 319MB，
+          # 且每次 build 因 key 变化都会新生成一份，之前正是它把配额打满。
+          # 本仓库是打 tag 才编译（低频），关掉缓存省配额，代价只是每次多下载依赖。
+          cache-disabled: true
 
       - name: 装 Android SDK 组件
         uses: android-actions/setup-android@v3

@@ -2,6 +2,7 @@ package com.yg.vodtv
 
 import android.content.Context
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -31,10 +32,16 @@ val SCALE_FULL = arrayOf(
     "铺满（超出部分裁掉）",
 )
 
-/** 全部按键逻辑集中在这里（与 HTML 原型一一对应），界面只负责按状态画焦点。 */
+/** 全部按键与触控语义动作集中在这里，界面按状态渲染并调用动作方法。 */
 class UiState(private val ctx: Context, private val scope: CoroutineScope, private val onExit: () -> Unit) {
+    /** 外部遥控器硬键路由触发时强制锁 TV 模式 */
+    private var forcedTv = false
+    var profile by mutableStateOf(DeviceDetector.detect(ctx, false)); private set
+    val isTv: Boolean get() = profile.isTv
+
     val live = LiveController(ctx, scope)
-    var mode by mutableStateOf(Prefs.mode(ctx))
+    /** TV 首次默认直播，手机首次默认点播，后续均记住上次切换习惯 */
+    var mode by mutableStateOf(Prefs.mode(ctx, if (profile.isTv) "live" else "vod"))
     var zone by mutableStateOf(Zone.BAR)
     var bar by mutableIntStateOf(if (mode == "vod") 1 else 0)
     var barShow by mutableStateOf(true)
@@ -43,6 +50,16 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
     var tab by mutableIntStateOf(0); var g by mutableIntStateOf(0)
     var kb by mutableIntStateOf(0); var rg by mutableIntStateOf(0)
     var q by mutableStateOf("")
+
+    /** 手机端 UI 与播放控制扩展状态 */
+    var phoneToolsOpen by mutableStateOf(false)
+    @set:JvmName("_setLiveFullscreen") var liveFullscreen by mutableStateOf(false); private set
+    @set:JvmName("_setPlayerLocked") var playerLocked by mutableStateOf(false); private set
+    var playbackSpeed by mutableFloatStateOf(Prefs.playbackSpeed(ctx))
+    var livePreferPublic by mutableStateOf(Prefs.livePreferPublic(ctx))
+    var searchHistory by mutableStateOf<List<String>>(History.searchAll(ctx))
+    var onWindowPolicyChanged: (() -> Unit)? = null
+
     /** 点播分类条：0 号恒为「推荐」，其余是各源分类表归并后的结果（异步到手后替换） */
     var cats by mutableStateOf<List<Cat>>(Cats.cached(ctx) ?: listOf(Cat("推荐", emptySet(), emptySet())))
     /** 各源的真实分类（不含本地虚拟出来的「继续观看」），刷新分类表后从这里重建分类条 */
@@ -81,7 +98,7 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
     val epTotal: Int get() = playing?.lines?.getOrNull(epLine)?.eps?.size ?: 0
     val epNow: String get() = playing?.lines?.getOrNull(epLine)?.eps?.getOrNull(epIdx)?.name ?: ""
 
-    private var auto = mode == "live"
+    private var auto = profile.isTv && mode == "live"
     private var exitPending = false
     private var vodBack = Zone.GRID
     private var idle: Job? = null; private var toastJob: Job? = null
@@ -90,6 +107,7 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
     private var vodTick: Job? = null
 
     init {
+        live.applyDeviceProfile(profile.isTv)
         live.onVodFail = { msg -> toast(msg, 3000) }
         // 上一个版本下过的更新包已经装完就删掉，别长期占着 12MB 空间
         runCatching { Upd.cleanup(ctx) }
@@ -160,7 +178,7 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
             Diag.w("upd", "下载完成 " + f.absolutePath + " " + f.length() + "B")
             upd = upd?.copy(phase = UpdPhase.READY, done = f.length(), total = f.length(), speed = 0)
             delay(350)   // 让「下载完成」这行字闪一下，别一帧就跳走
-            val err = Upd.install(ctx, f)
+            val err = Upd.install(ctx, f, isTv)
             if (err.isEmpty()) {
                 Diag.w("upd", "已拉起安装器")
                 upd = upd?.copy(phase = UpdPhase.LAUNCH)
@@ -171,51 +189,63 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
         }
     }
 
-    /** 更新浮层里的按键：OK 重试/重新拉起，返回关掉浮层 */
-    private fun updKey(k: Rk) {
+    /** 关闭更新浮层（下载中则同时取消下载） */
+    fun dismissUpdate() {
         val u = upd ?: return
-        when (k) {
-            Rk.B -> if (u.phase == UpdPhase.DOWNLOAD) {
-                updJob?.cancel(); Diag.w("upd", "用户取消下载"); upd = null
-            } else {
-                Diag.w("upd", "关闭更新浮层 " + u.phase); upd = null
-            }
-            Rk.OK -> when (u.phase) {
-                UpdPhase.ERROR -> {
-                    val f = Upd.apkFile(ctx, u.tag)
-                    if (f.exists() && f.length() > 1024L * 1024L) {
-                        // 包还在（多半是安装器那步失败），直接重试安装，不必重下 12MB
-                        val err = Upd.install(ctx, f)
-                        upd = if (err.isEmpty()) u.copy(phase = UpdPhase.LAUNCH, err = "")
-                        else u.copy(phase = UpdPhase.ERROR, err = err)
-                    } else {
-                        scope.launch {
-                            upd = u.copy(phase = UpdPhase.DOWNLOAD, err = "")
-                            val info = runCatching { Update.latest() }.getOrNull()
-                            if (info == null || info.url.isEmpty()) {
-                                upd = u.copy(phase = UpdPhase.ERROR, err = "拿不到下载地址，请检查网络")
-                                return@launch
-                            }
-                            startUpdate(info, u.cur)
+        if (u.phase == UpdPhase.DOWNLOAD) {
+            updJob?.cancel(); Diag.w("upd", "用户取消下载"); upd = null
+        } else {
+            Diag.w("upd", "关闭更新浮层 " + u.phase); upd = null
+        }
+    }
+
+    /** 重试当前更新（APK 已完整下载则直接重新拉起安装器，否则重下） */
+    fun retryUpdate() {
+        val u = upd ?: return
+        when (u.phase) {
+            UpdPhase.ERROR -> {
+                val f = Upd.apkFile(ctx, u.tag)
+                if (f.exists() && f.length() > 1024L * 1024L) {
+                    // 包还在（多半是安装器那步失败），直接重试安装，不必重下 12MB
+                    val err = Upd.install(ctx, f, isTv)
+                    upd = if (err.isEmpty()) u.copy(phase = UpdPhase.LAUNCH, err = "")
+                    else u.copy(phase = UpdPhase.ERROR, err = err)
+                } else {
+                    scope.launch {
+                        upd = u.copy(phase = UpdPhase.DOWNLOAD, err = "")
+                        val info = runCatching { Update.latest() }.getOrNull()
+                        if (info == null || info.url.isEmpty()) {
+                            upd = u.copy(phase = UpdPhase.ERROR, err = "拿不到下载地址，请检查网络")
+                            return@launch
                         }
+                        startUpdate(info, u.cur)
                     }
                 }
-                UpdPhase.LAUNCH -> {
-                    val err = Upd.install(ctx, Upd.apkFile(ctx, u.tag))
-                    if (err.isNotEmpty()) upd = u.copy(phase = UpdPhase.ERROR, err = err)
-                }
-                else -> {}
+            }
+            UpdPhase.LAUNCH -> {
+                val err = Upd.install(ctx, Upd.apkFile(ctx, u.tag), isTv)
+                if (err.isNotEmpty()) upd = u.copy(phase = UpdPhase.ERROR, err = err)
             }
             else -> {}
         }
     }
 
-    /** 播放页 2 秒无操作隐藏菜单；直播卡片被选中后 2 秒自动进入播放 */
+    /** 更新浮层里的按键：OK 重试/重新拉起，返回关掉浮层 */
+    private fun updKey(k: Rk) {
+        when (k) {
+            Rk.B -> dismissUpdate()
+            Rk.OK -> retryUpdate()
+            else -> {}
+        }
+    }
+
+    /** 播放页无操作隐藏菜单（TV 2 秒、手机 4 秒）；仅 TV 端在直播卡片停留 2 秒自动进全屏 */
     private fun arm() {
         idle?.cancel()
         if (zone == Zone.PLAY || zone == Zone.VOD_PLAY) {
-            idle = scope.launch { delay(2000); barShow = false; osd = false }
-        } else if (zone == Zone.BAR && mode == "live" && auto && bar == 0) {
+            val timeout = if (isTv) 2000L else 4000L
+            idle = scope.launch { delay(timeout); barShow = false; osd = false }
+        } else if (isTv && zone == Zone.BAR && mode == "live" && auto && bar == 0) {
             idle = scope.launch { delay(2000); zone = Zone.PLAY; barShow = false; osd = true; arm() }
         }
     }
@@ -236,6 +266,12 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
      */
     fun applyRoute(m: String) {
         if (m != "live" && m != "vod") return
+        forcedTv = true
+        profile = DeviceDetector.detect(ctx, forcedTv = true)
+        live.applyDeviceProfile(true)
+        liveFullscreen = false
+        playerLocked = false
+        phoneToolsOpen = false
         if (zone == Zone.VOD_PLAY) {
             live.player.stop(); live.vod = false; zone = Zone.BAR
         } else if (zone == Zone.PLAY && m == "vod") {
@@ -254,6 +290,7 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
             bar = 1; zone = Zone.BAR; barShow = true
         }
         arm()
+        onWindowPolicyChanged?.invoke()
         Diag.w("key", "route " + m + " → " + zone.name)
     }
 
@@ -269,15 +306,15 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
      * player.stop() 会直接释放硬解，比留着后台出画面省得多。
      */
     fun onBackground() {
-        if (zone == Zone.PLAY) {
-            stoppedByBackground = true
-            live.stop()
-            Diag.w("life", "后台：停直播"); android.util.Log.i("YGLife", "background: stop live")
-        } else if (zone == Zone.VOD_PLAY) {
+        if (zone == Zone.VOD_PLAY) {
             // 点播记着进度，回前台接着看，所以只暂停不 stop
             saveVodNow()
             live.player.pause()
             Diag.w("life", "后台：暂停点播"); android.util.Log.i("YGLife", "background: pause vod")
+        } else if (zone == Zone.PLAY || (!isTv && mode == "live" && !live.vod)) {
+            stoppedByBackground = true
+            live.stop()
+            Diag.w("life", "后台：停直播"); android.util.Log.i("YGLife", "background: stop live")
         }
     }
 
@@ -285,8 +322,10 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
     fun onForeground() {
         if (!stoppedByBackground) return
         stoppedByBackground = false
-        if (zone == Zone.PLAY && !live.vod) live.startCurrent()
-        Diag.w("life", "前台：恢复直播"); android.util.Log.i("YGLife", "foreground: resume live")
+        if ((zone == Zone.PLAY || (!isTv && mode == "live" && zone != Zone.VOD_PLAY)) && !live.vod) {
+            live.startCurrent()
+            Diag.w("life", "前台：恢复直播"); android.util.Log.i("YGLife", "foreground: resume live")
+        }
     }
 
     private fun enter() {
@@ -340,6 +379,8 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
      * 「继续观看」点进去：优先回源站把完整线路捞回来（这样选集、换线、▲▼ 切集都能用），
      * 捞不到就直接用记录里那条直链起播——旧地址哪怕换了域名，也比什么都不放强。
      */
+    fun resumeVodHistory(h: History.VHit) = resumeFrom(h)
+
     private fun resumeFrom(h: History.VHit) {
         toast("继续播放《" + h.name + "》" + (if (h.epName.isNotEmpty()) " " + h.epName else ""), 1800)
         scope.launch {
@@ -347,7 +388,7 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
             if (full != null && full.lines.isNotEmpty()) {
                 val li = h.li.coerceIn(0, full.lines.size - 1)
                 val ei = h.ei.coerceIn(0, (full.lines[li].eps.size - 1).coerceAtLeast(0))
-                playEpisode(full, li, ei, Zone.GRID, startMs = h.posMs)
+                playEpisode(full, li, ei, if (isTv) Zone.GRID else Zone.BAR, startMs = h.posMs)
             } else {
                 Diag.w("vod", "续播回源失败，用记录直链《" + h.name + "》")
                 playVodDirect(h)
@@ -361,30 +402,38 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
             id = h.id, name = h.name, pic = h.pic, url = h.url,
             remark = h.epName, src = h.src,
         )
-        playing = v; epLine = 0; epIdx = 0; vodBack = Zone.GRID
+        playing = v; epLine = 0; epIdx = 0; vodBack = if (isTv) Zone.GRID else Zone.BAR
+        playerLocked = false
         zone = Zone.VOD_PLAY; barShow = true
         live.playVod(h.url, listOf(h.url))
+        live.setSpeed(playbackSpeed)
         if (h.posMs > 5000) scope.launch { delay(600); live.player.seekTo(h.posMs) }
         startVodTick()
         arm()
+        onWindowPolicyChanged?.invoke()
     }
 
     private var searchSeq = 0
 
-    private fun doSearch() {
+    private fun doSearch(debounceMs: Long = 500L, recordHistory: Boolean = false) {
         searchJob?.cancel()
-        if (q.isEmpty()) { results = emptyList(); searchNote = ""; return }
+        val query = q.trim()
+        if (query.isEmpty()) { results = emptyList(); searchNote = ""; return }
         searchNote = "搜索中…"
         results = emptyList(); rg = 0
         val token = ++searchSeq
-        val ascii = q.all { it in 'a'..'z' || it in 'A'..'Z' }
+        val ascii = query.all { it in 'a'..'z' || it in 'A'..'Z' }
         searchJob = scope.launch {
-            delay(500)   // 连着按字母时只在最后一个字上真正发请求
+            if (debounceMs > 0L) delay(debounceMs)   // 连着输入时只在最后一个字上真正发请求
             if (token != searchSeq) return@launch
+            if (recordHistory) {
+                History.addSearch(ctx, query)
+                searchHistory = History.searchAll(ctx)
+            }
             var last = emptyList<Vod>()
             // 边到边显示：每个源一有命中就重画，不用等最慢的那个源
             try {
-                VodRepo.search(ctx, q).collect { r ->
+                VodRepo.search(ctx, query).collect { r ->
                     if (token != searchSeq) return@collect
                     last = r
                     results = r
@@ -398,7 +447,7 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
             if (token != searchSeq) return@launch
             rg = 0
             searchNote = if (last.isNotEmpty()) "共 " + last.size + " 条" + (if (ascii) " · 字母已按拼音首字母转换" else "")
-                         else "没搜到「$q」" + (if (ascii) "，可以少打几个字母试试" else "")
+                         else "没搜到「$query」" + (if (ascii) "，可以少打几个字母试试" else "")
         }
     }
 
@@ -439,6 +488,7 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
         val line = v.lines.getOrNull(li) ?: return
         val ep = line.eps.getOrNull(ei) ?: return
         playing = v; epLine = li; epIdx = ei; vodBack = back
+        playerLocked = false
         Diag.w("vod", "播放《" + v.name + "》" + line.name + " " + ep.name + " " + ep.url +
             (if (startMs > 0) " 从 " + History.mmss(startMs) + " 续播" else ""))
         val cands = ArrayList<String>(8)
@@ -450,11 +500,13 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
         }
         val alts = cands.filter { it.isNotEmpty() }.distinct()
         zone = Zone.VOD_PLAY; barShow = true
+        onWindowPolicyChanged?.invoke()
         // 先探路再起播：电视上有些播放域名直接不通，先黑屏再换源很难看
         scope.launch {
             val u = VodRepo.firstPlayable(alts.take(4)) ?: alts.first()
             if (u != alts.first()) Diag.w("vod", "改用备选线路 " + u)
             live.playVod(u, alts)
+            live.setSpeed(playbackSpeed)
             if (startMs > 5000) {
                 // 等播放器把时长摸出来再跳，否则 seek 会被当成 0 时长丢掉
                 repeat(20) {
@@ -468,6 +520,7 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
             }
         }
         startVodTick()
+        arm()
     }
 
     /** 播放页 ▲▼ 切集：同一条线路里走，到头给提示不走位 */
@@ -573,6 +626,411 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
         zone = Zone.RESULTS; rg = 0
     }
 
+    /* ==================== 触控 / 语义动作层（双端共享） ==================== */
+
+    /** 切换顶层模式（"live" / "vod"） */
+    fun switchMode(m: String) {
+        if (m != "live" && m != "vod") return
+        if (zone == Zone.VOD_PLAY) closeVodPlayer()
+        liveFullscreen = false
+        playerLocked = false
+        auto = false
+        bar = if (m == "vod") 1 else 0
+        if (!isTv) {
+            detail = null
+            dFocus = false
+            zone = Zone.BAR
+        }
+        applyMode(m)
+        barShow = true
+        onWindowPolicyChanged?.invoke()
+    }
+
+    /** 切换点播分类 */
+    fun selectCat(index: Int) {
+        if (cats.isEmpty()) return
+        selectTab(index.coerceIn(0, cats.size - 1))
+    }
+
+    /** 强制刷新当前点播分类 */
+    fun refreshCurrentTab() {
+        val cat = cats.getOrNull(tab) ?: Cat("推荐", emptySet(), emptySet())
+        if (cat.name == CONTINUE) {
+            items = continueItems()
+            emptyMsg = if (items.isEmpty()) "还没有观看记录，随便点一部开个头" else ""
+            return
+        }
+        tabJob?.cancel()
+        emptyMsg = ""
+        tabJob = scope.launch {
+            val got = runCatching { VodRepo.list(ctx, cat, page = 1, fresh = true) }.getOrDefault(emptyList())
+            if (got.isNotEmpty()) {
+                items = got
+                toast("已刷新「${cat.name}」", 1500)
+            } else {
+                toast("「${cat.name}」刷新失败，稍后再试")
+            }
+        }
+    }
+
+    /** 点播海报卡片点击（在「继续观看」且有历史时直进续播，否则进详情页） */
+    fun openVodCard(v: Vod) {
+        val h = if (cats.getOrNull(tab)?.name == CONTINUE) History.vodGet(ctx, v.src, v.id) else null
+        if (h != null) resumeFrom(h) else openDetail(v)
+    }
+
+    /** 打开搜索页 */
+    fun openSearch() {
+        auto = false
+        zone = Zone.SEARCH_PAGE
+        kb = 0
+        barShow = true
+        searchHistory = History.searchAll(ctx)
+        onWindowPolicyChanged?.invoke()
+    }
+
+    /** 关闭搜索页 */
+    fun closeSearch() {
+        searchJob?.cancel()
+        zone = if (isTv) Zone.SEARCH else Zone.BAR
+        barShow = true
+        onWindowPolicyChanged?.invoke()
+    }
+
+    /** 更新搜索词：TV 限 12 字，手机放宽至 32 字（支持中文与拼音首字母，300ms 防抖并记历史） */
+    fun updateQuery(text: String, immediate: Boolean = false) {
+        val limit = if (isTv) 12 else 32
+        val next = text.take(limit)
+        if (q == next && !immediate) return
+        q = next
+        if (next.trim().isEmpty()) {
+            searchJob?.cancel()
+            results = emptyList()
+            searchNote = ""
+            rg = 0
+            return
+        }
+        val debounce = when {
+            immediate -> 0L
+            isTv -> 500L
+            else -> 300L
+        }
+        doSearch(debounceMs = debounce, recordHistory = !isTv)
+    }
+
+    /** 提交当前搜索词（软键盘搜索键） */
+    fun submitSearch() {
+        val trimmed = q.trim()
+        if (trimmed.isEmpty()) {
+            toast("请输入片名或拼音首字母")
+            return
+        }
+        History.addSearch(ctx, trimmed)
+        searchHistory = History.searchAll(ctx)
+        doSearch(debounceMs = 0L, recordHistory = false)
+    }
+
+    /** 清空搜索输入与结果 */
+    fun clearQuery() {
+        searchJob?.cancel()
+        q = ""
+        results = emptyList()
+        searchNote = ""
+        rg = 0
+    }
+
+    /** 点击搜索历史条目立即搜索 */
+    fun pickSearchHistory(text: String) {
+        val trimmed = text.trim().take(32)
+        if (trimmed.isEmpty()) return
+        q = trimmed
+        History.addSearch(ctx, trimmed)
+        searchHistory = History.searchAll(ctx)
+        doSearch(debounceMs = 0L, recordHistory = false)
+    }
+
+    /** 清空全部搜索历史 */
+    fun clearSearchHistory() {
+        History.clearSearch(ctx)
+        searchHistory = emptyList()
+    }
+
+    /** 打开影片详情页 */
+    fun openDetail(v: Vod) {
+        val back = when (zone) {
+            Zone.SEARCH_PAGE, Zone.RESULTS -> if (isTv) Zone.RESULTS else Zone.SEARCH_PAGE
+            else -> if (isTv) Zone.GRID else Zone.BAR
+        }
+        openDetail(v, back)
+        onWindowPolicyChanged?.invoke()
+    }
+
+    /** 关闭详情页 */
+    fun closeDetail() {
+        detail = null
+        dFocus = false
+        zone = detailBack
+        barShow = true
+        onWindowPolicyChanged?.invoke()
+    }
+
+    /** 切换详情页线路 */
+    fun selectDetailLine(idx: Int) {
+        val lines = detail?.lines ?: return
+        if (lines.isEmpty()) return
+        dLine = idx.coerceIn(0, lines.size - 1)
+        dEp = dEp.coerceIn(0, (dEps.size - 1).coerceAtLeast(0))
+        dFocus = false
+    }
+
+    /** 从详情页播放指定集数（若当前线路与集数命中历史进度则自动续播） */
+    fun playDetailEpisode(epIdx: Int) {
+        val d = detail ?: return
+        val eps = dEps
+        if (eps.isEmpty()) return
+        val target = epIdx.coerceIn(0, eps.size - 1)
+        dEp = target
+        val hit = History.vodGet(ctx, d.src, d.id)
+        val startMs = if (hit != null && hit.li == dLine && hit.ei == target) hit.posMs else 0L
+        playEpisode(d, dLine, target, Zone.DETAIL, startMs = startMs)
+    }
+
+    /** 详情页主按钮：有历史则续播，无历史则从当前选中集起播 */
+    fun playDetailResume() {
+        val d = detail ?: return
+        val hit = History.vodGet(ctx, d.src, d.id)
+        if (hit != null && d.lines.isNotEmpty()) {
+            val li = hit.li.coerceIn(0, d.lines.size - 1)
+            val ei = hit.ei.coerceIn(0, (d.lines[li].eps.size - 1).coerceAtLeast(0))
+            dLine = li
+            dEp = ei
+            playEpisode(d, li, ei, Zone.DETAIL, startMs = hit.posMs)
+        } else if (d.lines.isNotEmpty() && dEps.isNotEmpty()) {
+            playEpisode(d, dLine, dEp.coerceIn(0, dEps.size - 1), Zone.DETAIL)
+        } else if (hit != null) {
+            resumeFrom(hit)
+        } else if (d.url.isNotEmpty()) {
+            playing = d; epLine = 0; epIdx = 0; vodBack = Zone.DETAIL
+            playerLocked = false
+            zone = Zone.VOD_PLAY; barShow = true
+            live.playVod(d.url, listOf(d.url))
+            live.setSpeed(playbackSpeed)
+            startVodTick()
+            arm()
+            onWindowPolicyChanged?.invoke()
+        }
+    }
+
+    /** 退出点播播放页 */
+    fun closeVodPlayer() {
+        saveVodNow()
+        vodTick?.cancel()
+        live.player.stop()
+        live.vod = false
+        playerLocked = false
+        zone = vodBack
+        barShow = true
+        onWindowPolicyChanged?.invoke()
+    }
+
+    /** 播放/暂停切换 */
+    fun togglePlayPause() {
+        val p = live.player
+        p.playWhenReady = !p.playWhenReady
+        barShow = true
+        arm()
+    }
+
+    /** 跳转到指定毫秒位置 */
+    fun seekTo(ms: Long) {
+        val p = live.player
+        val dur = p.duration
+        val target = if (dur > 0) ms.coerceIn(0L, dur) else ms.coerceAtLeast(0L)
+        p.seekTo(target)
+        barShow = true
+        arm()
+    }
+
+    /** 相对当前位置快进/快退 */
+    fun seekBy(deltaMs: Long) {
+        seekTo(live.player.currentPosition + deltaMs)
+    }
+
+    /** 播放中切换点播线路（保留当前观看位置） */
+    fun switchVodLine(lineIdx: Int) {
+        val v = playing ?: return
+        if (lineIdx !in v.lines.indices || lineIdx == epLine) return
+        val pos = runCatching { live.player.currentPosition }.getOrDefault(0L)
+        val targetEp = epIdx.coerceIn(0, (v.lines[lineIdx].eps.size - 1).coerceAtLeast(0))
+        saveVodNow()
+        dLine = lineIdx
+        dEp = targetEp
+        playEpisode(v, lineIdx, targetEp, vodBack, startMs = pos)
+        toast("已切到 ${v.lineLabel(lineIdx)}")
+    }
+
+    /** 播放中切换到指定集数 */
+    fun switchEpisode(epIdx: Int) {
+        val v = playing ?: return
+        val eps = v.lines.getOrNull(epLine)?.eps ?: return
+        if (epIdx !in eps.indices) return
+        saveVodNow()
+        dEp = epIdx
+        playEpisode(v, epLine, epIdx, vodBack)
+    }
+
+    fun prevEpisode() { stepEpisode(-1) }
+
+    fun nextEpisode() { stepEpisode(1) }
+
+    /** 设置点播倍速（持久化并仅作用于点播，不污染直播） */
+    fun setSpeed(speed: Float) {
+        val s = speed.coerceIn(0.5f, 2.0f)
+        playbackSpeed = s
+        Prefs.setPlaybackSpeed(ctx, s)
+        if (live.vod || zone == Zone.VOD_PLAY) live.setSpeed(s)
+        val label = if (s == s.toInt().toFloat()) "${s.toInt()}.0x" else "${s}x"
+        toast("倍速：$label", 1600)
+    }
+
+    fun togglePlayerLock() { setPlayerLocked(!playerLocked) }
+
+    fun setPlayerLocked(locked: Boolean) {
+        if (playerLocked == locked) return
+        playerLocked = locked
+        if (locked) {
+            barShow = false
+            osd = false
+        } else {
+            barShow = true
+            arm()
+        }
+        onWindowPolicyChanged?.invoke()
+    }
+
+    /** 选中直播频道（可选同时进入全屏） */
+    fun selectLiveChannel(globalIdx: Int, enterFullscreen: Boolean = false) {
+        if (live.channels.isEmpty()) return
+        live.vod = false
+        live.switchTo(globalIdx, immediate = true)
+        osd = true
+        if (enterFullscreen) setLiveFullscreen(true)
+    }
+
+    /** 手机端直播全屏切换 */
+    fun setLiveFullscreen(full: Boolean) {
+        if (isTv) return
+        if (liveFullscreen == full) return
+        liveFullscreen = full
+        if (!full) playerLocked = false
+        if (full) {
+            zone = Zone.PLAY
+            barShow = true
+            osd = true
+            arm()
+        } else {
+            if (zone == Zone.PLAY || zone == Zone.PANEL) zone = Zone.BAR
+            barShow = true
+            idle?.cancel()
+        }
+        onWindowPolicyChanged?.invoke()
+    }
+
+    /** 手动切换当前直播频道的下一条线路 */
+    fun nextLiveSource() {
+        toast(live.nextSourceManual(), 2200)
+    }
+
+    /** 重试当前直播频道 */
+    fun retryLive() {
+        live.startCurrent()
+        toast("正在重试连接…", 1800)
+    }
+
+    /** 切换界面模式偏好（自动 / 手机 / TV）并立即应用 */
+    fun setUiModePref(pref: UiModePref) {
+        Prefs.setUiMode(ctx, pref.key)
+        forcedTv = false
+        profile = DeviceDetector.detect(ctx, forcedTv = false)
+        live.applyDeviceProfile(isTv)
+        auto = false
+        if (isTv) {
+            liveFullscreen = false
+            playerLocked = false
+            phoneToolsOpen = false
+        } else if (zone == Zone.PANEL) {
+            zone = Zone.BAR
+        }
+        onWindowPolicyChanged?.invoke()
+        toast("界面模式：${pref.label}（当前${if (isTv) "TV" else "手机"}）", 2200)
+    }
+
+    /** 切换手机端外网直播公共源优先偏好 */
+    fun setLivePreferPublicPref(prefer: Boolean) {
+        livePreferPublic = prefer
+        Prefs.setLivePreferPublic(ctx, prefer)
+        live.refreshOrder(prefer)
+        toast(if (prefer) "已开启外网公共源优先" else "已关闭外网公共源优先", 2000)
+    }
+
+    fun openTools() { phoneToolsOpen = true }
+
+    fun closeTools() { phoneToolsOpen = false }
+
+    fun runSelfTest() { action(2) }
+
+    fun clearCacheAndNotify() { action(3) }
+
+    fun checkUpdate() { action(4) }
+
+    /** 计算当前应用缓存占用（MB），供工具抽屉展示 */
+    fun cacheSizeMb(): Long = runCatching {
+        val bytes = ctx.cacheDir.walkBottomUp().filter { it.isFile }.sumOf { it.length() } +
+            ctx.codeCacheDir.walkBottomUp().filter { it.isFile }.sumOf { it.length() }
+        bytes / 1024L / 1024L
+    }.getOrDefault(0L)
+
+    /** 手机端系统返回键统一分层收起入口 */
+    fun backPhone(): Boolean {
+        if (upd != null) {
+            dismissUpdate()
+            return true
+        }
+        if (phoneToolsOpen) {
+            phoneToolsOpen = false
+            return true
+        }
+        if (playerLocked && (zone == Zone.VOD_PLAY || liveFullscreen)) {
+            toast("已锁定，请先点击解锁", 1800)
+            return true
+        }
+        if (zone == Zone.VOD_PLAY) {
+            closeVodPlayer()
+            return true
+        }
+        if (liveFullscreen) {
+            setLiveFullscreen(false)
+            return true
+        }
+        if (zone == Zone.DETAIL) {
+            closeDetail()
+            return true
+        }
+        if (zone == Zone.SEARCH_PAGE || zone == Zone.RESULTS) {
+            closeSearch()
+            return true
+        }
+        if (exitPending) {
+            Diag.w("key", "手机返回 退出")
+            onExit()
+        } else {
+            exitPending = true
+            Diag.w("key", "手机返回 再按一次退出")
+            toast("再按一次返回退出")
+        }
+        return true
+    }
+
     fun onKey(k: Rk) {
         // 更新浮层是模态的：下载/安装期间所有按键都归它，别让遥控器乱跑到后面的片库里
         if (upd != null) { updKey(k); return }
@@ -640,7 +1098,8 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
                     Rk.B -> zone = Zone.SEARCH
                     else -> {}
                 }
-            }            Zone.SEARCH_PAGE -> {
+            }
+            Zone.SEARCH_PAGE -> {
                 val n = KB.size
                 when (k) {
                     Rk.L -> if (kb % KbCols > 0) kb--
@@ -716,7 +1175,8 @@ class UiState(private val ctx: Context, private val scope: CoroutineScope, priva
                 when (k) {
                     Rk.B -> {
                         saveVodNow(); vodTick?.cancel()
-                        p.stop(); live.vod = false; zone = vodBack
+                        p.stop(); live.vod = false; playerLocked = false; zone = vodBack
+                        onWindowPolicyChanged?.invoke()
                     }
                     Rk.OK -> p.playWhenReady = !p.playWhenReady
                     Rk.M -> cycleScale()

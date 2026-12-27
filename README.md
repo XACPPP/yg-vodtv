@@ -13,6 +13,23 @@
 > v2.26 及更早是**旧 Java 版**（原生 View + MediaPlayer，手写 aapt2/javac/d8 打包）的实现记录，
 > 源码已整目录归档到 `legacy/java/`（不参与构建），历史章节保留作为参考。
 
+### 双端适配（方案 A：单 APK 动态识别 TV / 手机）
+
+- **单包双形态**：保留包名 `com.yg.vodtv`、`app/yg.keystore` 签名与 `minSdk = 21`，零新增第三方依赖；应用启动按硬件特征（`UI_MODE_TYPE_TELEVISION` / `FEATURE_LEANBACK` / `!FEATURE_TOUCHSCREEN`）自动识别 **TV 遥控器模式** 与 **手机触控模式**。
+- **TV 端零回归**：TV 分支独立运行 `TvApp`（960×540dp 布局、焦点导航、硬键路由 `mode=live|vod`、`onPause` 停播、`resyncVolume` 与电信单播优先顺序均保持不变）。
+- **手机端默认策略**：首次默认进「影视点播」，后续记住上次板块；浏览页锁竖屏（宽屏平板自适应多栏），点播与全屏直播支持横竖屏切换与沉浸式安全区避让；手机点播播放器支持单击显隐、双击播/停、左滑亮度、右滑音量、横滑 Seek 预览、0.5x–2.0x 倍速、锁屏防误触、选集/线路弹层；直播外网自动 1.5s 探测电信内网，不通时优先公共源并标注纯内网台；Android 8+ 授完「安装未知应用」返回后自动续拉安装器。
+- **手动切换与回滚**：手机端在顶栏「工具与设置」可随时切换 **界面模式（自动 / 手机 / TV）** 与 **直播外网公共源优先** 开关；如需整体回滚，直接切回「TV」模式或 `git revert` 对应提交即可原地覆盖恢复，无需卸载。
+
+### 手机端 UI 重设计（Obsidian Gold 极简影院黑金）
+
+- **独立设计系统**：新增 `PhoneTheme.kt`（`PhoneTokens` 色板/圆角/字阶/间距/动效 + `PhoneIcons` 自绘 Canvas 图标与 `LiveWaveIndicator`），与 TV 端 `Theme.kt` 完全隔离；整体「去 1.dp 硬边框」，改用四级深炭灰阶表面 + 暖琥珀流金点缀。
+- **导航与首页**：4 入口悬浮胶囊底栏（点播 / 直播 / 搜索 / 工具，宽屏同步侧轨）；点播首页新增 Hero 精选焦点卡（6s 轮播）、「继续观看」横滑续播条与无框海报墙。
+- **详情与搜索**：详情页沉浸式渐变头图 + 元数据药丸 + 暖金胶囊主按钮；选集支持纯本地正序/倒序（按原下标映射，不会播错集）与超 24 集折叠；搜索页改无框胶囊输入栏。
+- **直播**：画面下方当前频道状态条（换源 / 全屏）、频道列表顶部本地快搜（跨全部频道过滤），正在播放的频道显示 `LiveWaveIndicator` 动画均衡器；全屏控制为暗角渐变 + 暗玻璃胶囊。
+- **播放器**：顶/底三段渐层暗角 + 暗玻璃胶囊按钮；进度条底层叠加缓冲进度条（`bufferedPosition`），主轨暖金；亮度/音量/快进手势 HUD 改暗玻璃 + 细金进度条；倍速 / 选集 / 线路三个底部弹层统一拖拽把手与柔金选中态，选集弹层同样支持正倒序。
+- **工具抽屉与更新弹窗**：工具抽屉加拖拽把手，收拢为「显示与播放」「诊断与维护」两个无框分组卡片；手机端更新弹窗改暖金渐变进度条与胶囊按钮（TV 分支原样保留）。
+- **兼容与零回归**：零新增第三方依赖，不使用任何 blur / `RenderEffect` API（兼容 `minSdk = 21`）；TV 端 `TvApp`、`VodPlayer`、`UpdDialog` TV 分支与 `Theme.kt` 全部零改动。
+
 ## 一、它是什么
 
 一句话：**遥控器点开就能搜片、看简介、选集、播放的电视 App。**
@@ -2392,8 +2409,17 @@ git tag v2.28 && git push origin master v2.28
 `.github/workflows/build.yml`（v2.28 起）：push tag `v*` 或手动触发 → 装 JDK 17 + Android SDK
 （platform 34 / build-tools 34.0.0）→ 从 Secret `KEYSTORE_B64` 还原 `app/yg.keystore` →
 **校验 tag 与 `app/build.gradle.kts` 的 `versionName` 一致** → `gradle :app:assembleRelease` →
-产物复制成 `YG影视TV.apk` / `YGTV.apk` 两个名字上传 artifact（Actions 里下载）；Release 只挂
+产物复制成 `YG影视TV.apk` / `YGTV.apk` 两个名字上传 artifact（Actions 里下载，`retention-days: 3`）；Release 只挂
 `YGTV.apk` 一个（GitHub 会把中文文件名改写成 `YG.TV.apk`，容易看花眼）→ `softprops/action-gh-release`。
+
+**Actions 存储配额**（2026-11 排查）：配额是**账号级、跨仓库共享**，artifact 与 Actions cache 共用一份。
+真因是 artifact 从未设 `retention-days`（走默认 90 天）且 GitHub 过期后仍占配额不主动回收。现在：
+
+- `build.yml` 的 upload-artifact 与 `scan.yml` 的巡检报告都加了 `retention-days: 3`
+  （正式包走 Release，巡检报告同时提交回仓库，artifact 都只是临时中转）；
+- 新增 `.github/workflows/prune-artifacts.yml`，每天北京时间 03:47（`cron: '47 19 * * *'`，
+  避开 02:00 的源表巡检）主动 DELETE 超出保留数的 artifact、超期的 run 日志，
+  并按族清理重复的 Actions cache；`workflow_dispatch` 的 `keep` 输入可改保留个数（默认 2）。
 
 > 下面这几段是 v1.4–v2.26 Java 版的记录；`build.sh` / `build-ci.sh` 已随源码归档到 `legacy/java/`。
 

@@ -33,7 +33,9 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
@@ -217,5 +219,238 @@ fun HintBar(items: List<Pair<String, String>>, ver: String) {
         }
         Spacer(Modifier.weight(1f))
         Text("YG 影视 定制专版 v$ver · 专线加速中", color = Color(0xFF5E6A7C), fontSize = 9.sp, maxLines = 1)
+    }
+}
+
+/* ========================= 手机端共享轻量组件与自绘图标（零第三方图标依赖） ========================= */
+
+/** 紧凑版品牌标：供手机 52dp 顶栏使用 */
+@Composable
+fun BrandMarkCompact() {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Box(
+            Modifier
+                .size(28.dp)
+                .clip(RoundedCornerShape(8.dp))
+                .background(Brush.linearGradient(listOf(Color(0xFFF9CE63), AccentDeep))),
+            contentAlignment = Alignment.Center
+        ) {
+            PlayIcon(Ink, 12.dp)
+        }
+        Spacer(Modifier.width(8.dp))
+        Text("YG 影视", color = TextHi, fontSize = 15.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+    }
+}
+
+/** 返回箭头 */
+@Composable
+fun BackIcon(c: Color, s: Dp = 20.dp) {
+    Canvas(Modifier.size(s)) {
+        val w = size.width
+        val h = size.height
+        val sw = size.minDimension * 0.11f
+        val p = Path().apply {
+            moveTo(w * 0.62f, h * 0.20f)
+            lineTo(w * 0.30f, h * 0.50f)
+            lineTo(w * 0.62f, h * 0.80f)
+        }
+        drawPath(p, color = c, style = Stroke(width = sw, cap = StrokeCap.Round, join = StrokeJoin.Round))
+    }
+}
+
+/** 关闭 × */
+@Composable
+fun CloseIcon(c: Color, s: Dp = 18.dp) {
+    Canvas(Modifier.size(s)) {
+        val w = size.width
+        val h = size.height
+        val sw = size.minDimension * 0.11f
+        drawLine(c, Offset(w * 0.22f, h * 0.22f), Offset(w * 0.78f, h * 0.78f), strokeWidth = sw, cap = StrokeCap.Round)
+        drawLine(c, Offset(w * 0.78f, h * 0.22f), Offset(w * 0.22f, h * 0.78f), strokeWidth = sw, cap = StrokeCap.Round)
+    }
+}
+
+/** 工具菜单三条横线 */
+@Composable
+fun MenuIcon(c: Color, s: Dp = 20.dp) {
+    Canvas(Modifier.size(s)) {
+        val w = size.width
+        val h = size.height
+        val sw = size.minDimension * 0.10f
+        drawLine(c, Offset(w * 0.16f, h * 0.26f), Offset(w * 0.84f, h * 0.26f), strokeWidth = sw, cap = StrokeCap.Round)
+        drawLine(c, Offset(w * 0.16f, h * 0.50f), Offset(w * 0.84f, h * 0.50f), strokeWidth = sw, cap = StrokeCap.Round)
+        drawLine(c, Offset(w * 0.16f, h * 0.74f), Offset(w * 0.84f, h * 0.74f), strokeWidth = sw, cap = StrokeCap.Round)
+    }
+}
+
+/** 刷新圆弧箭头 */
+@Composable
+fun RefreshIcon(c: Color, s: Dp = 18.dp) {
+    Canvas(Modifier.size(s)) {
+        val d = size.minDimension
+        val sw = d * 0.10f
+        val pad = d * 0.16f
+        drawArc(
+            color = c,
+            startAngle = -55f,
+            sweepAngle = 295f,
+            useCenter = false,
+            topLeft = Offset(pad, pad),
+            size = Size(d - pad * 2f, d - pad * 2f),
+            style = Stroke(width = sw, cap = StrokeCap.Round)
+        )
+        val arrow = Path().apply {
+            moveTo(d * 0.72f, d * 0.12f)
+            lineTo(d * 0.86f, d * 0.30f)
+            lineTo(d * 0.65f, d * 0.34f)
+        }
+        drawPath(arrow, color = c, style = Stroke(width = sw, cap = StrokeCap.Round, join = StrokeJoin.Round))
+    }
+}
+
+/** 全屏 / 退出全屏四角标 */
+@Composable
+fun FullscreenIcon(c: Color, exit: Boolean = false, s: Dp = 18.dp) {
+    Canvas(Modifier.size(s)) {
+        val w = size.width
+        val h = size.height
+        val sw = size.minDimension * 0.10f
+        val p = Path()
+        if (!exit) {
+            p.moveTo(w * 0.16f, h * 0.36f); p.lineTo(w * 0.16f, h * 0.16f); p.lineTo(w * 0.36f, h * 0.16f)
+            p.moveTo(w * 0.64f, h * 0.16f); p.lineTo(w * 0.84f, h * 0.16f); p.lineTo(w * 0.84f, h * 0.36f)
+            p.moveTo(w * 0.16f, h * 0.64f); p.lineTo(w * 0.16f, h * 0.84f); p.lineTo(w * 0.36f, h * 0.84f)
+            p.moveTo(w * 0.64f, h * 0.84f); p.lineTo(w * 0.84f, h * 0.84f); p.lineTo(w * 0.84f, h * 0.64f)
+        } else {
+            p.moveTo(w * 0.16f, h * 0.36f); p.lineTo(w * 0.36f, h * 0.36f); p.lineTo(w * 0.36f, h * 0.16f)
+            p.moveTo(w * 0.64f, h * 0.16f); p.lineTo(w * 0.64f, h * 0.36f); p.lineTo(w * 0.84f, h * 0.36f)
+            p.moveTo(w * 0.16f, h * 0.64f); p.lineTo(w * 0.36f, h * 0.64f); p.lineTo(w * 0.36f, h * 0.84f)
+            p.moveTo(w * 0.64f, h * 0.84f); p.lineTo(w * 0.64f, h * 0.64f); p.lineTo(w * 0.84f, h * 0.64f)
+        }
+        drawPath(p, color = c, style = Stroke(width = sw, cap = StrokeCap.Round, join = StrokeJoin.Round))
+    }
+}
+
+/** 实心播放三角 */
+@Composable
+fun PlayIcon(c: Color, s: Dp = 18.dp) {
+    Canvas(Modifier.size(s)) {
+        val w = size.width
+        val h = size.height
+        val p = Path().apply {
+            moveTo(w * 0.26f, h * 0.16f)
+            lineTo(w * 0.84f, h * 0.50f)
+            lineTo(w * 0.26f, h * 0.84f)
+            close()
+        }
+        drawPath(p, color = c)
+    }
+}
+
+/** 暂停双竖条 */
+@Composable
+fun PauseIcon(c: Color, s: Dp = 18.dp) {
+    Canvas(Modifier.size(s)) {
+        val w = size.width
+        val h = size.height
+        val bw = w * 0.20f
+        val r = CornerRadius(bw * 0.4f, bw * 0.4f)
+        drawRoundRect(c, topLeft = Offset(w * 0.24f, h * 0.18f), size = Size(bw, h * 0.64f), cornerRadius = r)
+        drawRoundRect(c, topLeft = Offset(w * 0.56f, h * 0.18f), size = Size(bw, h * 0.64f), cornerRadius = r)
+    }
+}
+
+/** 上一集 / 下一集 */
+@Composable
+fun SkipIcon(c: Color, next: Boolean = true, s: Dp = 18.dp) {
+    Canvas(Modifier.size(s)) {
+        val w = size.width
+        val h = size.height
+        val barW = w * 0.12f
+        val p = Path()
+        if (next) {
+            p.moveTo(w * 0.18f, h * 0.20f)
+            p.lineTo(w * 0.66f, h * 0.50f)
+            p.lineTo(w * 0.18f, h * 0.80f)
+            p.close()
+            drawPath(p, color = c)
+            drawRoundRect(
+                c,
+                topLeft = Offset(w * 0.72f, h * 0.20f),
+                size = Size(barW, h * 0.60f),
+                cornerRadius = CornerRadius(barW * 0.5f, barW * 0.5f)
+            )
+        } else {
+            drawRoundRect(
+                c,
+                topLeft = Offset(w * 0.16f, h * 0.20f),
+                size = Size(barW, h * 0.60f),
+                cornerRadius = CornerRadius(barW * 0.5f, barW * 0.5f)
+            )
+            p.moveTo(w * 0.82f, h * 0.20f)
+            p.lineTo(w * 0.34f, h * 0.50f)
+            p.lineTo(w * 0.82f, h * 0.80f)
+            p.close()
+            drawPath(p, color = c)
+        }
+    }
+}
+
+/** 影视点播底栏图标 */
+@Composable
+fun VodTabIcon(c: Color, s: Dp = 20.dp) {
+    Canvas(Modifier.size(s)) {
+        val w = size.width
+        val h = size.height
+        val sw = size.minDimension * 0.09f
+        drawRoundRect(
+            color = c,
+            topLeft = Offset(w * 0.12f, h * 0.18f),
+            size = Size(w * 0.76f, h * 0.64f),
+            cornerRadius = CornerRadius(w * 0.14f, w * 0.14f),
+            style = Stroke(width = sw)
+        )
+        val p = Path().apply {
+            moveTo(w * 0.42f, h * 0.35f)
+            lineTo(w * 0.66f, h * 0.50f)
+            lineTo(w * 0.42f, h * 0.65f)
+            close()
+        }
+        drawPath(p, color = c)
+    }
+}
+
+/** 电视直播底栏图标 */
+@Composable
+fun LiveTabIcon(c: Color, s: Dp = 20.dp) {
+    Canvas(Modifier.size(s)) {
+        val w = size.width
+        val h = size.height
+        val sw = size.minDimension * 0.09f
+        drawLine(c, Offset(w * 0.36f, h * 0.12f), Offset(w * 0.50f, h * 0.28f), strokeWidth = sw, cap = StrokeCap.Round)
+        drawLine(c, Offset(w * 0.64f, h * 0.12f), Offset(w * 0.50f, h * 0.28f), strokeWidth = sw, cap = StrokeCap.Round)
+        drawRoundRect(
+            color = c,
+            topLeft = Offset(w * 0.12f, h * 0.28f),
+            size = Size(w * 0.76f, h * 0.52f),
+            cornerRadius = CornerRadius(w * 0.12f, w * 0.12f),
+            style = Stroke(width = sw)
+        )
+        drawLine(c, Offset(w * 0.34f, h * 0.88f), Offset(w * 0.66f, h * 0.88f), strokeWidth = sw, cap = StrokeCap.Round)
+    }
+}
+
+/** 频道列表图标 */
+@Composable
+fun ListIcon(c: Color, s: Dp = 18.dp) {
+    Canvas(Modifier.size(s)) {
+        val w = size.width
+        val h = size.height
+        val sw = size.minDimension * 0.10f
+        val r = size.minDimension * 0.07f
+        listOf(0.26f, 0.50f, 0.74f).forEach { y ->
+            drawCircle(c, radius = r, center = Offset(w * 0.20f, h * y))
+            drawLine(c, Offset(w * 0.36f, h * y), Offset(w * 0.84f, h * y), strokeWidth = sw, cap = StrokeCap.Round)
+        }
     }
 }
