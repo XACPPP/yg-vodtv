@@ -1745,6 +1745,7 @@ wdlzfxscsc	我的恋综佛系生存手册
 wdmadej	我的曼啊 第二季
 wdmadyj	我的曼啊第一季
 wdmasdtbp	我的曼啊：2025圣诞特别篇
+wdmasdtbp	我的曼啊：2026圣诞特别篇
 wdmbhr	我的猫不好惹
 wdmbzft	无敌萌宝炸翻天
 wdmclr	我的萌宠恋人
@@ -3795,6 +3796,7 @@ wjbsbgy	我叫布萨芭国语
 wjbsbty	我叫布萨芭泰语
 wjbssnmzqxgl	我就背首诗，你们咋全下跪了
 wjbxf	我叫白小飞
+wjbxfhxfjx	我叫白小飞·黑小飞觉醒
 wjbxrrbnzl	我家陛下柔弱不能自理
 wjbxtgjndrwzlg	我家宝匣通古今，女帝认我做老公
 wjbydej	危机边缘第二季
@@ -4811,7 +4813,9 @@ wkzscjx	我靠种树成剑仙
 wkzsyshj	我扛着少爷上花轿
 wkztzbghzz	我靠种田在边关横着走
 wkzxcdejj	我可摘星辰第二季(124季)
+wkzxcdsj	我可摘星辰第四季
 wkzxcdsjadj	我可摘星辰第三季AI短剧
+wkzxcdwj	我可摘星辰第五季
 wkzxcdyj	我可摘星辰第一季
 wkzxsc	悟空之小圣传
 wkzxsnxclwxs	我靠猪下水逆袭成卤味西施
@@ -4982,6 +4986,7 @@ wlhadej	蔚蓝海岸第二季
 wlhadsj	蔚蓝海岸第三季
 wlhadyj	蔚蓝海岸第一季
 wlhchystzypgll	网恋黑吃黑,阴湿太子爷爬过来了
+wlhchystzypglleee	网恋黑吃黑,“阴湿”太子爷爬过来了
 wlhd	为了皇帝
 wlhd	五雷轰顶
 wlhddyjs	为了皇帝[电影解说]
@@ -7960,6 +7965,7 @@ wszjkqbxtzxdf	我，杀猪匠，靠情报系统走向巅峰
 wszl	午时再临
 wszln	晚岁知冷暖
 wszm	万视瞩目
+wsznjatyqgcbtk	喂沈总你家奶团又去广场摆摊咯
 wszpbmg	误杀之破冰玫瑰
 wszq	顽石之拳
 wszr	我是证人

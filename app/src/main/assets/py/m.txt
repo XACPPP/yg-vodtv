@@ -2158,6 +2158,7 @@ mjbdr	民间摆渡人
 mjbfjny	木槿不赴旧年约
 mjbh	面具背后
 mjbjcmjydbxym	满级暴君，沉迷娇养东北小野猫
+mjbyjrsdl	满级病友竟然是大佬
 mjbyjsdl	满级病友竟是大佬
 mjbyjsdldej	满级病友竟是大佬第二季
 mjbyjsdldsj	满级病友竟是大佬第三季
@@ -2258,6 +2259,7 @@ mjjzzfclcqssgms	满级剑尊装废柴灵宠全是上古魔神
 mjjzzfpcszdt	满级金钟罩，反派才是真大腿
 mjldzddb	满级老登之大东北1985
 mjldzddbdej	满级老登之大东北1985第二季
+mjldzddbdsj	满级老登之大东北1985第三季
 mjljwdglyjjmqzll	满级老舅无敌归来,异界舅妈全追来了
 mjlldxfsh	民警老林的幸福生活
 mjlnd	满级流女帝
@@ -4754,6 +4756,7 @@ mscs	迷失城市
 mscsdqmgqdllsz	美飒穿书带亲妈，搞钱打脸两手抓
 mscssksjh	末世：从丧尸开始进化
 mscswzljddy	末世穿梭：我在两界当倒爷
+mscwmfzdff	5秒生成完美犯罪的方法
 mscx	末世残仙
 mscxdej	末世残仙第二季
 mscy	暮色成约
@@ -4934,6 +4937,7 @@ msjljqzjkldodmj	末世降临娇气作精靠脸蛋苟到满级
 msjltfyjwyq	末世降临：头发越卷我越强
 msjlwdssxbcchd	末世降临：我的丧尸小班长超会囤！
 msjlwkztdsyqf	末世降临,我靠种田带室友起飞
+msjlwsmrscfagys	末世降临,我是末日生存方案供应商
 msjlxsswyxxx	末世降临,小尸尸我呀吸吸吸3
 msjlxsswyxxx	末世降临，小尸尸我呀吸吸吸
 msjlxsswyxxx	末世降临，小尸尸我呀吸吸吸2
@@ -5305,6 +5309,7 @@ msya	谋杀疑案
 msya	谋杀疑案2
 msyadyjs	谋杀疑案2[电影解说]
 msyadyjs	谋杀疑案[电影解说]
+msycs	美顺与长生
 msydxnp	盲少爷的小女仆
 msydxnp	盲少爷的小女仆2016
 msydxnp	盲少爷的小女仆2023
@@ -5839,6 +5844,7 @@ mwzj	迷雾之境
 mwzjds	没我这家得散
 mwzjldej	美味召集令第二季
 mwzjsj	萌娃拯救世界
+mwzqjzfgq	魔丸真千金炸翻贵圈
 mwzt	美味侦探
 mwzw	墓王之王
 mwzw	迷雾之外
@@ -6658,6 +6664,7 @@ myxs	魔由心生
 myxsxdwch	摸鱼写手心动未撤回
 myxtdsn	没有心跳的少女
 myxtkgdlqgx	美颜系统开挂,大佬全跪下
+myxtkgdlqgx	美颜系统开挂,大佬全跪下2
 myxw	命运漩涡
 myxwy	梦游夏威夷
 myxx	猫妖小杏

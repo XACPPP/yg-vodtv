@@ -178,6 +178,7 @@ tbshnh	她不是坏女孩
 tbsjdyj	停摆世界第一季
 tbsjdyjs	停摆世界[电影解说]
 tbsjesq	他比时间更深情
+tbsjldsj	糖宝是锦鲤第三季
 tbskcdyyxctbp	逃避虽可耻但有用新春特别篇
 tbskcdyyxctbpdyjs	逃避虽可耻但有用 新春特别篇[电影解说]
 tbsm	特别使命
@@ -388,6 +389,7 @@ tcfgxsm	天才反骨小师妹
 tcfgxsmdej	天才反骨小师妹第二季
 tcfgxsmdsj	天才反骨小师妹第三季
 tcfgxsmdsj	天才反骨小师妹第四季
+tcfgxsmdwj	天才反骨小师妹第五季
 tcfj	天才反击
 tcfrsbqc	团宠夫人飒爆全场
 tcfrxxd	团宠夫人凶凶哒
@@ -2182,6 +2184,7 @@ tjdsndej	田间的少年第二季
 tjdsywfszbx	天降的兽医王妃，素质不详
 tjdtjjtzsl	替嫁当天,将军他重生了
 tjdtpzzgsgxl	替嫁当天,裴总在公司官宣了
+tjdtsnyfzjh	替嫁登堂:庶女医妃震京华
 tjdwxshwzbbhl	听见动物心声后我直播爆红了
 tjdyjs	天军[电影解说]
 tjdyjs	桃姐[电影解说]
@@ -6194,6 +6197,7 @@ tysmxgy	跳跃生命线国语
 tysmxyy	跳跃生命线粤语
 tysnfh	铁雨2：首脑峰会
 tysnfhdyjs	铁雨2：首脑峰会[电影解说]
+tysngclbqc	桃源十年归,初恋变权臣
 tysqdn	她已死去多年
 tysqtwx	他以深情偷我心
 tysqzsj	他以深情做死局

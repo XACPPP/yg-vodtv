@@ -628,6 +628,7 @@ qcwlg	青春喂了狗
 qcwlgbyydyh	青春喂了狗2：不一样的烟火
 qcwqtjtpj	权臣误情：她借他破局
 qcwqtjtpjdej	权臣误情：她借他破局第二季
+qcwqtjtpjdsj	权臣误情:她借他破局(第三季)
 qcws	青春万岁
 qcwsdej	青春王室第二季
 qcwsdsj	青春王室第三季
@@ -1676,6 +1677,7 @@ qjglbbzggqsc	千金归来被霸总哥哥强势宠
 qjglbzrsz	千金归来不做软柿子
 qjglcjly	千金归来错嫁良缘
 qjgldswynsgz	千金归来，爹是王爷娘是公主
+qjglfhahjsx	千金归来,浮华难换旧时心
 qjglgmktwmg	千金归来：闺蜜开团我秒跟
 qjglhmegcbt	千金归来豪门哥哥宠不停
 qjgljjmwlh	千金归来舅舅们我来护
@@ -2562,6 +2564,7 @@ qmhsl	情迷黑森林
 qmhslgy	情迷黑森林国语
 qmhslyy	情迷黑森林粤语
 qmhsqswdzjssgxw	全民海上求生:我的载具是神龟玄武
+qmhtwdjjljc	奇妙海豚：我的近距离接触
 qmhy	全面回忆
 qmhy	全面回忆2012
 qmhydyjs	全面回忆[电影解说]
@@ -4129,6 +4132,7 @@ qsww	沁水湾湾
 qswx	青色微醺
 qswy	琴瑟无言
 qsx	轻松熊
+qsxas	情书小案首
 qsxas	情深相爱时
 qsxasdsj	情书小案首第四季
 qsxenjsyxj	前世修儿女，今生缘相聚
@@ -4429,6 +4433,7 @@ qwblk	前往并离开
 qwbrgkzy	千万别惹高考状元
 qwbrttlpbjjhxyb	千万别惹他,他老婆比禁忌还凶亿倍
 qwbrttlpbjjhxybdej	千万别惹他,他老婆比禁忌还凶亿倍第二季
+qwbrttlpbjjhxybdsj	千万别惹他,他老婆比禁忌还凶亿倍第三季
 qwbss	千万别松手
 qwbssdyjs	千万别松手[电影解说]
 qwbszdyjs	千万别睡着[电影解说]

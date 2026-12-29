@@ -1010,6 +1010,7 @@ cczqcpcks	穿成朱雀,从碰瓷开始
 cczqjkwdlzr	穿成真千金，看我打脸众人
 cczqjwkxszjqj	穿成真千金，我靠心声拯救全家
 cczqjwkyecjbf	穿成真千金，我靠异能抄家暴富
+cczqjwkyezzfy	穿成真千金,我靠异能执掌风云3
 cczqjwkyjanednp	穿成真千金，我靠演技拿捏恶毒女配
 cczwdbszw	从出租屋到别墅之王
 cczwtys	从此再无团圆时
@@ -1077,6 +1078,7 @@ cddsjmyth	长大的世界没有童话2
 cddssswbpyy	穿到对手身上我被迫营业
 cddts	彩蛋大屠杀
 cddxxlw	迟到的小小礼物
+cddxxlwdej	迟到的小小礼物第二季
 cddyjs	菜单[电影解说]
 cddyjs	赤道[电影解说]
 cddyjs	车道[电影解说]
@@ -4090,6 +4092,7 @@ crax	超人高校
 craxdyjs	超人高校[电影解说]
 crazsmjbzysjyncrsc	超人高中生们即便在异世界也能从容生存！
 crb	传染病
+crbbjswgsdt	错认保镖,竟是我哥死对头
 crbdrzd	春日不渡人自渡
 crbdyjs	传染病[电影解说]
 crblnykdgj	超人：布莱尼亚克的攻击

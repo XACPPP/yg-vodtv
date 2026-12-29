@@ -1011,6 +1011,7 @@ ddqbwdzmhswg	大帝起步，我的宗门横扫万古
 ddqfz	爹地请负责
 ddqjt	胆大抢金团
 ddqjtdyjs	胆大抢金团[电影解说]
+ddqjz	爹地请接招
 ddqk	颠倒乾坤
 ddqm	鼎定千门
 ddqpdx	吊打奇葩弟媳
@@ -1854,6 +1855,7 @@ dhdrbjhwdcgjl	大婚当日被拒后，我当场改嫁了
 dhdrbnppjyqc	大婚当日伴娘婆婆惊艳全场
 dhdrfjthwgj	大婚当日夫君逃婚我改嫁
 dhdrgjszw	大婚当日改嫁摄政王
+dhdrlgjzhwbjl	大婚当日立规矩,这婚我不结了
 dhdrnxkzqyl	大婚当日，女婿哭着求原谅
 dhdrseggcwhwqc	大婚当日，三个哥哥宠我护我全场
 dhdrsflmlxw	大婚当日首富老妈来寻我
@@ -2191,6 +2193,7 @@ dhzfy	第17号战俘营
 dhzgr	灯火照归人
 dhzhh	大海在呼唤
 dhzhh	大海在呼唤1982
+dhzldzsz	等孩子落地再杀朕
 dhzq	大汉张骞
 dhzrsdtywbt	大婚之日，死对头邀我拜堂
 dhzs	大河之水
@@ -2276,6 +2279,7 @@ djcczwcx	道家传承，助我成仙
 djce	地窖藏恶
 djcfz	第九层反转
 djcgdxtlpzh	蛋姐闯古代：系统离谱整活
+djch	渡君成凰
 djcjzdyjs	度假村兼职[电影解说]
 djckbcsdyjs	东京超恐怖传说[电影解说]
 djckjc	东京残酷警察
@@ -7797,6 +7801,7 @@ dzgltbjyzclfl	带崽归来她被禁欲总裁撩疯了
 dzglwcltdxjc	带崽归来我成了他的心尖宠
 dzglwthssj	殿主归来：为她横扫世家
 dzglxtycgd	带着攻略系统勇闯古代
+dzglzztyzyqdyj	带崽归来:周总他又争又抢第一季
 dzgrj	段子狗日记
 dzgst	谍战古山塘
 dzgxywmdsh	当祖国需要我们的时候

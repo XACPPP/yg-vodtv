@@ -5182,6 +5182,7 @@ hsdthsm	红色地毯黑色梦
 hsdtlyhtdwyhyl	和死对头联姻后，他对我又哄又撩
 hsdttjh	和死对头同居后
 hsdttjhwblfl	和死对头同居后我被撩疯了
+hsdtyqbzchm	和死对头一起被逐出豪门
 hsdtyqzsl	和死对头一起重生了
 hsdwj	黄石第五季
 hsdx	黑山大侠
@@ -6029,6 +6030,7 @@ httqsjxs	贺太太清算进行时
 httx	汇通天下
 httxgy	汇通天下国语
 httxyy	汇通天下粤语
+httzcysnx	火团团之炽焰少年行
 htw	海豚湾
 htwa	回头无岸
 htwfc	海棠未负春
