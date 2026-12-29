@@ -946,6 +946,7 @@ bdjtdej	布道家庭第二季
 bdjtdsj	布道家庭第三季
 bdjtdsj	布道家庭第四季
 bdjtdyj	布道家庭第一季
+bdjtstfsgzmn	不对劲!特殊天赋死感这么浓
 bdjxd	伯德街小岛
 bdjy	不当交易
 bdjy	爆蛋晶英
@@ -3633,6 +3634,7 @@ bm	表妹
 bm	镖门
 bm	闭幕
 bmbcldr	白面包车里的人
+bmblanfpcsl	不妙:被恋爱脑反派缠上了!
 bmblanfpcsl	不妙！被恋爱脑反派缠上了
 bmblanfpcsladj	不妙,被恋爱脑反派缠上了Ai短剧
 bmbnbyl	保姆不能帮养老

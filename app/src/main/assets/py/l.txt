@@ -603,6 +603,8 @@ lbswbtdedtl	老板说我把他的内丹吞了
 lbsxdlpdr	力拔山兮的老婆大人
 lbsxr	老板是新人
 lbsxs	老伯实习生
+lbsxwzdsbskddej	力拔山兮,我在大隋拔山抗鼎第二季
+lbsxwzdsbskddyj	力拔山兮,我在大隋拔山抗鼎第一季
 lbszc	老爸上战场
 lbszh	蓝宝石指环
 lbszh	藍寶石指環
@@ -1363,6 +1365,7 @@ lflnhwkglyhzswy	流放岭南后，我靠国粮养活战神王爷
 lflnwdfpzdhw	流放岭南,我带反派直登皇位
 lflnwdqztpbf	流放岭南,我带全寨脱贫暴富
 lflnwkfcqdj	流放岭南,我开房车去度假
+lflnwkghfjzf	流放岭南,我靠赶海发家致富
 lflnwrdbzsktlj	流放岭南，我让断臂战神开拖拉机
 lflqzfqc	老夫老妻重返青春
 lflsbtcddrzwzf	流放路上被团宠,爹爹入赘我致富
@@ -3229,6 +3232,7 @@ llldmxydyj	啦啦啦德玛西亚第一季
 lllgbzlzdnsycdl	流浪老公别装了，知道你是隐藏大佬
 llll	澜陵缭乱
 llllzdplbdld	乐乐来啦之调皮乐宝大佬爹
+llllzdplbdld	乐乐来啦之调皮乐宝大佬爹2
 llllzdplbdldadj	乐乐来啦之调皮乐宝大佬爹AI短剧
 llls	老练律师
 lllsdej	老练律师第二季
@@ -6966,6 +6970,7 @@ lzsnlhzqtslsdej	冷战三年,离婚证前他失了神第二季
 lzsnqnytzwlz	冷战三年，前男友通知我领证
 lzsntlhpzgdhhy	冷战三年,提离婚裴总跪地悔红眼
 lzsntlhpzgdhhydej	冷战三年,提离婚裴总跪地悔红眼第二季
+lzsnwmhhms	领证三年,我们婚后慢熟
 lzsnybttlhhthhl	冷战三年,与薄太太离婚后他后悔了
 lzsp	留在身旁
 lzsqnyclwdgp	恋综上，前女友成了我的官配

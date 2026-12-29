@@ -474,6 +474,7 @@ ccdzbnw	璀璨的珠宝女王
 ccedhmhwfdkd	穿成恶毒后妈后我发癫开大
 ccednpbgzbajbl	穿成恶毒女配,本公主不按剧本来
 ccednpbgzbajbldej	穿成恶毒女配,本公主不按剧本来第二季
+ccednpbgzbajbldsj	穿成恶毒女配,本公主不按剧本来第三季
 ccednpbjqtzcsl	穿成恶毒女配被京圈太子缠上了
 ccednpdxgb	穿成恶毒女配的小跟班
 ccednphbszdsldsj	穿成恶毒女配后被师尊盯上了第三季
@@ -1364,6 +1365,7 @@ cfg	长发鬼
 cfgcs	春风共此时
 cfgcsmb	长风归处是沐白
 cfgksb	从犯规开始吧？
+cfglwytljct	超凡公路:我有头驴叫赤兔!
 cfgm	宠妃乖媚
 cfgzdyjs	长发公主[电影解说]
 cfh	冲锋号
@@ -2085,6 +2087,7 @@ cj	闯将
 cj	雏菊
 cj	雏菊2006
 cjabwdxmasmjjsz	超级奶爸:我的小棉袄是满级金手指
+cjabwdxmasmjjszdej	超级奶爸:我的小棉袄是满级金手指第二季
 cjabznzqk	超级奶爸之扭转乾坤
 cjan	超级男女
 cjasyc	超级男神养成
@@ -3079,6 +3082,7 @@ clsqbdyf	迟来深情，不抵远风
 clsqbsbfpl	迟来深情本少不奉陪了
 clsqjsr	迟来深情皆是刃
 clsqjsr	迟来深情皆是刃2
+clsqjsr	迟来深情皆是刃3
 clsqjwr	迟来深情皆枉然
 clsqsch	迟来深情烧成灰
 clsqschdej	迟来深情烧成灰第二季
@@ -3750,6 +3754,7 @@ cnzs	处女之死
 cnzs	处女之誓
 cnzs	成年之殇
 cnzxbf	臣女只想暴富
+cnzxgqtmfymf	臣女只想搞钱,他们非要名分
 cnzz	丑女之战
 cnzzdyjs	丑女之战[电影解说]
 cp	车票
@@ -3899,6 +3904,8 @@ cqjbmhykyl	丑千金变美后又狂又撩
 cqjbqsxfjsjstx	宠妻就变强：傻媳妇竟是绝色天仙
 cqjbqwdndlpcbzl	宠妻就变强我的女帝老婆藏不住了
 cqjbxdxy	成群结伴！西顿学园
+cqjdej	长青纪第二季
+cqjdyj	长青纪第一季
 cqjdyjs	忏情记[电影解说]
 cqjg	传奇酒馆
 cqjnbfzj	此去经年不复再见
@@ -4376,6 +4383,7 @@ csc	春山辞
 csc	春衫辞
 cscdej	春衫辞第二季
 cscdj	赤穗城断绝
+cscdsj	春衫辞第三季
 cscdsm	采石场的圣母
 cscednpwgqddlj	穿书成恶毒女配，我给情敌当僚机
 cscfphzzmwmzzdej	穿书成反派皇子,专灭位面之子第二季
@@ -5264,6 +5272,7 @@ csmyzbbwdmxdej	厨手妙音之别逼我当明星第二季
 csmz	沉睡魔咒
 csmz	沉睡魔咒2
 csmzdyjs	沉睡魔咒2[电影解说]
+csndsqdzfhll	穿书70年代:死去的丈夫回来了
 csnfpnzmdtdwxs	穿书女反派:男主们都听到我心声
 csngzkstscs	从十年孤竹开始吞噬成神
 csnh	尘世女孩
@@ -5612,6 +5621,7 @@ csyymrtjqwdsj	春色韫韫，美人替嫁祁王第四季
 csyymrtjqwdwj	春色韫韫，美人替嫁祁王第五季
 csyyqdyjs	初试云雨情[电影解说]
 csyyrjh	春色韫韫入绝怀
+csyysfjfw	春色韫韫傻妃嫁疯王
 csyytjwfchy	春色韫韫替嫁王妃超好养
 csyytjwfsbdmr	春色韫韫：替嫁王妃是笨蛋美人
 csyyzfwybwdzxb	春色韫韫之疯王爷把我当掌心宝
@@ -6733,6 +6743,7 @@ cygdwkycfzrnx	穿越古代，我靠一车肥猪肉逆袭
 cygdwkysrtzzwgl	穿越古代,我靠医术让太子自我攻略
 cygdwkyznxdsf	穿越古代,我靠养崽逆袭当首富
 cygdwkzzcyfjjc	穿越古代,我靠妆造产业富甲京城
+cygdwkzzcyfjjcdej	穿越古代,我靠妆造产业富甲京城第二季
 cygdwxgymt	穿越古代，无限供应馒头
 cygdwxzhbz	穿越古代，无限召唤白粥
 cygdwysjcjxt	穿越古代，我有神级抽奖系统
@@ -6802,6 +6813,7 @@ cyhnwcldblrw	穿越荒年，我成了东北猎人王
 cyhnwksbhcmhqx	穿越荒年，我靠神笔画出满汉全席
 cyhnwrendbpl	穿越荒年我让儿女都变胖了
 cyhqwclbjdxjmf	穿越和亲，我成了暴君的心尖谋妃
+cyhqxfj	草原悍妻驯夫记
 cyhqzzwk	草原悍妻专治纨绔
 cyhtblzqjtc	出狱后，她被陆总全家团宠
 cyhtbmscst	出狱后，她被墨少宠上天
@@ -7009,6 +7021,7 @@ cyqgjybyl	穿越庆国经营抱月楼
 cyqh	春夜囚凰
 cyqh	赤欲情花
 cyqh	迟遇清欢
+cyqhdbj	迟遇清欢第八季
 cyqhdej	迟遇清欢第二季
 cyqhdqj	迟遇清欢第七季
 cyqhdsj	迟遇清欢第三季
@@ -7236,6 +7249,7 @@ cyxjshxjzhg	穿越星际,闪婚星际指挥官
 cyxjwcwsm	穿越星际,我成万兽迷
 cyxjwklzty	穿越星际：我靠灵植躺赢
 cyxjwydszcx	穿越星际：我养的蛇崽超凶
+cyxjwydszcxdlj	穿越星际:我养的蛇崽超凶第六季
 cyxjwydszcxdsj	穿越星际:我养的蛇崽超凶第三季
 cyxjwydszcxdsj	穿越星际:我养的蛇崽超凶第四季
 cyxjwydszcxdwj	穿越星际:我养的蛇崽超凶第五季

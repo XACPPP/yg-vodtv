@@ -7345,6 +7345,7 @@ jxgf	剑心归凤
 jxgl	剑仙归来
 jxgl	锦绣攻略
 jxgldej	剑仙归来第二季
+jxgldjj	剑仙归来第九季
 jxgldlj	剑仙归来第六季
 jxgldsj	剑仙归来第三季
 jxgldsj	剑仙归来第四季
@@ -7546,6 +7547,7 @@ jxqyhcx	今夕清影何处寻
 jxqywxxdldsfmbzl	军训求雨我玄学大佬的身份瞒不住了
 jxqyzcjsz	剑侠情缘之藏剑山庄
 jxqyzdjj	剑侠情缘之刀剑决
+jxqyzszywl	剑侠情缘之神州异闻录
 jxr	井下9人
 jxr	夹心人
 jxr	畸形人

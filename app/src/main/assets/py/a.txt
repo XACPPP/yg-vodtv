@@ -311,6 +311,7 @@ admf	爱的蜜方
 admf	爱的魔法
 admh	爱的麻花
 admj	爱的秘笈
+admjbyjsdl	俺的满级病友竟是大佬
 admkp	埃德蒙·肯珀
 admm	爱的秘密
 admw	爱的迷雾

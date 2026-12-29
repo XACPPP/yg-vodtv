@@ -666,6 +666,8 @@ gdyjq	格斗与激情
 gdyjs	弓 활[电影解说]
 gdyjs	蛊[电影解说]
 gdyldyjs	广岛幽灵[电影解说]
+gdyn	孤灯遇暖
+gdyndyj	孤灯遇暖第一季
 gdynncjfkzmdhncadj	古代医女能穿今,疯狂赚米度荒年传Ai短剧
 gdysrhy	鬼滴语：食人虎妖
 gdyx	孤胆义侠
@@ -1604,6 +1606,7 @@ gjyhcjrm	顾家烟火：长姐如母
 gjyhdyjs	古镜幽魂[电影解说]
 gjyj	国降异界
 gjyjdej	国降异界第二季
+gjyjdsj	国降异界第四季
 gjynma	柑橘与柠檬啊
 gjyp	关键一票
 gjys	冠军亚瑟
@@ -4445,6 +4448,7 @@ gyyyqdwj	公园与游憩第五季
 gyyyqdyj	公园与游憩第一季
 gyz	光语者
 gyz	孤勇者2025
+gyz	孤勇者2026
 gyz	鬼医站
 gyzbj	诡异：直播间
 gyzbj	诡影直播间
@@ -4827,6 +4831,7 @@ gzsjhxyqkkshl	刚重生，娇憨小哑妻开口说话了
 gzsl	古之色狼
 gzslbncsts	顾总傻了吧你才是替身
 gzsqldej	高智商潜力 第二季
+gzsqldsj	高智商潜力 第三季
 gzsqldyj	高智商潜力 第一季
 gzssnebwccs	苟在深山，女儿把我吹成神
 gzstzzsnfr	顾总，沈特助真是你夫人
