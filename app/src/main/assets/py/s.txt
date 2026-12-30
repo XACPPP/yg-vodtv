@@ -2621,6 +2621,7 @@ shcxwyktdsj	山海藏墟,无眼窥天第四季
 shcxwyktdsj	山海藏墟，无眼窥天第三季
 shcxwyktdwj	山海藏墟,无眼窥天第五季
 shcylksdzxcdg	神豪：从养龙开始打造乡村帝国
+shcynlwyl	双花错姻你离我也离
 shcz	社会传真
 shczdlpsdl	死后才知道老婆是大佬
 shczgtthalwsn	死后才知歌坛天后暗恋我十年
@@ -3270,6 +3271,7 @@ shsymmamgrw	闪婚室友慢慢爱,玫瑰入瓮
 shszbxdcgy	守护神之保险调查国语
 shszbxdcyy	守护神之保险调查粤语
 shszhblgcst	闪婚生子后被老公宠上天
+shszmsqshxs	少虎孙仲谋·孙权·少虎下山
 shszwqss	闪婚摄政王欠收拾
 shszxkdnzmktsctdl	说好是只小蝌蚪你怎么靠吞噬成天帝了
 shszzbygz	山海双尊之鲅鱼公主
@@ -3918,6 +3920,7 @@ sjhwz	神警郝万忠
 sjhxz	上将洪学智
 sjhy	时间会议
 sjhyxfx	山忌 黄衣小飞侠
+sjj	四季锦
 sjj	拾君记
 sjj	神机箭
 sjjbj	赎金即绑架
@@ -15756,6 +15759,8 @@ szml	孙子谋略
 szmmjsqqsf	傻子妈咪竟是全球首富
 szmmwdwhsrly	师尊明明无敌为何怂如蝼蚁
 szmmwdwhsrlydsj	师尊明明无敌为何怂如蝼蚁第三季
+szmtznmganhlldej	孙子们听着,你们姑奶奶回来了第二季
+szmtznmganhlldyj	孙子们听着,你们姑奶奶回来了第一季
 szmw	失踪秘闻
 szmy	深宅谜影
 szmyssdjdbyg	杀猪妹，也是少当家的白月光

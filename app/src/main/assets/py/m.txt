@@ -649,6 +649,7 @@ mdxr	魔道象人
 mdxrl	摩登新人类
 mdxs	墨斗先生
 mdxt	摩登笑探
+mdxxc	闽都侠仙传
 mdxxjjf	梦断香消将军府
 mdxxz	麦迪逊小镇
 mdxy	矛盾效应
@@ -3903,6 +3904,7 @@ mnstdwj	妙女神探第五季
 mnstdyj	妙女神探第一季
 mnswjy	梦男—死亡交友
 mnsy	牦牛岁月
+mnt	米诺陶
 mnt	美男堂
 mntgd	迷你特攻队
 mntgdzcwnl	迷你特工队之超威能量
@@ -4973,6 +4975,7 @@ mskbwzdyjs	莫斯科保卫战[电影解说]
 mskbxxyl	莫斯科不相信眼泪
 mskbxxyldyjs	莫斯科不相信眼泪 Москва слезам не верит[电影解说]
 mskbxxyldyjs	莫斯科不相信眼泪[电影解说]
+mskd	猫侍：开端
 mskd	魔术快斗
 mskd	魔术快斗1412
 mskdld	马赛克大乱斗
@@ -5090,6 +5093,7 @@ msnrydyj	美少女人鱼第一季
 msntgd	美少女特攻队
 msntgddyjs	美少女特攻队[电影解说]
 msnwcql	末世女王穿七零
+msnwhtdcbl	末世:女王和她的储备粮
 msnwzql	末世女王在七零
 msnxs	美少年学社
 msnxy	美少女学院

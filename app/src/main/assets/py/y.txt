@@ -133,6 +133,7 @@ ybbl	异变暴龙
 ybbldyjs	异变暴龙[电影解说]
 ybbndej	欲罢不能第二季
 ybbndgb	欲罢不能(德国版)
+ybbndgpdsj	欲罢不能：德国篇 第三季
 ybbndlj	欲罢不能第六季
 ybbndsj	欲罢不能第三季
 ybbndsj	欲罢不能第四季
@@ -866,6 +867,7 @@ ycwhdshqy	一场误会的闪婚契约
 ycwj	隐藏玩家
 ycwl	一锤万两
 ycwlwlnxlmfxs	一场乌龙网恋，拿下冷面傅先生
+ycwlwlwdxcddyjzq	一场网恋乌龙,我对校草弟弟一见钟情
 ycwlzgdn	吟唱未来之歌的牛
 ycwmdfb	一场外卖的风波
 ycws	盐城往事
@@ -5280,6 +5282,7 @@ ynqxgbcdr	一念清醒，告别错的人
 ynrh	引你入怀
 ynrjh	一念入君怀
 ynrjyct	予你人间一寸甜
+ynrjzydyj	予你人间昭阳第一季
 ynrmddh	与女人们的对话
 ynrmddhdyjs	与女人们的对话[电影解说]
 ynrwh	邀你入我怀
@@ -5805,6 +5808,7 @@ yqrndyjs	一切如你[电影解说]
 yqrnsj	一切如你所见
 yqrqw	愿妻如蔷薇
 yqryzr	眼前人意中人
+yqrzzlyrh	诱情染指之黎野入怀
 yqs	与卿书
 yqs	与妻书
 yqs	咬雀色
@@ -8736,6 +8740,7 @@ yydxdyjs	摇曳的心[电影解说]
 yydxdzbbzj	永远的兄弟之八拜之交
 yydxxrj	芽芽的修仙日记
 yydxxrjdej	芽芽的修仙日记第二季
+yydxxrjdsj	芽芽的修仙日记第三季
 yydxy	优雅的相遇
 yydyj	越狱第一季
 yydyjs	一一[电影解说]

@@ -513,6 +513,7 @@ ccfmygzsaqsqdyj	穿成驸马爷，公主谁爱娶谁娶第一季
 ccfmygzsaqsql	穿成驸马爷，公主谁爱娶谁娶了
 ccfn	春潮赴你
 ccfnhwdzzf	穿成匪女后我带寨致富
+ccfnhwdzzfrc	穿成匪女后我带寨致富日常
 ccfpdxjnjwzddg	穿成反派大小姐你叫我正道的光
 ccfpfedkjbjnz	穿成反派富二代，开局绑架女主
 ccfpfkzyhbdxl	穿成反派疯狂作妖后被读心了
@@ -940,6 +941,8 @@ ccxwfwmtdzgmdyj	穿成献王妃,我每天都在苟命第一季
 ccxxrkmxt	成长秀～向日葵马戏团～
 ccxxwnpwfqgll	穿成修仙文女配:我放弃攻略了
 ccxyes	春草向阳而生
+ccxyxljyendwly	穿成县衙小吏,家有儿女等我来养
+ccxyxljyendwlydej	穿成县衙小吏,家有儿女等我来养第二季
 ccxyyy	冲出校园粤语
 ccy	传承叶
 ccy	超次元
@@ -1136,6 +1139,7 @@ cdqb	藏地奇兵
 cdqbdyjs	藏地奇兵[电影解说]
 cdqfhdxjzylqdm	踹掉前夫后，大小姐在娱乐圈独美
 cdqjlfqhfltntgm	穿到全家流放前，侯府老太逆天改命
+cdqlwclqjxjc	穿到七零,我成了全家心尖宠
 cdqnhxhjswlp	穿到七年后校花竟是我老婆
 cdqny	吃掉前男友
 cdqs	藏地情书
@@ -6984,6 +6988,7 @@ cynesbnh	错养女儿十八年后
 cynh	虫样年华
 cynjcxynfdsswc	穿越女君：从乡野农妇到盛世王朝
 cynjj	穿越女将军
+cynlklwdsth	穿越女离开了我的身体后
 cynm	长夜难眠
 cynndjp	穿越农女斗极品
 cynnhtsefmx	穿越农女：荒田深耕富满乡

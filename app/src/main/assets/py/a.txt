@@ -164,6 +164,7 @@ adch	暗渡春华
 adcjs	爱的沉浸式
 adckt	爱的创可贴
 adcl	爱的沉沦
+adcm	暗渡长明
 adcn	爱的承诺
 adcn	爱的承诺2019
 adcngyb	爱的承诺2019国语版

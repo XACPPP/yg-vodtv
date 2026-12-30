@@ -2911,6 +2911,7 @@ xhzs	猩红诊所
 xhzssjbqwzdfx	玄幻：做善事就变强，我正的发邪
 xhzswdjx	仙画在手，万敌皆休
 xhztmbkdxcyj	薪火诸天门,背靠大夏闯异界
+xhztmbkdxcyjdej	薪火诸天门,背靠大夏闯异界第二季
 xhzw	相合之物
 xhzwdmr	校花追我到末日
 xhzxtrwdhr	玄幻之系统让我当好人
@@ -6859,6 +6860,7 @@ xtsqyclg	哮天神犬勇闯龙宫
 xtsrm	血统杀人魔
 xtsrmdyjs	血统杀人魔[电影解说]
 xtssdej	小摊食圣第二季
+xtssdsj	小摊食圣第三季
 xtssdyj	小摊食圣第一季
 xtstbhr	新同事她不好惹
 xtstdwyhg	系统说她对我有好感
@@ -6894,6 +6896,7 @@ xtwmnxlsyxq	系统为媒逆袭路上遇贤妻
 xtwncl	心跳为你沉沦
 xtwnlzysdjlwy	系统玩腻了，这一世当纪律委员
 xtwrmsydlzxyph	系统:万人迷神颜顶流只想演炮灰1
+xtwrmsydlzxyph	系统:万人迷神颜顶流只想演炮灰2
 xtwz	小逃亡者
 xtwzbxlfs	系统:我在百戏里封神
 xtx	新同学
@@ -8037,6 +8040,7 @@ xxzfwdqcnx	修仙致富，我带全村逆袭
 xxzg	想象之光
 xxzgdyjs	想象之光[电影解说]
 xxzh	星星之火
+xxzhpwmjyxtsx	小小杂货铺:位面交易系统上线
 xxzhx	贤婿之憨婿
 xxzjdtcdddcpth	小小作精当团宠爹爹当成胚胎哄
 xxzl	吓吓朱莉

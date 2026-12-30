@@ -3529,6 +3529,7 @@ blydyjs	白鹿原[电影解说]
 blyfr	巴黎一妇人
 blyfsc	八零御夫手册
 blygp	堡垒[预告片]
+blyhhntxqbqq	八零硬核红娘推销全部亲戚
 blyhysq	八零烟火遇深情
 blyj	冰路营救
 blyj	冰路营救2
@@ -4476,6 +4477,7 @@ brgx	本日公休
 brgxdyjs	本日公休[电影解说]
 brgxttyl	别惹蛊修,她太阴了
 brgzbhrzsh	病弱公主不好惹:枝上蘅
+brgzbhrzshdej	病弱公主不好惹:枝上蘅第二季
 brgzxlcsswtqzn	病弱公主嫌铃吵，三十万铁骑震怒
 brgzxwylccwlswtqbdl	病弱公主嫌我银铃吵，城外六十万铁骑拔刀了
 brgzxwylccwsswtqzl	病弱公主嫌我银铃吵，城外三十万铁骑炸了
@@ -5646,6 +5648,7 @@ bwbxdkqgszmm	八万报销单，看清公司真面目
 bwbzh	八万八之后
 bwbzwfssngztp	逼我搬走，我反手送你个震天炮
 bwccqdyjs	半碗村传奇[电影解说]
+bwcgntcycgj	把我唱给你听·查有此歌季
 bwckbqqzzwbzcm	百万存款被悄悄转走,我不再沉默
 bwcq	兵王传奇
 bwcq	镖王传奇
@@ -5940,6 +5943,7 @@ bxddjsxxdla	被休掉的竟是玄学大佬啊
 bxddjsxxdldej	被休掉的竟是玄学大佬第二季
 bxddjsxxdldsj	被休掉的竟是玄学大佬第三季
 bxddjsxxdldsjadj	被休掉的竟是玄学大佬第四季AI短剧
+bxddjsxxdldwj	被休掉的竟是玄学大佬第五季
 bxdghznxxlgq	本想打工还账,拿下小狼狗企鹅
 bxdgjrjgbsnbh	本想当工具人，结果被圣女逼婚
 bxdgnmxzbrsqzz	本想当个牛马小主播，热搜却追着
@@ -6373,6 +6377,7 @@ bxxyq	碧血洗银枪1984
 bxxyqgy	碧血洗银枪国语
 bxxyqyy	碧血洗银枪粤语
 bxxyx	伴溪向云行
+bxxzdlzbkbl	不小心撞到了卓柏卡布拉
 bxy	冰雪谣
 bxy	白仙怨
 bxy	白仙缘

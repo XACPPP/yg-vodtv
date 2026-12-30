@@ -3789,6 +3789,7 @@ lmzydyjs	蓝莓之夜[电影解说]
 lmzyj	浪漫这一家
 lmzyq	老妈子与秋
 lmzz	1945黎明之战
+lmzz	冷面庄主
 lmzz	流氓战争
 lmzz	流氓战争2
 lmzz	罗马之战1
@@ -5902,6 +5903,7 @@ lxxj	龙虾刑警
 lxxmtbhxxxd	旅行熊猫：徒步华夏寻仙道
 lxxs	烈血暹士2
 lxxsmbfsydfp	撩仙,小师妹逼疯所有大反派
+lxxsmbfsydfpdej	撩仙,小师妹逼疯所有大反派第二季
 lxxxh	林夏许星河
 lxxy	灵犀效应
 lxxz	兰心相照
@@ -6597,6 +6599,7 @@ lzccjrzrdyjs	龙珠超：超级人造人[电影解说]
 lzcclaqdbh	洛总初尝恋爱请多包涵
 lzcfhwhbdc	领证错付后，我悔不当初
 lzcg	灵芝出宫
+lzcgdej	灵芝出宫第二季
 lzcgyb	龙珠超 国语版
 lzcjbpnsjww	老祖赐聚宝盆能升级万物
 lzcjydgqhn	老宅藏机遇，低谷启华年
