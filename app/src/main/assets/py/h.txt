@@ -132,6 +132,7 @@ hawsknwh	湖南卫视2021—2022跨年晚会
 hawsknwh	湖南卫视2024-2025跨年晚会
 hawsknych	2014湖南卫视跨年演唱会
 hawslxqyj	河南卫视 立夏奇遇记
+hawsmg	2026-2027湖南卫视芒果
 hawsnknych	湖南卫视2022-2023年跨年演唱会
 hawsqqhqhrcw	2019湖南卫视全球华侨华人春晚
 hawswswh	2020湖南卫视五四晚会
@@ -1919,6 +1920,7 @@ hh	哄婚
 hh	回火
 hh	回火2
 hh	回魂
+hh	婚惑
 hh	悔恨
 hh	护花
 hh	毁坏
@@ -2038,6 +2040,7 @@ hhdzy	霍华德庄园2017
 hhdzydyjs	霍华德庄园[电影解说]
 hhdzzj	皇后的掌中骄
 hhe	红孩儿
+hhebdl	婚后二八定律
 hheqj	哼哈二亲家
 hhesyt	毁婚二十一条
 hhfb	婚后风暴
@@ -2500,6 +2503,7 @@ hjbjam	好久不见啊喵
 hjbjdjb	好久不见 短剧版
 hjbjdslmx	哈吉布基的森林冒险
 hjbjwh	好久不见，武汉
+hjbjwys	好久不见,温医生
 hjbpyznczzg	红军不怕远征难——长征组歌
 hjbrhwnpzs	婚戒被熔后，我涅槃重生
 hjbs	幻界巴士
@@ -3059,6 +3063,7 @@ hjzswxzg	灰烬之上：未熄之光
 hjzsxkmj	幻界重生：虚空秘境
 hjzw	花椒之味
 hjzwdyjs	好景在望[电影解说]
+hjzwswan	幻觉之外是我爱你
 hjzx	27号集装箱
 hjzxs	皇家造型师
 hjzzc	黄金蜘蛛城
@@ -4423,6 +4428,7 @@ hnqyy	婚内情粤语
 hnr	好女人2010
 hnr	好女人2011
 hnr	好男人
+hnrl	婚内热恋
 hnsbj	好女十八嫁
 hnsclp	荒年：手持罗盘
 hnsh	环南时候
@@ -7525,6 +7531,7 @@ hysl	花与蛇：零
 hyslsycqrh	好孕三连司爷宠妻入怀
 hysm	好运山姆
 hysm	鸿运赛马
+hysmbjw	还有十秒,抱紧我
 hysn	幻影少年
 hysn	黑鹰少年
 hysnlyjtnzjmhbz	荒原神女录：一介逃奴铸就蛮荒霸主
@@ -7804,6 +7811,7 @@ hzbfjy	红妆不赴旧约
 hzbfyzr	红烛不负意中人
 hzbh	孩子不坏
 hzbkymz	孩子别哭有妈在
+hzblwy	贺总别来无恙
 hzbnlfxjtyqxql	霍总别虐了付小姐她又去相亲了
 hzbsn	花之不死鸟
 hzbsnzwd	嘿！真不是闹着玩的

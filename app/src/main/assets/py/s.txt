@@ -437,6 +437,7 @@ scdswkhyjq	身穿都市,我靠慧眼崛起
 scdtexhlgr	生产当天,儿媳换了个人
 scdtszdwj	双穿：大唐兕子到我家
 scdtszdwjdej	双穿：大唐兕子到我家第二季
+scdtwzdsdhs	双穿大唐,我在都市当皇商
 scdy	山村大爷
 scdyjs	伤城[电影解说]
 scdyjs	兽餐2[电影解说]
@@ -450,6 +451,7 @@ scdyjs	尸城[电影解说]
 scdyjs	生吃[电影解说]
 scdyjs	生长[电影解说]
 scdzb	市长的自白
+scdzmdqndzdq	双穿:带着麻袋去80年代赚大钱
 scedyjs	死产儿[电影解说]
 sceeg	杀出恶人谷
 scejshfrytys	恃宠而骄!闪婚夫人又甜又飒
@@ -682,6 +684,7 @@ scwx	兽藏我心
 scwx	深触我心
 scwxs	时差五小时
 scwxspxj	时差五小时·破晓季
+scwysqlb	神赐我一双麒麟臂
 scwyytpmzsqy	双穿：我用一桶泡面直上青云
 scwzjhndddy	双穿：我在饥荒年代当倒爷
 scx	时传祥
@@ -3051,6 +3054,7 @@ shks	深海狂鲨3
 shksdyjs	深海狂鲨2[电影解说]
 shksdyjs	深海狂鲨3[电影解说]
 shksdyjs	深海狂鲨[电影解说]
+shkyxdjz	闪婚可以,心动禁止
 shkz	失魂客栈
 shkz	水浒客栈
 shl	山河令
@@ -3128,6 +3132,7 @@ shlqtzshwjxl	撕毁录取通知书后，我觉醒了
 shlr	守护丽人
 shlr	生化猎人
 shls	深海猎手
+shls	神凰临世
 shls	送货路上
 shlssqcjdfl	闪婚六十岁，全村嫉妒疯了
 shlt	山海蓝图
@@ -3195,6 +3200,7 @@ shqlbdlgtnrldej	闪婚七零:霸道老公太黏人了第二季
 shqldej	深海囚恋第二季
 shqldsj	深海囚恋第三季
 shqllydfys	身怀麒麟力，引得凤影随
+shqlmhllgydn	闪婚七零:闷葫芦老公有点暖
 shqmx	烧毁区秘辛
 shqnnb	闪婚全能奶爸
 shqnthbcjtsf	拾荒七年退婚爆出惊天身份
@@ -3258,6 +3264,7 @@ shssdyjs	生化寿尸[电影解说]
 shst	扫黑神探
 shstjjdhl	生活是条静静的河流
 shstmd	生活是甜蜜的
+shsttbqjpa	闪婚,商太太被全家偏爱
 shswddej	失魂舍伍德第二季
 shswddyj	失魂舍伍德第一季
 shswfljxdyj	山海神纹:废灵觉醒第一季
@@ -3712,6 +3719,7 @@ sjc	射击场
 sjc	时间戳
 sjcbt	神级藏宝图
 sjcdct	三角草的春天
+sjcf	三界宠妃
 sjcf	上京春赋
 sjclnls	山间传来牛铃声
 sjcm	師姐出馬
@@ -5319,6 +5327,7 @@ slsstdyjs	404宿灵速速逃[电影解说]
 slssxq	少林杀手：血钱
 slstbbwhhxx	塞莱斯特·巴伯：我很好，谢谢
 slsw	山里山外
+slswmjhb	商老师,我们结婚吧
 slswmslxb	莎拉·丝沃曼：生离笑别
 slswxsehsdldsxny	苏律师我想闪个婚$苏大律的社畜女友
 slsxl	少林四小龙
@@ -5416,6 +5425,7 @@ slyd	杀戮一代
 slydhwbfxscsl	甩了影帝后我被傅先生缠上了
 slydkx	说来有点可笑
 slydyjs	失乐园[电影解说]
+slyfmtkzjfpl	善良有锋芒,她靠证据翻盘了
 slygp	沙漏[预告片]
 slygylnjzzh	死了一个娱乐女记者之后
 slyldwgdsdj	索兰与路德维格的圣诞节
@@ -10313,6 +10323,7 @@ snwssfh	十年无声守繁花
 snwwsl	少年王卫斯理
 snwy	四娘物语
 snwzwgjcchqjsyl	三年无子，我改嫁厂长后全家傻眼了
+snwzxnhwdmz	三年,我只想拿回我的名字
 snx	少年行
 snxa	剩女小爱
 snxbqxycwjr	少女型兵器想要成为家人
@@ -10328,6 +10339,7 @@ snxmzfpyjc	送你小猫之反派银渐层
 snxn	善男信女
 snxqc	衰鸟向前冲
 snxqxzglbme	十年寻亲,孝子归来报母恩
+snxqyfglhne	十年寻亲,严父归来护女儿
 snxsyyy	十年相思予云瑶
 snxsyyydej	十年相思予云瑶第二季
 snxx	少年枭雄
@@ -11166,6 +11178,7 @@ srtfkedk	食人屠夫卡尔登克
 srtg	素人特工
 srtpx	塞壬拓扑学
 srtsdkhklsj	谁让他死的可害苦了三界
+srtzxmdd	谁让他转修魔道的
 srwj	生人勿进
 srwjdyjs	生人勿进[电影解说]
 srwjmb	生人勿进(美版)
@@ -12074,6 +12087,7 @@ ssmdyjs	双生谜[电影解说]
 ssmdyjs	杀手们[电影解说]
 ssmdyjs	绅士们[电影解说]
 ssmg	十三猛鬼
+ssmg	深山迷宫
 ssmg	谁是美国？
 ssmgdyjs	死神蘑菇[电影解说]
 ssmgy	十三妹国语
@@ -13778,6 +13792,7 @@ swysdyjs	死亡医生[电影解说]
 swyslhhblszpzzh	斯文医生脸红红八零杀猪婆追着哄
 swyslhhzzlph	斯文医生脸红红追着老婆哄
 swysml	死亡医生玛丽
+swystcqxfyqjhs	斯文医生太纯情,媳妇一气就慌神
 swytdwf	傻王与他的王妃
 swytxp	伤物语1：铁血篇
 swywddf	生我养我的地方

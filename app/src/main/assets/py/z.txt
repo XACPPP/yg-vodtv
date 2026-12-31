@@ -1612,6 +1612,7 @@ zflc	重复两次
 zflffczwhfw	罪妃流放：房车载我护废王
 zfljsy	重返流金岁月
 zflldhzj	再返六零夺回自己
+zflllqzyyhqc	重返六零灵泉种药养活全村
 zflmdej	罪犯联盟第二季
 zflmdsj	罪犯联盟第三季
 zflmdyj	罪犯联盟第一季
@@ -2566,6 +2567,7 @@ zhbllmdzq	重回八零老妈当自强
 zhblmmqqhthhl	重回八零妹妹抢亲后她后悔了
 zhblnddtc	重回八零年代当团宠
 zhblqftbxl	重回八零前夫他不香了
+zhblqsms	重回八零巧手谋生
 zhblqxfgzfwlg	重回八零，俏媳妇改造废物老公
 zhblshlpxyb	重回八零：守护老婆小哑巴
 zhblshqnbxk	重回八零：守护妻女奔小康
@@ -3042,6 +3044,7 @@ zhs	脏话史
 zhs	追魂伞
 zhs	重回20岁
 zhsbzyn	重回十八钟意你
+zhsdbygh	重回2008,甩掉白月光后
 zhsddzyn	最后锁定的只有你
 zhsdrzwhgqzf	镇魂赊刀人抓我后果请自负
 zhsdxtlqnt	战火时代：希特勒青年团
@@ -3133,6 +3136,7 @@ zhwneygdbns	重回82：我女儿一个都不能少
 zhwnq	重回五年前
 zhwow	重回玩偶屋
 zhwp	最后王牌
+zhwphwjwtlmzz	灾荒文炮灰,我救娃屯粮美滋滋
 zhwstqb	指环王2：双塔奇兵
 zhwstqbdyjs	指环王2：双塔奇兵[电影解说]
 zhwwnecy	重回80我为女儿撑腰
@@ -3731,6 +3735,7 @@ zjjwxs	再见，绝望先生
 zjjx	最佳精选
 zjjy	再见江羿
 zjjy	再见江野
+zjjy	终极交易
 zjjy	终极救援
 zjjztcxsm	咱家剑宗团宠小师妹
 zjjztcxsmdej	咱家剑宗团宠小师妹第二季
@@ -4872,6 +4877,7 @@ zmdj	致命点击
 zmdj	致命独居
 zmdj	致命赌局
 zmdjdyjs	致命对决[电影解说]
+zmdjmrrd	致命代驾,美人如刀
 zmdjs	致命倒计时
 zmdjsdyjs	致命倒计时[电影解说]
 zmdjy	致命的记忆
@@ -7589,6 +7595,7 @@ zsnl	紫色女郎
 zsnldyjs	紫色女郎[电影解说]
 zsnmyfzjeszdzx	重生农门医妃之捡个世子当赘婿
 zsnnwfs	重生那年我翻身
+zsnptlgsy	作死女配她流光四溢
 zsnpzgnzcjs	重生女配：这个女主超谨慎
 zsnqzyszwqe	重生60年前，这一世只为妻儿
 zsnr	重生男人
@@ -8117,6 +8124,7 @@ zsyw	只属于我
 zsyw	宗师叶问
 zsyw	枕上余温
 zsywbgjj	重生也玩不过姐姐
+zsywc	转身遇妄川
 zsywdts	只属于我的天使
 zsywjqnwadj	枕上余温,旧情难忘AI短剧
 zsywmdgg	只属于我们的鬼怪
@@ -9278,6 +9286,7 @@ zxznqqcy	赘婿之女权倾朝野
 zxzpfqzttwxs	装凶整破防，全宗偷听我心声
 zxzq	真相重启
 zxzrzyr	真相昭然终有日
+zxzs	掌心之上
 zxzs	真相至上
 zxzs	醉侠张三
 zxzswjxjbsy	赘婿重生，我觉醒鉴宝神眼
@@ -10545,6 +10554,7 @@ zzsxdar	正在缩小的男人
 zzsxndmy	正在书写你的命运
 zzsxzszqw	至尊傻婿之傻子拳王
 zzsy	自坠深渊
+zzsyjlwlkqfxac	筝筝岁月:九零我离开前夫下南城
 zzsyjy	最终试验鲸鱼
 zzt	掌中糖
 zzt	蜘蛛头

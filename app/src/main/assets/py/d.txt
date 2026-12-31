@@ -161,6 +161,7 @@ dbcbsdyjs	东北插班生[电影解说]
 dbcbshxfs	东北插班生2虎啸风声
 dbcdr	搭便车的人
 dbcdyjs	搭便车[电影解说]
+dbcgzdgm	东北村官整顿高门
 dbch	断匾残凰
 dbcnesbwca	都不宠女儿是吧，我宠爱
 dbco	大兵CEO
@@ -1082,6 +1083,7 @@ ddwh	弹道无痕
 ddwhxcsdmw	等等，我好像才是大魔王
 ddwj	当代玩家
 ddwllp	「得到我」～恋路篇～
+ddwmgws	但当我们共舞时
 ddwndmlhz	夺嫡，我乃大明六皇子
 ddwntdsy	爹地，我能听懂兽语
 ddwsjxwfsldjqz	都当我是剑修，我反手炼丹救全宗
@@ -1394,6 +1396,7 @@ dfkc	东方快车
 dfkcmsa	东方快车谋杀案
 dfkcmsa	东方快车谋杀案1974
 dfkcmsadyjs	东方快车谋杀案[电影解说]
+dfkd	地府快递
 dfke	登峰酷儿
 dfkl	癫凤狂龙
 dfkl	癫凤狂龙1982
@@ -3958,6 +3961,7 @@ dnbjyfrjhcdm	当年不借一分，如今豪车登门
 dnbkjcf	当年不肯嫁春风
 dnbkjcfwdqbqfw	当年不肯嫁春风无端却被秋风误
 dnbzsxh	对你不止是喜欢
+dnchdsjswzjdej	嫡女成凰:对手竟是我自己第二季
 dnckqdyjs	当尼采哭泣[电影解说]
 dnclyjq	大年初六宜嫁娶
 dncss	当你沉睡时
@@ -5547,6 +5551,7 @@ dszl	定时之恋
 dszlnhx	都市之猎女狐香
 dszml	第三种魅力
 dszn	单身指南
+dszndjd	都市之女帝驾到
 dszndppmm	独生子女的婆婆妈妈
 dszndyjs	单身指南[电影解说]
 dszntxz	都市之逆天仙尊
@@ -5989,6 +5994,7 @@ dwdztdmm	大武当之天地密码
 dwdzxww	帝王的掌心娃娃
 dwdzxwwdej	帝王的掌心娃娃第二季
 dweykadt	对我而言，可爱的她
+dweytbdt	对我而言特别的TA
 dweywxdt	对我而言危险的他
 dwf	带我飞
 dwfbxn	当我飞奔向你
@@ -6054,6 +6060,7 @@ dwkxqdyj	动物狂想曲第一季
 dwkzn	当我看着你
 dwlbwy	大王来绑我呀
 dwlc	动物列车
+dwlgp	对味·两广篇
 dwlhnxzcyqw	带娃离婚年下总裁要娶我
 dwlk	岛外来客
 dwlm	第五立面
@@ -6408,6 +6415,8 @@ dxhdkn	大雪海的凯纳
 dxhdknxqdxz	大雪海的凯纳星球的信者
 dxhffy	嫡媳侯府风云
 dxhfh	大侠黄飞鸿
+dxhfxlgsglan	读心后发现老公是个恋爱脑
+dxhfxlmlgslan	读心后发现,冷面老公是恋爱脑
 dxhggmbwcst	读心后哥哥们把我宠上天
 dxhh	东夏合欢
 dxhh	滴血黄昏

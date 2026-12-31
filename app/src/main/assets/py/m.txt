@@ -340,6 +340,7 @@ mcjdhjjdyjs	满城尽带黄金甲[电影解说]
 mcjdwrj	满城尽带无人机
 mcjdyjs	魔唇劫[电影解说]
 mcjhayjgjxzzl	冒充警花男友，结果假戏真做了
+mcjnqbxtw	满朝奸佞,请陛下退位
 mcjnwdbjnmks	满朝奸佞：我当暴君你们哭啥
 mcjqdyjs	漫长假期[电影解说]
 mcjsj	秘闯金三角
@@ -4374,6 +4375,7 @@ mrdjjh	末日度假计划
 mrdjs	末日倒计时
 mrdjy	明日的记忆
 mrdld	迷人的乐队
+mrdne	某人的女儿
 mrdwyzrdnyhmrzrdyjs	明日的我与昨日的你约会 ぼくは明日、昨日のきみとデートする[电影解说]
 mrdxrly	美人刀下惹良缘
 mrdyd	明日的约定
@@ -4418,6 +4420,7 @@ mrgl	美人攻略
 mrgldyjdtm	美人攻略 第一季 动态漫
 mrglqswkjbbjl	末日公路求生，我开局百倍奖励！
 mrgq	墨染宫墙
+mrgxj	美人攻心计
 mrgxnpdwlxl	美人攻心男频帝王沦陷了
 mrgxnpdwlxl	美人攻心，男频帝王沦陷了
 mrgyqsewwxfs	末日公寓求生,而我无限分身
@@ -4552,6 +4555,7 @@ mrstsfw	美容室：特殊服务
 mrstsfw	美容室：特殊服务2
 mrstsfw	美容室：特殊服务5
 mrswswdgxg	末日尸王是我的乖小狗
+mrsyc	美人识云澈
 mrszzsmymykkylzjm	末日时在做什么？有没有空？可以来拯救吗？
 mrt	美人图
 mrt	美人图2017
@@ -6915,6 +6919,7 @@ mzfmhzybyl	埋葬父母后再也不原谅
 mzg	明知故爱
 mzg	梦中歌
 mzg	梦之歌
+mzgfdnbzzzq	明珠归阀:嫡女不做掌中棋
 mzglfjcsdzsgy	魔尊归来，封机场四大战神跪迎
 mzglqcqgqjkg	魔尊归来全城权贵齐聚空港
 mzglsmtdzcc	明知故爱，厉少每天都在吃醋

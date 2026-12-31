@@ -398,6 +398,7 @@ ccbrydsj	成长不容易第四季
 ccbrydwj	成长不容易第五季
 ccbrydyj	成长不容易第一季
 ccbsfpndtmwcdl	穿成必死反派，你的天命我吃定了
+ccbxzy	2026长春冰雪之夜
 ccby	成长边缘
 ccbyg	茶茶白月光
 ccbyghbdlcst	穿成白月光后被大佬宠上天
@@ -2242,6 +2243,7 @@ cjgscw	超级怪兽宠物
 cjgtzzwfk	春节归途之子为父狂
 cjgxdwt	超级关心的问题
 cjgybhdqs	超级雇佣兵荒岛求生
+cjgybhdqsdej	超级雇佣兵荒岛求生第二季
 cjh	长津湖
 cjh	闯江湖
 cjhadq	长江7号爱地球
@@ -2537,6 +2539,7 @@ cjwkffnbjc	错嫁,纨绔夫妇闹遍京城
 cjwl	赤警威龙
 cjwldrl	朝九晚六的热恋
 cjwldyjs	赤警威龙[电影解说]
+cjwlqdssm	错嫁乌龙,亲爹送上门
 cjwr	长姐为刃
 cjwrjyn	此间温柔皆予你
 cjwszlxtx	超级武神之龙行天下
@@ -2671,6 +2674,7 @@ ckas	产科男生
 ckays	产科男医生
 ckd	刺客道
 ckdbddyjs	残酷的彼得[电影解说]
+ckdh	刺客：代号37
 ckdj	刺客短剧
 ckdlms	残酷的浪漫史
 ckdlmsdyjs	残酷的浪漫史[电影解说]
@@ -4640,6 +4644,7 @@ cshqjttwxs	穿书后全家偷听我心声
 cshqwzsxdzsqy	穿书换亲，我助三兄弟直上青云
 cshrjtcyml	穿书后，荣家团宠赢麻了
 cshszwzwgll	穿书后摄政王自我攻略了
+cshtthazdzg	穿书后天天和男主对着干
 cshtyg	此生海棠与共
 cshwbazlfl	穿书后，我把男主撩疯了
 cshwbcclxgz	穿书后，我被宠成了小公主
@@ -5495,6 +5500,7 @@ cswzyytfhry	长生我在掖幽庭风华日月
 cswzzrzwd	超兽武装之仁者无敌
 cswzzyzwj	超兽武装之勇者无惧
 csx	春山喧
+csxba	超神小保安
 csxbywbjqwbl	穿书小白鸭我把剧情玩崩了
 csxdfmwkgqsgm	从社畜到驸马,我靠搞钱守国门
 csxdjdej	厨神小当家第二季

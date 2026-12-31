@@ -377,6 +377,7 @@ qcca	前尘错爱
 qccd	青春冲动
 qccdzbyj	青春辞典之毕业季
 qccf	倾城宠妃
+qccfjsx	前尘错付今世休
 qcckwy	拳铳残酷物语
 qcckwy	青春残酷物语
 qccmd	青春草莓蛋
@@ -406,6 +407,7 @@ qcdfw	青春大富翁
 qcdgdbwbl	全城的瓜都被我爆了
 qcdgf	虔诚的鳏夫
 qcdhmyg	权臣的黑面月光
+qcdmwc	启程的魔王城
 qcdnzmwxrhfg	权臣当牛做马，我享荣华富贵
 qcdq	权臣夺妻
 qcdsdhy	青春的三段回忆
@@ -709,6 +711,7 @@ qczh	青春正好
 qczh	青春正好2022
 qczhs	青春最好时
 qczhwclshyw	弃船之后，我成了深海渔王
+qczhwzhdxnffp	青春正好:我重回大学逆风翻盘
 qczj	全城追缉
 qczjdej	全程直击第二季
 qczjdyj	全程直击第一季
@@ -1054,6 +1057,7 @@ qfq	情非情
 qfqc	弃妃倾城
 qfqfhwzsjqr	前夫求复合,我转身嫁前任
 qfqgnhq	前夫,请过奈何桥
+qfqjzjxjtbyl	前夫请接招:江小姐她不演了
 qfqkblzfrsft	前夫请靠边，厉总夫人飒翻天
 qfqlbwysgfr	前夫请留步，我已是顾夫人
 qfqqslhxy	前夫,请签收离婚协议
@@ -1097,6 +1101,7 @@ qfy	七分野
 qfy	巧妇怨
 qfy	弃妇怨
 qfyazxm	清风云安枕星眠
+qfydwyjzql	前夫又对我一见钟情了
 qfyj	前夫有疾
 qfyjg	清风与君共
 qfys	清风易散
@@ -2165,6 +2170,7 @@ qlgxndmsyh	丘陵谷仙女的密室诱惑
 qlgxzbf	潜龙归乡镇八方
 qlgydjl	潜龙归渊待惊雷
 qlgyxyywssa	七零归雁:小院予我岁岁安
+qlgyzbzwqjs	娶了个养猪博主,我全家飒
 qlgzccjhfs	囚笼公主,沉船劫后逢生
 qlgzjd	麒麟公主驾到
 qlhgaefdmgzldyj	全力挥杆：高尔夫大满贯之路第一季
@@ -2253,12 +2259,14 @@ qlndcfpldyjrdsjadj	七零年代,乘风破浪的一家人第三季AI短剧
 qlndcfpldyjrdyj	七零年代,乘风破浪的一家人第一季
 qlnddsn	七零年代独生女
 qlnddzhkqxx	七零年代，带着户口去下乡
+qlnddzqzqxx	七零年代,带着妻子去下乡
 qlndjcdwrsyx	七零年代机长对我日思夜想
 qlndkclgqdl	七零年代，矿长老公轻点撩
 qlndwbppccb	七零年代我被婆婆宠成宝
 qlndwdkjzzbf	七零年代我的空间专治不服
 qlndwhclzjdg	七零年代：我活成了自己的光
 qlndwkbzgm	七零年代我靠巴掌改命
+qlndwkdlyqw	七零年代我靠打猎养妻娃
 qlndyhff	七零年代硬核夫妇
 qlndzqxfdwzf	七零年代知青媳妇带我致富
 qlnhkyfxcbt	七零暖婚，科研夫婿宠不停
@@ -2270,6 +2278,7 @@ qlnrxc	麒麟女若雪传
 qlnspwwzy	清冷男神偏为我折腰
 qlnzmrsfl	七零凝脂美人飒翻了
 qlnzsdywcxl	娶了娘子是大妖，我成仙了
+qlphnpdzbyg	七零炮灰女配,倒追白月光
 qlpx	潜龙破晓
 qlpxzmbygzssh	弃了偏心竹马，白月光转身闪婚
 qlq	求恋期
@@ -2827,6 +2836,7 @@ qmzxx	绮靡:掌心雪
 qmzxyy	全民造星5粤语
 qmzy	青梅琢玉
 qmzy	青梅竹鸭
+qmzyyyyxg	青梅重遇:予郁以星光
 qmzz	全民战争
 qmzz	虔门之战
 qn	取暖
@@ -3056,6 +3066,7 @@ qnzmlbddyjs	去年在马里昂巴德[电影解说]
 qnzn	情难自溺
 qnzngy	窃脑宅男国语
 qnznyy	窃脑宅男粤语
+qnzqs	青柠撞汽水
 qnzqsyjyjt	青柠撞汽水,一津予积甜
 qnzqzsj	七年真情终散尽
 qnzt	七年之痛
@@ -3071,6 +3082,7 @@ qnzy	七年之痒2010
 qnzy	七年之痒2014
 qnzy	七年之痒2018
 qnzy	情难自抑
+qnzy	情难自译
 qnzydyjs	七年之痒[电影解说]
 qnzyzybhqx	七年之约，正义不会缺席
 qnzz	情难自制
@@ -4309,6 +4321,7 @@ qtgjgzdyjs	清潭国际高中 청담국제고등학교[电影解说]
 qtgsjswdzml	瘸腿国师，竟是我的真命郎
 qtgw	其他怪物
 qthgnbhsddrbywnxdtz	晴天灰姑娘把婚纱带到日本！一位女性的挑战
+qthjbsrtsqd	娶她回家,不是让她受气的
 qthk	青苔花开
 qthl	前途海量
 qthldyjs	前途海量[电影解说]
@@ -5248,6 +5261,7 @@ qyqsgwjsystq	芊予情深过往皆散余生同栖
 qyqtwnjzzqlz	青云弃徒，我乃九州最强老祖
 qyqx	千与千寻
 qyqxqqxsydyjs	千与千寻 千と千尋の神隠し[电影解说]
+qyqydjy	囚渊:七爷的鲛月
 qyr	青烟绕
 qyrjh	卿月入君怀
 qyrmgrcc	情缘如梦，故人长辞

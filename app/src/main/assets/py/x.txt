@@ -1597,6 +1597,7 @@ xf	校风
 xf	西方
 xf	险峰
 xf	驯服2
+xf	驯沨
 xfar	幸福爱人
 xfbbm	性福帮帮忙
 xfbbtrshcqjctc	小福宝被偷人生后，成全京城团宠
@@ -3074,6 +3075,7 @@ xjeymlwq	夏加尔与马列维奇
 xjf	小教父
 xjffssf	戏精夫妇杀四方
 xjffzqzn	戏精夫妇装穷指南
+xjfh	绣尽芳华
 xjflj	新街坊邻居
 xjfm	行军粉末
 xjfqdyb	戏精夫妻第一部
@@ -4290,6 +4292,7 @@ xm	心魔2009
 xm	心魔2020
 xm	心魔2025
 xm	戏门
+xm	星门
 xm	朽木
 xm	熊毛
 xm	血脉
@@ -4773,6 +4776,7 @@ xnjcbslzz	仙逆剧场版神临之战
 xnjcbsxzz	仙逆剧场版 弑仙之战
 xnjdjy	侠女：剑的记忆
 xnjdyjs	修女镜[电影解说]
+xnjmzjj	绣娘姐妹掌家记
 xnjz	许你娇纵
 xnkh	新年狂欢
 xnkjsbjxfbtx	仙农空间三百斤媳妇变天仙
@@ -6305,6 +6309,7 @@ xssyjszclsw	下山神医绝色总裁赖上我
 xssywyyszfsj	下山神医：我用医术征服世界
 xssz	血色深宅
 xsszbjzlyxj	小师叔真不卷之龙渊仙姬
+xsszbygdhsx	消失三载,白月光顶号上线
 xsszt	潇洒上枝头
 xsszymmh	新：世上只有妈妈好
 xstacqzbmbj	侠僧探案传奇之白马镖局
@@ -7716,6 +7721,7 @@ xxmbbbbhr	小小萌宝保镖不好惹
 xxmbjsyl	小小萌宝竟是月老
 xxmbjztcxsm	修仙萌宝剑宗团宠小师妹
 xxmbssb	玄学萌宝四岁半
+xxmdstswcygc	小熊猫大神探守卫彩云古城
 xxmj	湘行漫记
 xxmjhlhwesmt	修仙满级回来后，我儿孙满堂2026
 xxmjhlhwesmtl	修仙满级回来后，我儿孙满堂了
@@ -8849,6 +8855,7 @@ xyxz	侠影仙踪
 xyxz	向野寻珠
 xyxz	幸运小子
 xyxz	戏院凶座
+xyxzdzq	乡野小子当自强
 xyy	心要野
 xyy	星月夜
 xyy	血与油
@@ -9041,6 +9048,7 @@ xyzyqwl	西游之缘启未来
 xyzyz	相遇骤雨中
 xyzyzwrdxy	相遇骤雨中：温柔的细雨
 xyzz	星源之主
+xyzz	星野昭昭
 xyzz	雪湮追逐
 xyzzan	下一站再爱你
 xyzzqszn	悬疑作者求生指南
@@ -9283,6 +9291,7 @@ xzh	雪中红
 xzh	雪之花
 xzhdx	雪中悍刀行
 xzhdxdh	雪中悍刀行动画
+xzhdxzjhl	雪中悍刀行之江湖录
 xzhgzdmm	寻找灰公主的秘密
 xzhh	小镇横祸
 xzhj	笑着回家
