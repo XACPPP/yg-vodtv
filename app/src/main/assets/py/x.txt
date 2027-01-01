@@ -1240,6 +1240,7 @@ xdmds	秀逗魔导士
 xdmdsdhs	新倒霉大叔的婚事
 xdmdswqwqb	秀逗魔导士完全无欠版
 xdmgb	西迪奥魔鬼帮
+xdmj	心动谋局
 xdmn	现代美女
 xdms	兄弟们上
 xdmscxe	幸得萌孙偿孝恩
@@ -1345,6 +1346,7 @@ xdtezhxtbbwmbb	新大头儿子和小头爸爸4：完美爸爸
 xdtezhxtbbydzgx	新大头儿子和小头爸爸—— 运动中国行
 xdtezhxtbbyrcc	新大头儿子和小头爸爸2一日成才
 xdtezhxtbbzmmjh	新大头儿子和小头爸爸之秘密计划
+xdtezhxtbbztyxlskddqt	新大头儿子和小头爸爸之天眼系列：失控的第七天
 xdtg	心动脱轨
 xdtjwzywdar	限定同居：未曾遗忘的爱人
 xdts	心动替身
@@ -2938,6 +2940,7 @@ xj	悬镜
 xj	洗净
 xj	熊记
 xj	献祭
+xj	玄剑
 xj	笑匠
 xj	芯觉
 xj	血忌
@@ -6007,6 +6010,7 @@ xshwclneks	心死后我成了女儿靠山
 xshwclsjwyzs	下山后，我成了世间唯一真神
 xshwdjjqgqc	下山后，我的姐姐倾国倾城
 xshwhsyq	下山后我横扫一切
+xshwhzayqgsy	心死后我和真爱一起搞事业
 xshwj	新生化危机
 xshwjdyjs	新生化危机[电影解说]
 xshwkcszfhmnfx	下山后，我靠长生针俘获美女芳心
@@ -6799,6 +6803,7 @@ xtngel	向她逆光而来
 xtnldmq	相同年龄的母亲
 xtnr	心疼女人
 xtnwzsyhjbcthdzylpd	小摊女王之书院后街摆吃摊，皇帝咋也来排队
+xtnx	心跳难驯
 xtnysmhxy	系统能有什么坏心眼
 xtpbhwbgzbwl	系统叛变后，我被公主包围了
 xtpc	星途叵测2
@@ -8122,6 +8127,7 @@ xy	眩晕
 xy	虚颜
 xy	血欲
 xy	血疑
+xy	西院
 xy	许愿
 xy	逍遥
 xy	邪眼

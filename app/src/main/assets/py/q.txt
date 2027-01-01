@@ -2701,6 +2701,7 @@ qmrz	亲密如贼
 qmrzdyjs	亲密如贼[电影解说]
 qmsbjjqjz	权谋双璧：将军请接招
 qmscgtbp	全盲搜查官特别篇
+qmsdtcwhflg	青梅死对头成我合法老公
 qmsdyazymk	清末四大冤案之衙门口
 qmsdzdwdfsl	全末世都在等我的粉三轮
 qmsdzdwdfsl	全末世都在等我的粉三轮2
@@ -4468,6 +4469,7 @@ qwc	蔷薇刺
 qwcfwwzqspcw	全王城负我，五只契兽偏宠我
 qwcj	拳王出击
 qwcm	倾我长梦
+qwcq	钱王传奇
 qwcr	蔷薇出刃
 qwcshntcnd	拳王穿书后娘她超能打
 qwct	情问苍天
@@ -5310,6 +5312,7 @@ qyss	青云双姝
 qyssdyjs	七月十四[电影解说]
 qysszlp	七月十三之龙婆
 qyswgdqmqs	七叶树王国的七名骑士
+qyswlbnsz	乔医生,我来帮你收租
 qyswxbnsz	乔医生，我想帮你收租
 qysx	全员死刑
 qyt	妻约999天
@@ -5685,6 +5688,7 @@ qzqz	强制窃贼
 qzqzjpht	窃贼、妻子及皮划艇
 qzr	墙中人
 qzrbj	曲终人不见
+qzrh	清枝入怀
 qzrh	清知入怀
 qzrsbrc	曲终人散不如初
 qzrsl	青之壬生狼

@@ -4271,6 +4271,7 @@ wjslzfacszy	无间双龙：这份爱，才是正义
 wjsmhbs	我家傻猫会变身
 wjsn	微交少女
 wjsnttzgfh	我假死那天他战功封侯
+wjsnw	我就是女王
 wjsplyj	我家沙盘连异界
 wjsplyjdej	我家沙盘连异界第二季
 wjsqcdxw	我竟是全村的希望
@@ -4561,6 +4562,7 @@ wkdldstzf	我靠大力当上太子妃
 wkdmwy	我靠弹幕稳赢
 wkdscdr	我靠读书成大儒
 wkdsh	晚开的盛花
+wkdssgclwrm	我靠打赏帅哥,成了万人迷
 wkdstxj	无口的森田小姐2
 wkdstxjdej	无口的森田小姐第二季
 wkdstxjdyj	无口的森田小姐第一季
@@ -6122,6 +6124,7 @@ wmzbdyjs	无名之辈[电影解说]
 wmzbdyjs	玩命直播[电影解说]
 wmzbfjtl	无名之辈：否极泰来
 wmzbygp	无名之辈2[预告片]
+wmzbyyff	无名之辈：意义非凡
 wmzcxs	我们在此消失
 wmzczwksjfsww	外卖总裁之我靠手机翻身为王
 wmzdnw	我梦中的女王
@@ -7590,6 +7593,7 @@ wslwmm	我杀了我妈妈
 wslwmmdyjs	我杀了我妈妈[电影解说]
 wslwx	我是卢武铉
 wslwysys	我是龙王也是医圣
+wslx	雾色沦陷
 wslyy	卫斯理粤语
 wslz	无上龙尊
 wslz	无双龙尊
@@ -8814,6 +8818,7 @@ wxmzsmn	万幸魔尊是猫奴
 wxmzsxszzbf	我，玄门宗师，下山专治不服
 wxn	我想你
 wxnbfel	我向你奔赴而来
+wxncspa	误许你此生偏爱
 wxnd	危险年代
 wxndyjs	我想你[电影解说]
 wxnh	卫星男孩
@@ -10085,6 +10090,7 @@ wzbwgxwwdlscdxg	我在博物馆修文物,刀灵杀穿地下宫
 wzbxddmx	我真不想当大明星
 wzbxddmxdej	我真不想当大明星第二季
 wzbxdmxa	我真不想当明星啊
+wzbxdtsha	我真不想当太上皇啊
 wzbxxxa	我真不想修仙啊
 wzbyglgjqbwtzs	为追白月光，老公拒签病危通知书
 wzbzhyy	蚊子杯：最后一役
@@ -10147,6 +10153,7 @@ wzdhg	伪装的皇冠
 wzdhq	我在80当华侨
 wzdhyqa	我真的很移球啊
 wzdhysjyqc	我在订婚宴上惊艳全场
+wzdjx	晚舟渡今夏
 wzdkhwycqx	250万征地款，换我一场清醒
 wzdkmsflsxt	我，正道楷模身负勒索系统
 wzdlhpdtz	我做到了：烘培大挑战
@@ -10583,6 +10590,7 @@ wzqnzhktk	温州青年之海阔天空
 wzqsbydwd	我在青山病院当卧底
 wzqsdkla	五至七时的克莱奥
 wzqsn	五子棋少女
+wzqxnkzf	我在千禧年狂致富
 wzqz	无足轻重
 wzqzhyq	我赠妻子红缨枪
 wzrjbdt	我在人间摆地摊

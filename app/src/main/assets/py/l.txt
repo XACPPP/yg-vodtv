@@ -1242,6 +1242,7 @@ ldzr	劣等阵容
 ldzsdtj	猎毒之闪电突击
 ldzsjxd	猎毒之闪狙行动
 ldzth	旅店撞桃花
+ldzwsx	凛冬终吻盛夏
 ldzy	凛冬之焰
 ldzyx	离地自由行
 ldzyx	離地自由行2
@@ -1760,6 +1761,7 @@ lgxs	兰闺喜事
 lgxsg	冷宫小食光
 lgxst	老公消失100天
 lgxswdsw	老公消失我担上位
+lgxt	两个夏天
 lgxyz	两个小姨子
 lgxyz	两个小姨子2
 lgxyz	两个小姨子3
@@ -1770,6 +1772,7 @@ lgyb	冷宫哑巴
 lgydwx	冷宫月，帝王心
 lgyfkddnnbj	冷宫妖妃靠读档拿捏暴君
 lgygnhyoldyjs	两个英国女孩与欧陆[电影解说]
+lgyh	冷宫医后
 lgyl	两个月亮
 lgyldyjs	两个月亮[电影解说]
 lgyln	两个伊莲娜
@@ -4063,6 +4066,7 @@ lpxlwbq	老婆修炼我变强
 lpxlwbqdej	老婆修炼我变强第二季
 lpxn	落跑新娘
 lpxndyjs	落跑新娘[电影解说]
+lpxsydj	老派新兽医 第二季
 lpxxwzjzsptjt	老婆相信我，咱家真是普通家庭
 lpxybjssfqj	落魄小哑巴竟是首富千金
 lpxywdwgdshz	李佩西与五大王国的守护者
